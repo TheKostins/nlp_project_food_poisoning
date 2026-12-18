@@ -8,7 +8,7 @@ hazard (ошибка hazard обнуляет вклад product).
 Перед оценкой из eval-сплита убираются строки, дублирующие train (утечка);
 покрытые/непокрытые метки выводятся отдельно (closed-world проблема ST2).
 
-Запуск: uv run baseline.py [--splits valid test]
+Запуск (из корня репозитория): uv run baselines/tf-idf/baseline.py [--splits valid test]
 """
 
 from __future__ import annotations
@@ -22,7 +22,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score
 from sklearn.multiclass import OneVsRestClassifier
 
-DATA_DIR = Path(__file__).resolve().parent / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 TASKS = {
     "ST1": {"hazard": "hazard-category", "product": "product-category"},
@@ -38,7 +38,10 @@ def load(split: str) -> pd.DataFrame:
 
 def drop_train_overlap(train: pd.DataFrame, df: pd.DataFrame) -> pd.DataFrame:
     keys = set(zip(train["title"], train["text"]))
-    return df[[(t, x) not in keys for t, x in zip(df["title"], df["text"])]]
+    keep = pd.Series(
+        [(t, x) not in keys for t, x in zip(df["title"], df["text"])], index=df.index
+    )
+    return df[keep]
 
 
 def compute_score(h_true, h_pred, p_true, p_pred):
@@ -84,7 +87,7 @@ def main() -> None:
             )
             parts.append(f"{task}={score:.3f} (haz={f1_h:.3f} prod={f1_p:.3f})")
         cov = " ".join(
-            f"{col}={df[col].isin(set(train[col])).mean():.2f}" for col in ("hazard", "product")
+            f"{col}={df[col].isin(list(train[col])).mean():.2f}" for col in ("hazard", "product")
         )
         print(f"{split}: n={len(df)} (-{len(raw) - len(df)} dups)  {'  '.join(parts)}  coverage: {cov}")
 
