@@ -1,71 +1,265 @@
-# Food hazard detection
+# Food hazard detection — определение опасностей в отзывах о пищевой продукции
 
-Class project on text classification of food-safety incidents. The repository
-ships the dataset used by **SemEval-2025 Task 9: The Food Hazard Detection
-Challenge** — short recall titles from official food agency sites (FDA, FSIS,
-EU portals, …), manually labeled by food-science experts.
+Курсовой проект по классификации текста пищевых инцидентов. Репозиторий содержит
+датасет **SemEval-2025 Task 9: The Food Hazard Detection Challenge** — короткие
+заголовки отзывов (recall) об отозванной из продажи пищевой продукции с официальных
+сайтов агентств пищевой безопасности (FDA и другие), размеченные экспертами
+по food science.
 
-- Task site: https://food-hazard-detection-semeval-2025.github.io
-- Paper: Randl, Pavlopoulos, Henriksson, Lindgren, Bakagianni (SemEval-2025)
-- Dataset license: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
+- Сайт задачи: https://food-hazard-detection-semeval-2025.github.io
+- Статья: Randl, Pavlopoulos, Henriksson, Lindgren, Bakagianni (SemEval-2025),
+  [ACL Anthology](https://aclanthology.org/2025.semeval-1.325/) | [arXiv:2503.19800](https://arxiv.org/abs/2503.19800)
+- Лицензия датасета: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
   Zenodo DOI [10.5281/zenodo.10820657](https://zenodo.org/doi/10.5281/zenodo.10820657)
+- Что делали другие команды с этим датасетом: см. [INSIGHTS.md](INSIGHTS.md)
 
-## Task
+## Датасет
 
-Input is a recall `title` (or full `text`). Predict:
-
-- **ST1 (categories):** `hazard-category` (10 values, e.g. `biological`,
-  `allergens`, `foreign bodies`) and `product-category` (22 values, e.g.
-  `meat, egg and dairy products`).
-- **ST2 (vectors):** the exact `hazard` (128 values, e.g. `salmonella`,
-  `listeria monocytogenes`) and `product` (1022 values in train, e.g.
-  `chicken`, `ice cream`) — intended as an explainability layer for ST1.
-
-Metric: mean of macro-F1 over hazard labels and product labels, where product
-F1 is computed only on rows whose predicted hazard category matches the truth
-(`hazards_pred == hazards_true`). Fully correct ⇒ 1.0, hazard correct but
-products wrong ⇒ 0.5, hazard wrong ⇒ 0.
-
-## Files
-
-`data/`, downloaded verbatim from the organizers'
-[GitHub repo](https://github.com/food-hazard-detection-semeval-2025/food-hazard-detection-semeval-2025.github.io/tree/main/data):
-
-| File | Rows | Size | Labels |
+| Файл | Строк | Размер | Разметка |
 |---|---|---|---|
-| `incidents_train.csv` | 5,082 | 12.9 MB | full |
-| `incidents_valid.csv` | 565 | 1.4 MB | full |
-| `incidents_test.csv` | 997 | 2.5 MB | full |
+| `incidents_train.csv` | 5 082 | 12.9 MB | полная |
+| `incidents_valid.csv` | 565 | 1.4 MB | полная |
+| `incidents_test.csv` | 997 | 2.5 MB | полная |
 
-Total 6,644 rows, English, years 1994–2022, 9 countries. Titles are short:
-min 5, avg 88, max 277 characters.
+Всего 6 644 строки, английский язык, 1994–2022 гг., 9 стран-отчитчиков
+(`us`, `au`, `ca`, `uk`, `ie`, `hk`, `na`, `sg`, `scot`). Файлы скачаны без изменений
+из [репозитория организаторов](https://github.com/food-hazard-detection-semeval-2025/food-hazard-detection-semeval-2025.github.io/tree/main/data).
+
+Длина полей:
+
+- `title` (заголовок отзыва) — основной вход: от 5 до 277 символов, в среднем 88;
+- `text` (полный текст отзыва) — необязательный вход: от 56 до 48 318 символов,
+  в среднем ~2 329 (данные по всем сплитам, по обзорной статье).
+
+## Задача: два этапа
+
+На вход подаётся заголовок отзыва (`title`) или полный текст (`text`). Модель должна
+предсказать четыре метки. Задача разделена на два этапа разной гранулярности,
+и именно их взаимодействие задаёт метрику (см. ниже).
+
+### Этап 1 (ST1) — грубая классификация: категории
+
+Предсказываются две категорийные метки:
+
+- **`hazard-category`** — тип опасности, 10 классов;
+- **`product-category`** — группа продукции, 22 класса.
+
+Категории построены организаторами на основе онтологий: у каждого точного значения
+`hazard`/`product` есть своя категория. Распределение сильно несбалансированное.
+
+**10 категорий опасностей** (число примеров в train; примеры значений `hazard`
+внутри категории — тоже из train):
+
+| hazard-category | Train | Примеры значений `hazard` |
+|---|---|---|
+| `allergens` | 1 854 | `milk and products thereof`, `peanuts and products thereof`, `soybeans and products thereof` |
+| `biological` | 1 741 | `listeria monocytogenes`, `salmonella`, `escherichia coli` |
+| `foreign bodies` | 561 | `plastic fragment`, `metal fragment`, `glass fragment`, `stones` |
+| `fraud` | 371 | `incorrect labeling`, `mislabelled`, `unauthorised placing on the market` |
+| `chemical` | 287 | `Aflatoxin`, `antibiotics, vet drugs`, `sulfamethazine unauthorised` |
+| `other hazard` | 134 | `processing`, `specified risk material (srm)` |
+| `packaging defect` | 54 | `damaged packaging`, `bulging packaging`, `improper packaging` |
+| `organoleptic aspects` | 53 | `spoilage`, `abnormal smell`, `taste disturbance` |
+| `food additives and flavourings` | 24 | `e 425 - konjac unauthorised` |
+| `migration` | 3 | (в train единственное значение — `other`) |
+
+**22 категории продукции** (число примеров в train; примеры значений `product` — из train):
+
+| product-category | Train | Примеры значений `product` |
+|---|---|---|
+| `meat, egg and dairy products` | 1 434 | `sausage`, `ham slices`, `smoked sausage` |
+| `cereals and bakery products` | 671 | `cakes`, `biscuits`, `cookies` |
+| `fruits and vegetables` | 535 | `olives`, `chillies`, `sesame paste` |
+| `prepared dishes and snacks` | 469 | `hot dogs`, `cooked chicken`, `pastry` |
+| `seafood` | 268 | `sardines`, `prawns`, `anchovy paste` |
+| `soups, broths, sauces and condiments` | 264 | `soy sauce`, `pasta sauce`, `tomato sauce` |
+| `nuts, nut products and seeds` | 262 | `peanuts`, `pistachio nuts`, `tahini` |
+| `ices and desserts` | 222 | `ice cream`, `pudding`, `chocolate mousse` |
+| `cocoa and cocoa preparations, coffee and tea` | 210 | `chocolates`, `tea`, `chocolate and hazelnut spread` |
+| `confectionery` | 170 | `candies`, `jam`, `milk chocolate covered raisins` |
+| `non-alcoholic beverages` | 134 | `juices`, `orange juice`, `water for human consumption` |
+| `dietetic foods, food supplements, fortified foods` | 131 | `baby food`, `protein powder`, `dietary supplement` |
+| `herbs and spices` | 125 | `sesame seeds`, `spice mix`, `crushed red pepper` |
+| `alcoholic beverages` | 59 | `rum`, `whisky`, `spirits` |
+| `other food product / mixed` | 55 | `tofu`, `nacho chips`, `Veggie Burger` |
+| `pet feed` | 20 | `pet feed` |
+| `fats and oils` | 19 | `olive oil`, `palm oil`, `margarine` |
+| `food additives and flavourings` | 8 | `flavours`, `colours`, `emulsifiers, stabilizers, thickeners and gelling agents` |
+| `honey and royal jelly` | 8 | `honey`, `honeycomb`, `natural honey` |
+| `food contact materials` | 7 | `plastics`, `varnishes and coatings` |
+| `feed materials` | 6 | `herbal premix`, `feed materials` |
+| `sugars and syrups` | 5 | `syrup`, `sugar`, `coconut sugar` |
+
+### Этап 2 (ST2) — точечная классификация: «векторы»
+
+Предсказываются точные (fine-grained) метки:
+
+- **`hazard`** — конкретная опасность: 128 значений в train (например,
+  `salmonella`, `listeria monocytogenes`, `plastic fragment`);
+- **`product`** — конкретный продукт: 1022 значения в train (например, `chicken`,
+  `ice cream`, `oysters`); объединение по всем трём файлам — 1142 значения.
+
+Смысл ST2 — слой объяснимости (explainability): организаторы хотят, чтобы точные
+метки `hazard`/`product` объясняли, почему модель отнесла отзыв к данной категории ST1.
+Это отдельный под-таск, и он заметно тяжелее ST1: из-за длинного «хвоста» классов
+качество на ST2 у лучших команд почти в 1.5 раза ниже, чем на ST1.
+
+Важная деталь: в test встречаются 82 значения `product`, которых нет в train
+(затрагивают 84 строки ≈ 8.4% теста), в valid — 46 значений / 49 строк. Значит,
+для ST2 «закрытый мир» не работает: нужен механизм обработки незнакомых значений
+(например, сопоставление по строковому/семантическому сходству или откат на категорию).
+
+### Как связаны этапы
+
+Метрика жёстко связывает ST2 с ST1: точные метки продукта оцениваются только там,
+где угадана опасность (см. ниже). Поэтому качество hazard-классификации — главный
+рычаг общего балла.
+
+## Метрика
+
+Итоговый балл — среднее двух macro-F1:
+
+```
+score = ( macro-F1(hazard-лейблы) + macro-F1(product-лейблы | hazard угадан верно) ) / 2
+```
+
+Функция скоринга с сайта задачи:
+
+```python
+from sklearn.metrics import f1_score
+
+def compute_score(hazards_true, products_true, hazards_pred, products_pred):
+  # f1 для hazards:
+  f1_hazards = f1_score(
+    hazards_true,
+    hazards_pred,
+    average='macro'
+  )
+
+  # f1 для products:
+  f1_products = f1_score(
+    products_true[hazards_pred == hazards_true],
+    products_pred[hazards_pred == hazards_true],
+    average='macro'
+  )
+
+  return (f1_hazards + f1_products) / 2.
+```
+
+Ключевые свойства:
+
+- **macro-F1** — недвзвешенное среднее F1 по всем классам, поэтому редкие классы
+  весят столько же, сколько частые (отсюда важность борьбы с дисбалансом);
+- **product-F1 считается только по строкам, где `hazards_pred == hazards_true`** —
+  то есть если модель ошиблась в hazard, её product-предсказание для этой строки
+  в метрику не попадёт вовсе;
+- интуитивная интерпретация: всё угадано ⇒ **1.0**; hazard угадан верно, но все
+  продукты неверны ⇒ **0.5**; hazard угадан неверно ⇒ **0.0** независимо от того,
+  насколько угаданы продукты;
+- в ST1 «hazard-лейблами» являются `hazard-category`, в ST2 — точный `hazard`.
+
+Ориентиры качества (по обзорной статье): бейзлайны организаторов TF-IDF +
+логистическая регрессия — 0.498 / 0.183 (ST1 / ST2), fine-tuned BERT-base —
+0.667 / 0.165; лучшие системы челленджа — 0.8223 (ST1, команда Anastasia) и
+0.5473 (ST2, команда SRCB). Подробный разбор подходов — в [INSIGHTS.md](INSIGHTS.md).
+
+## Примеры заданий
+
+### Из статьи (Table 1, Randl et al., 2025)
+
+```text
+Заголовок: "Randsland brand Super Salad Kit recalled due to Listeria monocytogenes"
+  ST1:  hazard-category = biological,      product-category = fruits and vegetables
+  ST2:  hazard = listeria monocytogenes,   product = salads
+```
+
+```text
+Заголовок: "Create Common Good Recalls Jambalaya Products Due To Misbranding
+            and Undeclared Allergens"
+  ST1:  hazard-category = allergens,       product-category = meat, egg and dairy products
+  ST2:  hazard = milk and products thereof, product = meat preparations
+```
+
+```text
+Заголовок: "Nestlé Prepared Foods Recalls Lean Cuisine Baked Chicken Meal Products
+            Due to Possible Foreign Matter Contamination"
+  ST1:  hazard-category = foreign bodies,  product-category = prepared dishes and snacks
+  ST2:  hazard = plastic fragment,         product = cooked chicken
+```
+
+Обратите внимание: в этих примерах ответа может дословно не быть в заголовке —
+«Foreign Matter Contamination» нужно рассудить как `plastic fragment` /
+`foreign bodies`, а «Undeclared Allergens» — как конкретный аллерген
+`milk and products thereof`. Это не keyword-задача.
+
+### Простые примеры из датасета (`incidents_train.csv`)
+
+В train 756 строк, где точный `hazard` дословно содержится в заголовке — вот
+самые наглядные из них:
+
+```text
+Заголовок: "Oysters recalled due to Salmonella"
+  ST1:  hazard-category = biological,  product-category = seafood
+  ST2:  hazard = salmonella,           product = oysters
+```
+
+```text
+Заголовок: "Almond in coffee beans by Lorge  from Ireland"
+  ST1:  hazard-category = allergens,   product-category = cocoa and cocoa preparations, coffee and tea
+  ST2:  hazard = almond,               product = coffee beans
+```
+
+```text
+Заголовок: "Bertolli brand olive oil recalled due to spoilage"
+  ST1:  hazard-category = organoleptic aspects,  product-category = fats and oils
+  ST2:  hazard = spoilage,                       product = olive oil
+```
+
+```text
+Заголовок: "Great Value Popping Corn recalled due to presence of insects"
+  ST1:  hazard-category = foreign bodies,        product-category = cereals and bakery products
+  ST2:  hazard = insects,                        product = corn
+```
+
+```text
+Заголовок: "Patulin in apple juice by Castlewood Farm from Ireland"
+  ST1:  hazard-category = chemical,              product-category = non-alcoholic beverages
+  ST2:  hazard = patulin,                        product = apple juice
+```
+
+В этих примерах опасность и продукт легко извлекаются из заголовка. Большинство
+реальных строк сложнее: формулировки агентств различаются, часть информации есть
+только в полном тексте, а хвостовые классы (`migration`, `food additives and
+flavourings`) встречаются в данных единицами раз.
 
 ## Schema
 
-All three CSVs share the same columns:
+Все три CSV имеют одинаковые колонки:
 
-| Column | Type | Description |
+| Колонка | Тип | Описание |
 |---|---|---|
-| *(unnamed)* | int | row index; drop on load (`pandas: index_col=0`) |
-| `year`, `month`, `day` | int | recall date |
-| `country` | str | reporting country code (`us`, `ca`, …) |
-| `title` | str | recall headline (primary input) |
-| `text` | str | full recall body (optional input) |
-| `hazard-category` | str | ST1 label, 10 classes |
-| `product-category` | str | ST1 label, 22 classes |
-| `hazard` | str | ST2 label, 128 values in train |
-| `product` | str | ST2 label, 1022 values in train |
+| *(без имени)* | int | индекс строки; удалять при загрузке (`pandas: index_col=0`) |
+| `year`, `month`, `day` | int | дата отзыва |
+| `country` | str | код страны-отчитчика (`us`, `ca`, …) |
+| `title` | str | заголовок отзыва (основной вход) |
+| `text` | str | полный текст отзыва (необязательный вход) |
+| `hazard-category` | str | метка ST1, 10 классов |
+| `product-category` | str | метка ST1, 22 класса |
+| `hazard` | str | метка ST2, 128 значений в train |
+| `product` | str | метка ST2, 1022 значения в train |
 
-Notes:
+Замечания:
 
-- Classes are heavily imbalanced: in train, `allergens` (1,854) and
-  `biological` (1,741) dominate; the long tail of hazard/product values is
-  what makes ST2 hard.
-- Label vocabularies differ per split (train: 128 hazards / 1022 products;
-  union across all three files: 128 / 1142) — build the label vocabulary
-  from the union, not from a single file.
-- `text` contains newlines and embedded quotes; use a real CSV parser, not
-  `split(',')`.
+- Классы сильно несбалансированы: в train доминируют `allergens` (1 854) и
+  `biological` (1 741); именно длинный хвост значений hazard/product делает ST2 сложным.
+- Словари меток отличаются по сплитам (train: 128 hazards / 1022 products;
+  объединение всех трёх файлов: 128 / 1142) — стройте словарь меток по объединению,
+  а не по одному файлу.
+- В `text` есть переносы строк и кавычки — парсите настоящим CSV-парсером,
+  а не `split(',')`.
+- В данных есть дубликаты (подтверждено и в статье организаторов): 6 строк
+  пересекаются train∩valid и 7 — train∩test. Удалите их при загрузке, иначе
+  будет утечка данных.
 
 ## Citation
 
