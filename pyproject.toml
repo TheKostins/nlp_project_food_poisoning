@@ -1,0 +1,9 @@
+[project]
+name = "food-hazard"
+version = "0.1.0"
+description = "Классификация пищевых инцидентов (SemEval-2025 Task 9)"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=2.2",
+    "scikit-learn>=1.5,<1.12",  # liblinear (sparse OVR weights) удалён в 1.12
+]
