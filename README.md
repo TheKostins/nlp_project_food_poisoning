@@ -1,73 +1,73 @@
-# Food hazard detection
+# Food Hazard Detection
 
-Class project on text classification of food-safety incidents. The repository
-ships the dataset used by **SemEval-2025 Task 9: The Food Hazard Detection
-Challenge** — short recall titles from official food agency sites (FDA, FSIS,
-EU portals, …), manually labeled by food-science experts.
+Проект по классификации текстов об инцидентах пищевой безопасности. Репозиторий
+содержит датасет **SemEval-2025 Task 9: The Food Hazard Detection Challenge** —
+короткие заголовки уведомлений об отзыве пищевых продуктов с сайтов официальных
+агентств (FDA, FSIS, порталы ЕС и др.), размеченные вручную экспертами по
+пищевой безопасности.
 
-- Task site: https://food-hazard-detection-semeval-2025.github.io
-- Paper: Randl, Pavlopoulos, Henriksson, Lindgren, Bakagianni (SemEval-2025)
-- Dataset license: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
+- Сайт задачи: https://food-hazard-detection-semeval-2025.github.io
+- Статья: Randl, Pavlopoulos, Henriksson, Lindgren, Bakagianni (SemEval-2025)
+- Лицензия датасета: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
   Zenodo DOI [10.5281/zenodo.10820657](https://zenodo.org/doi/10.5281/zenodo.10820657)
 
-## Task
+## Задача
 
-Input is a recall `title` (or full `text`). Predict:
+На вход подаётся `title` уведомления (или полный `text`). Нужно предсказать:
 
-- **ST1 (categories):** `hazard-category` (10 values, e.g. `biological`,
-  `allergens`, `foreign bodies`) and `product-category` (22 values, e.g.
+- **ST1 (категории):** `hazard-category` (10 значений, например `biological`,
+  `allergens`, `foreign bodies`) и `product-category` (22 значения, например
   `meat, egg and dairy products`).
-- **ST2 (vectors):** the exact `hazard` (128 values, e.g. `salmonella`,
-  `listeria monocytogenes`) and `product` (1022 values in train, e.g.
-  `chicken`, `ice cream`) — intended as an explainability layer for ST1.
+- **ST2 (векторы):** точные `hazard` (128 значений, например `salmonella`,
+  `listeria monocytogenes`) и `product` (1022 значения в train, например
+  `chicken`, `ice cream`) — слой объяснимости для ST1.
 
-Metric: mean of macro-F1 over hazard labels and product labels, where product
-F1 is computed only on rows whose predicted hazard category matches the truth
-(`hazards_pred == hazards_true`). Fully correct ⇒ 1.0, hazard correct but
-products wrong ⇒ 0.5, hazard wrong ⇒ 0.
+Метрика: среднее macro-F1 по меткам danger и product, где product F1 считается
+только по строкам, у которых предсказанная категория danger совпала с истинной
+(`hazards_pred == hazards_true`). Полностью верно ⇒ 1.0, danger верно а product
+нет ⇒ 0.5, danger неверно ⇒ 0 независимо от product.
 
-## Files
+## Файлы
 
-`data/`, downloaded verbatim from the organizers'
-[GitHub repo](https://github.com/food-hazard-detection-semeval-2025/food-hazard-detection-semeval-2025.github.io/tree/main/data):
+`data/` — скачаны как есть из репозитория
+[организаторов](https://github.com/food-hazard-detection-semeval-2025/food-hazard-detection-semeval-2025.github.io/tree/main/data):
 
-| File | Rows | Size | Labels |
+| Файл | Строк | Размер | Метки |
 |---|---|---|---|
-| `incidents_train.csv` | 5,082 | 12.9 MB | full |
-| `incidents_valid.csv` | 565 | 1.4 MB | full |
-| `incidents_test.csv` | 997 | 2.5 MB | full |
+| `incidents_train.csv` | 5 082 | 12,9 МБ | полные |
+| `incidents_valid.csv` | 565 | 1,4 МБ | полные |
+| `incidents_test.csv` | 997 | 2,5 МБ | полные |
 
-Total 6,644 rows, English, years 1994–2022, 9 countries. Titles are short:
-min 5, avg 88, max 277 characters.
+Всего 6 644 строки, английский, 1994–2022, 9 стран. Заголовки короткие:
+мин 5, сред 88, макс 277 символов.
 
-## Schema
+## Схема
 
-All three CSVs share the same columns:
+Во всех трёх CSV одинаковые колонки:
 
-| Column | Type | Description |
+| Колонка | Тип | Описание |
 |---|---|---|
-| *(unnamed)* | int | row index; drop on load (`pandas: index_col=0`) |
-| `year`, `month`, `day` | int | recall date |
-| `country` | str | reporting country code (`us`, `ca`, …) |
-| `title` | str | recall headline (primary input) |
-| `text` | str | full recall body (optional input) |
-| `hazard-category` | str | ST1 label, 10 classes |
-| `product-category` | str | ST1 label, 22 classes |
-| `hazard` | str | ST2 label, 128 values in train |
-| `product` | str | ST2 label, 1022 values in train |
+| *(без имени)* | int | индекс строки; убирать при загрузке (`pandas: index_col=0`) |
+| `year`, `month`, `day` | int | дата уведомления |
+| `country` | str | код страны (`us`, `ca`, …) |
+| `title` | str | заголовок уведомления (основной вход) |
+| `text` | str | полный текст уведомления (дополнительный вход) |
+| `hazard-category` | str | метка ST1, 10 классов |
+| `product-category` | str | метка ST1, 22 класса |
+| `hazard` | str | метка ST2, 128 значений в train |
+| `product` | str | метка ST2, 1022 значения в train |
 
-Notes:
+Замечания:
 
-- Classes are heavily imbalanced: in train, `allergens` (1,854) and
-  `biological` (1,741) dominate; the long tail of hazard/product values is
-  what makes ST2 hard.
-- Label vocabularies differ per split (train: 128 hazards / 1022 products;
-  union across all three files: 128 / 1142) — build the label vocabulary
-  from the union, not from a single file.
-- `text` contains newlines and embedded quotes; use a real CSV parser, not
-  `split(',')`.
+- Классы сильно несбалансированы: в train доминируют `allergens` (1 854) и
+  `biological` (1 741); длинный хвост значений hazard/product и усложняет ST2.
+- Словари меток различаются по сплитам (train: 128 hazard / 1022 product;
+  объединение всех трёх файлов: 128 / 1142) — словарь меток строить по
+  объединению, а не по одному файлу.
+- В `text` есть переводы строк и кавычки — парсить нормальным CSV-парсером,
+  а не `split(',')`.
 
-## Citation
+## Цитирование
 
 ```bibtex
 @inproceedings{randl-etal-2025-semeval,
