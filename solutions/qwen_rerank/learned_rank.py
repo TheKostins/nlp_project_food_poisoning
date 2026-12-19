@@ -144,32 +144,57 @@ def decode(probabilities, alpha, penalty):
     return out
 
 
-def combine(role, names, logits, swift):
+DECODER_DEFAULTS = {
+    "hazard": dict(temperature=2, alpha=0.5, penalty=0),
+    "product": dict(temperature=1.5, alpha=1, penalty=0.38),
+}
+
+
+def add_votes(role, names, logits, swift):
     # The two Swift runs vote only within this model's shortlist.
     fused = logits.copy()
     for frame in swift:
         fused += 2 * (frame["swift_" + role].to_numpy()[:, None] == names)
-    if role == "hazard":
-        selected = decode(softmax(fused / 2, axis=1), alpha=0.5, penalty=0)
-    else:
-        selected = decode(softmax(fused / 1.5, axis=1), alpha=1, penalty=0.38)
+    return fused
+
+
+def select(fused, temperature, alpha, penalty):
+    if alpha == 0:
+        return fused.argmax(axis=1)
+    return decode(softmax(fused / temperature, axis=1), alpha=alpha, penalty=penalty)
+
+
+def combine(role, names, logits, swift, settings=None):
+    fused = add_votes(role, names, logits, swift)
+    selected = select(fused, **(DECODER_DEFAULTS[role] if settings is None else settings))
     return names[fused.argmax(axis=1)], names[selected]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=ROOT / "runs" / "learned_ensemble")
+    parser.add_argument("--decoder", type=Path, help="JSON file of per-role F1 decoder settings")
+    parser.add_argument("--test-full", action="store_true", help="All test rows including train overlaps")
+    parser.add_argument("--swift-root", type=Path, default=Path(__file__).parent / "results",
+                        help="Directory containing the two Swift run directories")
     args = parser.parse_args()
+    settings = json.loads(args.decoder.read_text()) if args.decoder else DECODER_DEFAULTS
     train = read_split("train", gold=True)
-    query = read_split("valid")
-    seen = set(zip(train.title, train.text))
-    query = query.loc[[(t, x) not in seen for t, x in zip(query.title, query.text)]]
+    split = "test" if args.test_full else "valid"
+    query = read_split(split)
+    if not args.test_full:
+        seen = set(zip(train.title, train.text))
+        query = query.loc[[(t, x) not in seen for t, x in zip(query.title, query.text)]]
     swift = []
     for run in ("lex50", "lex50_bm25_3"):
-        path = Path(__file__).parent / "results" / run / "predictions.csv"
+        if args.test_full:
+            run = "test_" + run
+        path = args.swift_root / run / "predictions.csv"
         frame = pd.read_csv(path, index_col="row_id", keep_default_na=False)
         if not frame.index.equals(query.index):
-            raise ValueError(f"{run}: validation ID mismatch")
+            raise ValueError(f"{run}: {split} ID mismatch")
+        if set(frame.columns) == set(ROLES):
+            frame = frame.add_prefix("swift_")
         swift.append(frame)
     args.out.mkdir(parents=True, exist_ok=False)
     reference = pd.DataFrame({"hazard": swift[0].swift_hazard, "product": swift[1].swift_product})
@@ -179,13 +204,16 @@ def main():
     with threadpool_limits(limits=4):
         for role, names, logits in fit_predict(train, query):
             methods["boost"][role] = names[logits.argmax(axis=1)]
-            methods["votes"][role], methods["ensemble"][role] = combine(role, names, logits, swift)
+            methods["votes"][role], methods["ensemble"][role] = combine(
+                role, names, logits, swift, settings[role])
             np.savez_compressed(args.out / f"{role}.npz", labels=names.astype(str),
                                 logits=logits, row_ids=query.index.to_numpy())
     combined = pd.concat([df.add_prefix(key + "_") for key, df in methods.items()], axis=1)
     combined.to_csv(args.out / "predictions.csv", index_label="row_id")
-    gold = read_split("valid", gold=True).loc[query.index, list(ROLES)]
-    metrics = {"split": "valid", "n": len(gold)}
+    gold = read_split(split, gold=True).loc[query.index, list(ROLES)]
+    metrics = {"split": split, "n": len(gold)}
+    if args.decoder:
+        metrics["decoder"] = settings
     for key, pred in methods.items():
         correct = pred[list(ROLES)] == gold
         metrics[key] = dict(score(gold, pred), product_correct=int(correct["product"].sum()),

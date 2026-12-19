@@ -1,0 +1,12 @@
+{
+  "product": {
+    "temperature": 2,
+    "alpha": 0.75,
+    "penalty": 0.38
+  },
+  "hazard": {
+    "temperature": 2.5,
+    "alpha": 0.5,
+    "penalty": 0
+  }
+}
