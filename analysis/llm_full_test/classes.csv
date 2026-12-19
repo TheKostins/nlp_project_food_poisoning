@@ -1,0 +1,1238 @@
+﻿scope,label,frequency,band,correct,predicted,gold,precision,recall,f1
+hazard-category,allergens,2061,21+,362,383,365,0.9451697127937336,0.9917808219178083,0.9679144385026738
+hazard-category,biological,1935,21+,339,345,343,0.9826086956521739,0.9883381924198251,0.9854651162790697
+hazard-category,chemical,315,21+,51,52,52,0.9807692307692307,0.9807692307692307,0.9807692307692307
+hazard-category,food additives and flavourings,26,21+,3,5,4,0.6,0.75,0.6666666666666666
+hazard-category,foreign bodies,624,21+,110,121,111,0.9090909090909091,0.990990990990991,0.9482758620689655
+hazard-category,fraud,412,21+,53,59,75,0.8983050847457628,0.7066666666666667,0.7910447761194029
+hazard-category,migration,3,1-5,0,0,1,,0.0,0.0
+hazard-category,organoleptic aspects,61,21+,10,12,10,0.8333333333333334,1.0,0.9090909090909091
+hazard-category,other hazard,148,21+,10,13,26,0.7692307692307693,0.38461538461538464,0.5128205128205128
+hazard-category,packaging defect,62,21+,4,7,10,0.5714285714285714,0.4,0.47058823529411764
+product-category,alcoholic beverages,66,21+,16,16,16,1.0,1.0,1.0
+product-category,cereals and bakery products,746,21+,102,126,121,0.8095238095238095,0.8429752066115702,0.8259109311740891
+product-category,"cocoa and cocoa preparations, coffee and tea",225,21+,37,45,42,0.8222222222222222,0.8809523809523809,0.8505747126436781
+product-category,confectionery,196,21+,26,36,33,0.7222222222222222,0.7878787878787878,0.7536231884057971
+product-category,"dietetic foods, food supplements, fortified foods",145,21+,24,33,26,0.7272727272727273,0.9230769230769231,0.8135593220338984
+product-category,fats and oils,23,21+,6,7,6,0.8571428571428571,1.0,0.9230769230769231
+product-category,feed materials,7,6-20,0,1,0,0.0,,0.0
+product-category,food additives and flavourings,8,6-20,2,2,4,1.0,0.5,0.6666666666666666
+product-category,fruits and vegetables,587,21+,81,99,103,0.8181818181818182,0.7864077669902912,0.801980198019802
+product-category,herbs and spices,144,21+,16,21,20,0.7619047619047619,0.8,0.7804878048780488
+product-category,honey and royal jelly,8,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product-category,ices and desserts,246,21+,45,47,49,0.9574468085106383,0.9183673469387755,0.9375
+product-category,"meat, egg and dairy products",1580,21+,250,265,282,0.9433962264150944,0.8865248226950354,0.9140767824497258
+product-category,non-alcoholic beverages,153,21+,18,21,19,0.8571428571428571,0.9473684210526315,0.9
+product-category,"nuts, nut products and seeds",295,21+,45,51,54,0.8823529411764706,0.8333333333333334,0.8571428571428571
+product-category,other food product / mixed,65,21+,3,12,13,0.25,0.23076923076923078,0.24
+product-category,pet feed,21,21+,1,1,2,1.0,0.5,0.6666666666666666
+product-category,prepared dishes and snacks,525,21+,60,100,92,0.6,0.6521739130434783,0.625
+product-category,seafood,295,21+,55,57,60,0.9649122807017544,0.9166666666666666,0.9401709401709402
+product-category,"soups, broths, sauces and condiments",300,21+,46,55,52,0.8363636363636363,0.8846153846153846,0.8598130841121495
+product-category,sugars and syrups,5,1-5,1,1,1,1.0,1.0,1.0
+product-category_given_correct_hazard,alcoholic beverages,66,21+,8,8,8,1.0,1.0,1.0
+product-category_given_correct_hazard,cereals and bakery products,746,21+,97,121,116,0.8016528925619835,0.8362068965517241,0.8185654008438819
+product-category_given_correct_hazard,"cocoa and cocoa preparations, coffee and tea",225,21+,36,44,41,0.8181818181818182,0.8780487804878049,0.8470588235294118
+product-category_given_correct_hazard,confectionery,196,21+,22,32,29,0.6875,0.7586206896551724,0.7213114754098361
+product-category_given_correct_hazard,"dietetic foods, food supplements, fortified foods",145,21+,22,31,24,0.7096774193548387,0.9166666666666666,0.8
+product-category_given_correct_hazard,fats and oils,23,21+,6,7,6,0.8571428571428571,1.0,0.9230769230769231
+product-category_given_correct_hazard,feed materials,7,6-20,0,1,0,0.0,,0.0
+product-category_given_correct_hazard,food additives and flavourings,8,6-20,2,2,4,1.0,0.5,0.6666666666666666
+product-category_given_correct_hazard,fruits and vegetables,587,21+,76,94,98,0.8085106382978723,0.7755102040816326,0.7916666666666666
+product-category_given_correct_hazard,herbs and spices,144,21+,16,21,20,0.7619047619047619,0.8,0.7804878048780488
+product-category_given_correct_hazard,honey and royal jelly,8,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product-category_given_correct_hazard,ices and desserts,246,21+,45,47,49,0.9574468085106383,0.9183673469387755,0.9375
+product-category_given_correct_hazard,"meat, egg and dairy products",1580,21+,233,248,263,0.9395161290322581,0.8859315589353612,0.9119373776908023
+product-category_given_correct_hazard,non-alcoholic beverages,153,21+,18,21,19,0.8571428571428571,0.9473684210526315,0.9
+product-category_given_correct_hazard,"nuts, nut products and seeds",295,21+,44,50,52,0.88,0.8461538461538461,0.8627450980392157
+product-category_given_correct_hazard,other food product / mixed,65,21+,3,12,12,0.25,0.25,0.25
+product-category_given_correct_hazard,pet feed,21,21+,1,1,2,1.0,0.5,0.6666666666666666
+product-category_given_correct_hazard,prepared dishes and snacks,525,21+,58,96,89,0.6041666666666666,0.651685393258427,0.6270270270270271
+product-category_given_correct_hazard,seafood,295,21+,54,56,59,0.9642857142857143,0.9152542372881356,0.9391304347826087
+product-category_given_correct_hazard,"soups, broths, sauces and condiments",300,21+,42,48,48,0.875,0.875,0.875
+product-category_given_correct_hazard,sugars and syrups,5,1-5,1,1,1,1.0,1.0,1.0
+hazard,Aflatoxin,11,6-20,2,2,2,1.0,1.0,1.0
+hazard,abnormal smell,5,1-5,0,0,1,,0.0,0.0
+hazard,alcohol content,3,1-5,1,1,1,1.0,1.0,1.0
+hazard,alkaloids,3,1-5,1,1,1,1.0,1.0,1.0
+hazard,allergens,14,6-20,0,17,3,0.0,0.0,0.0
+hazard,almond,73,21+,11,12,13,0.9166666666666666,0.8461538461538461,0.88
+hazard,altered organoleptic characteristics,3,1-5,0,3,0,0.0,,0.0
+hazard,amygdalin,3,1-5,1,2,1,0.5,1.0,0.6666666666666666
+hazard,"antibiotics, vet drugs",8,6-20,1,2,1,0.5,1.0,0.6666666666666666
+hazard,bacillus spp.,16,6-20,3,3,3,1.0,1.0,1.0
+hazard,bad smell / off odor,7,6-20,0,0,1,,0.0,0.0
+hazard,bone fragment,13,6-20,2,2,2,1.0,1.0,1.0
+hazard,brazil nut,5,1-5,1,1,1,1.0,1.0,1.0
+hazard,bulging packaging,24,21+,0,0,4,,0.0,0.0
+hazard,cashew,32,21+,5,6,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+hazard,celery and products thereof,8,6-20,1,1,1,1.0,1.0,1.0
+hazard,cereals,8,6-20,0,0,1,,0.0,0.0
+hazard,cereals containing gluten and products thereof,230,21+,35,41,41,0.8536585365853658,0.8536585365853658,0.8536585365853658
+hazard,chemical,6,6-20,0,0,1,,0.0,0.0
+hazard,chemical compound (high content),9,6-20,2,5,2,0.4,1.0,0.5714285714285714
+hazard,chemical compound (unauthorised),12,6-20,2,5,2,0.4,1.0,0.5714285714285714
+hazard,clostridium botulinum,43,21+,8,9,8,0.8888888888888888,1.0,0.9411764705882353
+hazard,coliforms,8,6-20,1,1,1,1.0,1.0,1.0
+hazard,compositional deviation,3,1-5,0,1,1,0.0,0.0,0.0
+hazard,contaminant,3,1-5,0,6,0,0.0,,0.0
+hazard,cronobacter spp,8,6-20,1,2,1,0.5,1.0,0.6666666666666666
+hazard,crustaceans and products thereof,19,6-20,3,6,3,0.5,1.0,0.6666666666666666
+hazard,cyclospora,11,6-20,2,2,2,1.0,1.0,1.0
+hazard,damaged packaging,8,6-20,0,1,1,0.0,0.0,0.0
+hazard,e 425 - konjac unauthorised,13,6-20,2,4,2,0.5,1.0,0.6666666666666666
+hazard,eggs and products thereof,231,21+,36,41,41,0.8780487804878049,0.8780487804878049,0.8780487804878049
+hazard,enteroviruses,11,6-20,0,0,2,,0.0,0.0
+hazard,escherichia coli,264,21+,47,50,47,0.94,1.0,0.9690721649484536
+hazard,false marketing claims,3,1-5,1,1,1,1.0,1.0,1.0
+hazard,fish and products thereof,44,21+,6,10,8,0.6,0.75,0.6666666666666666
+hazard,foreign bodies,31,21+,4,5,5,0.8,0.8,0.8
+hazard,glass fragment,96,21+,16,21,17,0.7619047619047619,0.9411764705882353,0.8421052631578947
+hazard,hazelnut,18,6-20,3,3,3,1.0,1.0,1.0
+hazard,heavy metals,33,21+,5,7,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+hazard,high content of copper,3,1-5,0,0,1,,0.0,0.0
+hazard,high content of cyanide,10,6-20,1,1,2,1.0,0.5,0.6666666666666666
+hazard,high content of vitamins,4,1-5,1,1,1,1.0,1.0,1.0
+hazard,improper conditions,15,6-20,0,0,3,,0.0,0.0
+hazard,improper packaging,5,1-5,1,1,1,1.0,1.0,1.0
+hazard,incorrect labeling,42,21+,1,5,8,0.2,0.125,0.15384615384615385
+hazard,incorrect use by dates,26,21+,4,7,5,0.5714285714285714,0.8,0.6666666666666666
+hazard,insects,24,21+,4,4,4,1.0,1.0,1.0
+hazard,inspection issues,112,21+,16,21,20,0.7619047619047619,0.8,0.7804878048780488
+hazard,insufficient labelling/documentation,21,21+,1,1,4,1.0,0.25,0.4
+hazard,labelling/misdescription,41,21+,0,0,7,,0.0,0.0
+hazard,listeria monocytogenes,739,21+,130,132,131,0.9848484848484849,0.9923664122137404,0.9885931558935361
+hazard,listeria spp,6,6-20,0,0,1,,0.0,0.0
+hazard,metal fragment,172,21+,29,31,31,0.9354838709677419,0.9354838709677419,0.9354838709677419
+hazard,microbiological contamination,19,6-20,3,7,3,0.42857142857142855,1.0,0.6
+hazard,milk and products thereof,653,21+,109,113,115,0.9646017699115044,0.9478260869565217,0.956140350877193
+hazard,misbranding,15,6-20,1,3,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+hazard,misdescription,25,21+,0,1,5,0.0,0.0,0.0
+hazard,mislabelled,6,6-20,0,2,1,0.0,0.0,0.0
+hazard,molluscs and products thereof,4,1-5,0,0,1,,0.0,0.0
+hazard,moulds,31,21+,4,4,5,1.0,0.8,0.8888888888888888
+hazard,mustard and products thereof,53,21+,10,10,10,1.0,1.0,1.0
+hazard,non compliance with HACCP,4,1-5,0,1,1,0.0,0.0,0.0
+hazard,norovirus,22,21+,4,4,4,1.0,1.0,1.0
+hazard,novel food,4,1-5,0,0,1,,0.0,0.0
+hazard,nuts,32,21+,3,9,6,0.3333333333333333,0.5,0.4
+hazard,other,113,21+,1,1,19,1.0,0.05263157894736842,0.1
+hazard,other misbranding issues,3,1-5,0,0,1,,0.0,0.0
+hazard,other not classified,38,21+,0,0,7,,0.0,0.0
+hazard,other not classified allergen hazards,3,1-5,0,2,0,0.0,,0.0
+hazard,other not classified biological hazards,14,6-20,0,2,3,0.0,0.0,0.0
+hazard,other not classified chemical hazards,25,21+,0,0,4,,0.0,0.0
+hazard,other not classified hazards for foreign bodies,9,6-20,2,7,2,0.2857142857142857,1.0,0.4444444444444444
+hazard,packaging defect,25,21+,1,5,4,0.2,0.25,0.2222222222222222
+hazard,pahs,4,1-5,0,0,1,,0.0,0.0
+hazard,paralytic shellfish poisoning (psp) toxins,3,1-5,1,1,1,1.0,1.0,1.0
+hazard,pathogenic bacteria,8,6-20,0,2,1,0.0,0.0,0.0
+hazard,patulin,11,6-20,2,2,2,1.0,1.0,1.0
+hazard,peanuts and products thereof,235,21+,39,44,42,0.8863636363636364,0.9285714285714286,0.9069767441860465
+hazard,pecan nut,19,6-20,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+hazard,pieces of wood,5,1-5,1,1,1,1.0,1.0,1.0
+hazard,pistachio nut,9,6-20,1,1,2,1.0,0.5,0.6666666666666666
+hazard,plastic fragment,229,21+,38,41,40,0.926829268292683,0.95,0.9382716049382716
+hazard,polycyclic aromatic hydrocarbons,5,1-5,1,2,1,0.5,1.0,0.6666666666666666
+hazard,poor hygienic state,7,6-20,1,1,1,1.0,1.0,1.0
+hazard,poor or insufficient controls,13,6-20,1,2,2,0.5,0.5,0.5
+hazard,processing,43,21+,5,5,8,1.0,0.625,0.7692307692307693
+hazard,product category/characteristics,4,1-5,0,0,1,,0.0,0.0
+hazard,pseudomonas spp.,6,6-20,1,1,1,1.0,1.0,1.0
+hazard,rubber fragments,31,21+,6,7,6,0.8571428571428571,1.0,0.9230769230769231
+hazard,salmonella,690,21+,118,118,122,1.0,0.9672131147540983,0.9833333333333333
+hazard,sesame seeds and products thereof,44,21+,8,9,8,0.8888888888888888,1.0,0.9411764705882353
+hazard,soybeans and products thereof,189,21+,24,24,34,1.0,0.7058823529411765,0.8275862068965517
+hazard,specified risk material (srm),10,6-20,2,2,2,1.0,1.0,1.0
+hazard,spoilage,34,21+,5,6,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+hazard,staphylococcus,10,6-20,2,2,2,1.0,1.0,1.0
+hazard,stones,8,6-20,2,2,2,1.0,1.0,1.0
+hazard,sulphates/sulphites,10,6-20,0,0,2,,0.0,0.0
+hazard,sulphur dioxide,20,6-20,0,0,3,,0.0,0.0
+hazard,sulphur dioxide and sulphites,104,21+,18,24,18,0.75,1.0,0.8571428571428571
+hazard,taste disturbance,7,6-20,1,3,1,0.3333333333333333,1.0,0.5
+hazard,too high content of tetrahydrocannabinol (THC),8,6-20,1,1,1,1.0,1.0,1.0
+hazard,toxin,23,21+,2,2,4,1.0,0.5,0.6666666666666666
+hazard,unauthorised colour sudan 4,5,1-5,1,2,1,0.5,1.0,0.6666666666666666
+hazard,unauthorised import,8,6-20,0,5,1,0.0,0.0,0.0
+hazard,unauthorised operator,3,1-5,0,2,0,0.0,,0.0
+hazard,unauthorised placing on the market,7,6-20,0,1,1,0.0,0.0,0.0
+hazard,unauthorised substance ethylene oxide,57,21+,10,10,10,1.0,1.0,1.0
+hazard,unauthorised substance sildenafil,4,1-5,1,1,1,1.0,1.0,1.0
+hazard,undeclared additive,18,6-20,3,5,3,0.6,1.0,0.75
+hazard,undeclared constituent,8,6-20,0,5,2,0.0,0.0,0.0
+hazard,vibrio spp,3,1-5,1,1,1,1.0,1.0,1.0
+hazard,virus,4,1-5,1,3,1,0.3333333333333333,1.0,0.5
+hazard,walnut,36,21+,5,6,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+hazard,yeasts,5,1-5,1,1,1,1.0,1.0,1.0
+product,Catfishes (freshwater),13,6-20,2,6,3,0.3333333333333333,0.6666666666666666,0.4444444444444444
+product,Dried pork meat,2,1-5,0,2,1,0.0,0.0,0.0
+product,Fishes not identified,39,21+,0,2,8,0.0,0.0,0.0
+product,Not classified pork meat,11,6-20,0,0,3,,0.0,0.0
+product,Precooked cooked pork meat products,10,6-20,0,1,1,0.0,0.0,0.0
+product,Saurida (generic),0,OOS,0,0,1,,0.0,0.0
+product,Veggie Burger,6,6-20,1,3,1,0.3333333333333333,1.0,0.5
+product,alfalfa sprouts,11,6-20,0,1,0,0.0,,0.0
+product,algae,6,6-20,0,0,1,,0.0,0.0
+product,almond kernels,1,1-5,0,1,1,0.0,0.0,0.0
+product,almond products,8,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product,almonds,11,6-20,0,2,0,0.0,,0.0
+product,amaranth,1,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,apple juice,11,6-20,0,3,0,0.0,,0.0
+product,apples,2,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product,apricot kernels,9,6-20,0,1,0,0.0,,0.0
+product,assorted baklava,0,OOS,0,0,1,,0.0,0.0
+product,baby food,19,6-20,2,3,2,0.6666666666666666,1.0,0.8
+product,baby food - canned,0,OOS,0,0,1,,0.0,0.0
+product,bagels,3,1-5,0,1,0,0.0,,0.0
+product,bakery products,18,6-20,1,1,4,1.0,0.25,0.4
+product,baking mix,7,6-20,3,8,3,0.375,1.0,0.5454545454545454
+product,baklava,3,1-5,0,1,0,0.0,,0.0
+product,barbecue sauce,5,1-5,0,1,0,0.0,,0.0
+product,barley,0,OOS,0,0,1,,0.0,0.0
+product,bars,16,6-20,1,2,4,0.5,0.25,0.3333333333333333
+product,basil pesto sauce,13,6-20,0,0,3,,0.0,0.0
+product,batter mix,1,1-5,1,1,1,1.0,1.0,1.0
+product,bean curd,1,1-5,0,0,1,,0.0,0.0
+product,bean sprouts,3,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,beef,28,21+,2,7,5,0.2857142857142857,0.4,0.3333333333333333
+product,beef cuts,0,OOS,0,0,1,,0.0,0.0
+product,beef meat,3,1-5,0,0,1,,0.0,0.0
+product,beef products,27,21+,1,2,5,0.5,0.2,0.2857142857142857
+product,beef tongue,1,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,beer,28,21+,4,4,4,1.0,1.0,1.0
+product,beverage,3,1-5,0,1,0,0.0,,0.0
+product,biscuits,56,21+,5,8,8,0.625,0.625,0.625
+product,bitter apricot kernels,3,1-5,1,1,1,1.0,1.0,1.0
+product,black pepper,4,1-5,0,0,1,,0.0,0.0
+product,blue cheese,15,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product,blue poppy seeds,1,1-5,0,0,1,,0.0,0.0
+product,blueberries,4,1-5,1,1,1,1.0,1.0,1.0
+product,boneless beef,2,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,bottled flavoured water,0,OOS,0,0,1,,0.0,0.0
+product,bottled mineral water,3,1-5,0,1,0,0.0,,0.0
+product,bottled natural mineral water,0,OOS,0,0,1,,0.0,0.0
+product,bottled water,11,6-20,1,5,1,0.2,1.0,0.3333333333333333
+product,bovine meat and offal,1,1-5,0,2,0,0.0,,0.0
+product,bread,33,21+,7,11,8,0.6363636363636364,0.875,0.7368421052631579
+product,bread and products therefor,9,6-20,0,0,2,,0.0,0.0
+product,breakfast cereals,17,6-20,4,5,4,0.8,1.0,0.8888888888888888
+product,brewer's yeast,2,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product,brie cheese,7,6-20,0,1,0,0.0,,0.0
+product,broccoli,10,6-20,3,3,4,1.0,0.75,0.8571428571428571
+product,brownies,6,6-20,3,4,3,0.75,1.0,0.8571428571428571
+product,bulgur,1,1-5,1,1,1,1.0,1.0,1.0
+product,buns,11,6-20,2,2,2,1.0,1.0,1.0
+product,burrito (ready to eat),6,6-20,1,5,1,0.2,1.0,0.3333333333333333
+product,butter,7,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product,cabbage,3,1-5,0,0,1,,0.0,0.0
+product,cake decoration,3,1-5,1,1,1,1.0,1.0,1.0
+product,cakes,101,21+,10,10,14,1.0,0.7142857142857143,0.8333333333333334
+product,camembert,2,1-5,2,2,2,1.0,1.0,1.0
+product,candies,38,21+,1,2,8,0.5,0.125,0.2
+product,canned chicken,2,1-5,0,1,0,0.0,,0.0
+product,canned corn,3,1-5,0,0,1,,0.0,0.0
+product,cantaloupe (fresh),1,1-5,0,1,0,0.0,,0.0
+product,carbonated apple juice,0,OOS,0,0,2,,0.0,0.0
+product,carbonated beverage,6,6-20,0,0,2,,0.0,0.0
+product,carbonated/sparkling water,1,1-5,0,0,1,,0.0,0.0
+product,cashew,8,6-20,1,1,3,1.0,0.3333333333333333,0.5
+product,cauliflower,6,6-20,0,0,1,,0.0,0.0
+product,cbd products,5,1-5,0,0,1,,0.0,0.0
+product,cereal,8,6-20,0,0,1,,0.0,0.0
+product,cereal bars,14,6-20,1,2,2,0.5,0.5,0.5
+product,cereal drink,2,1-5,1,1,1,1.0,1.0,1.0
+product,cereal-based baby food,1,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product,cereals,3,1-5,0,1,1,0.0,0.0,0.0
+product,cheddar cheese,12,6-20,2,2,2,1.0,1.0,1.0
+product,cheese,81,21+,5,7,9,0.7142857142857143,0.5555555555555556,0.625
+product,cheese &amp; onion flavoured potato crisps,0,OOS,0,0,1,,0.0,0.0
+product,cheese (taleggio capriolo),1,1-5,0,0,1,,0.0,0.0
+product,cheese sausages,1,1-5,0,0,1,,0.0,0.0
+product,cheese tray,1,1-5,0,2,0,0.0,,0.0
+product,cherries,1,1-5,1,1,1,1.0,1.0,1.0
+product,chia seeds,7,6-20,2,2,2,1.0,1.0,1.0
+product,chicken,28,21+,0,1,1,0.0,0.0,0.0
+product,chicken and chicken preparations,4,1-5,0,0,1,,0.0,0.0
+product,chicken based products,153,21+,3,4,31,0.75,0.0967741935483871,0.17142857142857143
+product,chicken breast,34,21+,2,5,6,0.4,0.3333333333333333,0.36363636363636365
+product,chicken broth,4,1-5,0,1,0,0.0,,0.0
+product,chicken meat,0,OOS,0,0,1,,0.0,0.0
+product,chicken meat products,4,1-5,0,0,1,,0.0,0.0
+product,chicken noodle soup,6,6-20,1,2,2,0.5,0.5,0.5
+product,chicken pie,5,1-5,1,3,1,0.3333333333333333,1.0,0.5
+product,chicken preparations,30,21+,0,17,4,0.0,0.0,0.0
+product,chicken products - frozen,9,6-20,0,2,1,0.0,0.0,0.0
+product,chicken slices,1,1-5,0,0,1,,0.0,0.0
+product,chicken spices,0,OOS,0,0,1,,0.0,0.0
+product,chickpeas,1,1-5,1,1,1,1.0,1.0,1.0
+product,chilled beef steaks,0,OOS,0,0,1,,0.0,0.0
+product,chilled pork meat and pork products,0,OOS,0,0,1,,0.0,0.0
+product,chilled salads,7,6-20,0,1,1,0.0,0.0,0.0
+product,chilled smoked sausages,0,OOS,0,0,1,,0.0,0.0
+product,chilli paste,2,1-5,1,1,1,1.0,1.0,1.0
+product,chilli sauce,8,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product,chillies,1,1-5,0,1,0,0.0,,0.0
+product,chocolate,19,6-20,1,1,3,1.0,0.3333333333333333,0.5
+product,chocolate and chocolate products,3,1-5,0,0,1,,0.0,0.0
+product,chocolate and strawberry flavoured cyclone milk,1,1-5,0,0,1,,0.0,0.0
+product,chocolate bars,35,21+,3,5,7,0.6,0.42857142857142855,0.5
+product,chocolate candy cookie cake,0,OOS,0,1,0,0.0,,0.0
+product,chocolate chips,7,6-20,2,3,2,0.6666666666666666,1.0,0.8
+product,chocolate confectionery,3,1-5,0,3,0,0.0,,0.0
+product,chocolate drink powder,3,1-5,0,1,0,0.0,,0.0
+product,chocolate easter eggs with filling,1,1-5,0,1,0,0.0,,0.0
+product,chocolate eggs,11,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product,chocolate products,32,21+,0,3,0,0.0,,0.0
+product,chocolate truffles,2,1-5,2,2,2,1.0,1.0,1.0
+product,chocolates,10,6-20,2,4,3,0.5,0.6666666666666666,0.5714285714285714
+product,chocolatey peanut clusters,0,OOS,0,1,0,0.0,,0.0
+product,chorizo,11,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product,chorizo sausage,3,1-5,0,1,1,0.0,0.0,0.0
+product,cider,9,6-20,2,2,2,1.0,1.0,1.0
+product,clams,4,1-5,1,1,1,1.0,1.0,1.0
+product,coconut drink,3,1-5,0,1,0,0.0,,0.0
+product,coconut juice,13,6-20,0,0,1,,0.0,0.0
+product,coconut milk,7,6-20,1,3,1,0.3333333333333333,1.0,0.5
+product,coconut oil,3,1-5,1,1,1,1.0,1.0,1.0
+product,coconuts,25,21+,1,1,4,1.0,0.25,0.4
+product,cod,3,1-5,0,0,2,,0.0,0.0
+product,cod fillets,1,1-5,0,1,0,0.0,,0.0
+product,coffee beans,7,6-20,2,2,2,1.0,1.0,1.0
+product,concentrated apples,2,1-5,0,0,1,,0.0,0.0
+product,confectionery,9,6-20,0,2,1,0.0,0.0,0.0
+product,confectionery products,0,OOS,0,0,1,,0.0,0.0
+product,cooked chicken,22,21+,0,0,1,,0.0,0.0
+product,cooked meat products,1,1-5,0,1,0,0.0,,0.0
+product,cookies,87,21+,12,13,14,0.9230769230769231,0.8571428571428571,0.8888888888888888
+product,cooking sauce,5,1-5,0,1,1,0.0,0.0,0.0
+product,coriander,8,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product,corn,31,21+,0,1,6,0.0,0.0,0.0
+product,cottage pie,1,1-5,1,1,1,1.0,1.0,1.0
+product,cotton candy,0,OOS,0,1,0,0.0,,0.0
+product,courgettes,2,1-5,1,1,1,1.0,1.0,1.0
+product,crabs,6,6-20,1,1,1,1.0,1.0,1.0
+product,crackers,22,21+,1,3,1,0.3333333333333333,1.0,0.5
+product,cream cheese,7,6-20,1,1,1,1.0,1.0,1.0
+product,croissants,4,1-5,2,2,2,1.0,1.0,1.0
+product,crumpets,0,OOS,0,1,0,0.0,,0.0
+product,cucumbers,0,OOS,0,0,1,,0.0,0.0
+product,cured pork meat,4,1-5,0,2,0,0.0,,0.0
+product,curry,14,6-20,1,1,3,1.0,0.3333333333333333,0.5
+product,curry powder,0,OOS,0,1,0,0.0,,0.0
+product,curry sauces,2,1-5,0,1,0,0.0,,0.0
+product,custard,3,1-5,3,3,3,1.0,1.0,1.0
+product,custard cream powder,0,OOS,0,0,1,,0.0,0.0
+product,dark chocolate coated almonds,7,6-20,0,1,0,0.0,,0.0
+product,dark chocolates,34,21+,4,9,7,0.4444444444444444,0.5714285714285714,0.5
+product,dates,12,6-20,3,3,3,1.0,1.0,1.0
+product,desserts,26,21+,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+product,dietary supplement,29,21+,3,6,4,0.5,0.75,0.6
+product,dip-sauce,13,6-20,4,4,5,1.0,0.8,0.8888888888888888
+product,dipping sauce,1,1-5,0,0,1,,0.0,0.0
+product,dressing,8,6-20,1,6,1,0.16666666666666666,1.0,0.2857142857142857
+product,dressing sauces,3,1-5,0,0,1,,0.0,0.0
+product,dried and candied fruit mix,0,OOS,0,0,1,,0.0,0.0
+product,dried apricot kernels,0,OOS,0,0,1,,0.0,0.0
+product,dried apricots,16,6-20,0,1,0,0.0,,0.0
+product,dried beef meat,26,21+,0,0,3,,0.0,0.0
+product,dried cranberries,3,1-5,1,1,1,1.0,1.0,1.0
+product,dried fruits,4,1-5,0,2,0,0.0,,0.0
+product,dried fruits with chocolate,3,1-5,0,1,0,0.0,,0.0
+product,dried herb powder ashwagandha (withania somnifera),1,1-5,0,0,1,,0.0,0.0
+product,dried mushrooms,8,6-20,0,1,0,0.0,,0.0
+product,dried plums,10,6-20,1,1,1,1.0,1.0,1.0
+product,dried pork sausages,1,1-5,0,0,1,,0.0,0.0
+product,dried sausage,1,1-5,0,3,0,0.0,,0.0
+product,dried shitake mushrooms (lentinula edodes),1,1-5,0,0,1,,0.0,0.0
+product,dried shrimp noodles,3,1-5,0,0,1,,0.0,0.0
+product,drink powder,1,1-5,0,1,0,0.0,,0.0
+product,drinking chocolate powder,2,1-5,0,0,1,,0.0,0.0
+product,dry ham,1,1-5,0,0,1,,0.0,0.0
+product,duck,6,6-20,0,1,1,0.0,0.0,0.0
+product,dumplings,18,6-20,2,5,2,0.4,1.0,0.5714285714285714
+product,egg protein,0,OOS,0,0,1,,0.0,0.0
+product,eggs,27,21+,7,8,8,0.875,0.875,0.875
+product,eggs and egg products,1,1-5,0,2,0,0.0,,0.0
+product,energy drink,5,1-5,0,0,2,,0.0,0.0
+product,essences and extracts,0,OOS,0,0,1,,0.0,0.0
+product,extra hot chilli peppers,0,OOS,0,0,1,,0.0,0.0
+product,fennel seeds,3,1-5,1,1,1,1.0,1.0,1.0
+product,feta cheese,10,6-20,7,7,7,1.0,1.0,1.0
+product,fish and fish products,4,1-5,0,0,2,,0.0,0.0
+product,fish pie,0,OOS,0,1,0,0.0,,0.0
+product,fish products,8,6-20,0,7,2,0.0,0.0,0.0
+product,flavoured potato chips,2,1-5,0,0,3,,0.0,0.0
+product,flavours,2,1-5,0,1,1,0.0,0.0,0.0
+product,flour,30,21+,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+product,food supplement,18,6-20,2,5,3,0.4,0.6666666666666666,0.5
+product,free range eggs,0,OOS,0,0,1,,0.0,0.0
+product,fresh beef,1,1-5,0,2,0,0.0,,0.0
+product,fresh cantaloupe,0,OOS,0,0,1,,0.0,0.0
+product,fresh cut vegetables,2,1-5,0,1,0,0.0,,0.0
+product,fresh mushrooms,25,21+,2,4,2,0.5,1.0,0.6666666666666666
+product,fresh processed beef meat products,6,6-20,0,0,1,,0.0,0.0
+product,fresh spinach,0,OOS,0,0,1,,0.0,0.0
+product,fresh strawberries,0,OOS,0,0,1,,0.0,0.0
+product,fresh vegetables,7,6-20,0,2,0,0.0,,0.0
+product,frozen apple crumbs,0,OOS,0,0,1,,0.0,0.0
+product,frozen apple pie,0,OOS,0,0,1,,0.0,0.0
+product,frozen beef lasagne,1,1-5,0,1,0,0.0,,0.0
+product,frozen beef patties,14,6-20,2,5,2,0.4,1.0,0.5714285714285714
+product,frozen beef products,6,6-20,0,0,1,,0.0,0.0
+product,frozen beef tongue,2,1-5,0,1,0,0.0,,0.0
+product,frozen berries mix,1,1-5,0,1,0,0.0,,0.0
+product,frozen breaded chicken goujons,1,1-5,0,1,0,0.0,,0.0
+product,frozen breaded cod,0,OOS,0,0,1,,0.0,0.0
+product,frozen broccoli,5,1-5,1,1,1,1.0,1.0,1.0
+product,frozen burgers,3,1-5,0,2,1,0.0,0.0,0.0
+product,frozen chicken,2,1-5,0,0,1,,0.0,0.0
+product,frozen chicken leg,0,OOS,0,0,1,,0.0,0.0
+product,frozen diced chicken roast,2,1-5,0,1,0,0.0,,0.0
+product,frozen dumplings with beef,1,1-5,1,1,1,1.0,1.0,1.0
+product,frozen dumplings with pork,3,1-5,0,1,1,0.0,0.0,0.0
+product,frozen fish fillets,6,6-20,0,3,0,0.0,,0.0
+product,frozen fish products,1,1-5,0,0,1,,0.0,0.0
+product,frozen fried rice,1,1-5,0,1,0,0.0,,0.0
+product,frozen gluten and wheat free chicken goujons,0,OOS,0,0,1,,0.0,0.0
+product,frozen hash browns,4,1-5,0,1,0,0.0,,0.0
+product,frozen mixed berries,0,OOS,0,0,1,,0.0,0.0
+product,frozen peas,8,6-20,1,1,1,1.0,1.0,1.0
+product,frozen pie,2,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,frozen pizza,14,6-20,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+product,frozen pork preparations,7,6-20,0,0,1,,0.0,0.0
+product,frozen potatoes,1,1-5,0,1,0,0.0,,0.0
+product,frozen poultry products,4,1-5,0,0,1,,0.0,0.0
+product,frozen pre-fried breaded fish portions,1,1-5,0,1,0,0.0,,0.0
+product,frozen precooked mussels,0,OOS,0,0,1,,0.0,0.0
+product,frozen ready to cook chicken,5,1-5,0,0,1,,0.0,0.0
+product,frozen ready to eat products,4,1-5,0,4,0,0.0,,0.0
+product,frozen sausage rolls,2,1-5,1,1,1,1.0,1.0,1.0
+product,frozen seafood,2,1-5,0,0,1,,0.0,0.0
+product,frozen spring rolls,1,1-5,0,1,1,0.0,0.0,0.0
+product,frozen spring rolls with vegetables,0,OOS,0,0,1,,0.0,0.0
+product,frozen vegetables,5,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,frozen vegetables mix,2,1-5,1,2,2,0.5,0.5,0.5
+product,frozen vegetarian cutlet,1,1-5,0,0,1,,0.0,0.0
+product,fruit bars,2,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,fruit juice,7,6-20,1,1,1,1.0,1.0,1.0
+product,fruit pies,5,1-5,0,1,1,0.0,0.0,0.0
+product,fruit salad,3,1-5,0,2,0,0.0,,0.0
+product,fruit snacks,2,1-5,0,0,1,,0.0,0.0
+product,fruits and vegetables,8,6-20,0,0,1,,0.0,0.0
+product,garlic powder,5,1-5,2,2,2,1.0,1.0,1.0
+product,goat cheese,4,1-5,4,4,5,1.0,0.8,0.8888888888888888
+product,golden raisins/sultanas,6,6-20,5,6,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+product,gorgonzola cheese,4,1-5,0,0,1,,0.0,0.0
+product,gouda cheese,1,1-5,0,1,0,0.0,,0.0
+product,granola,10,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product,gravy mix,3,1-5,1,1,1,1.0,1.0,1.0
+product,green bean,2,1-5,0,1,0,0.0,,0.0
+product,green pesto,4,1-5,0,0,3,,0.0,0.0
+product,grissini breadsticks,4,1-5,1,1,1,1.0,1.0,1.0
+product,ground almonds,2,1-5,2,2,2,1.0,1.0,1.0
+product,ground beef,60,21+,9,13,9,0.6923076923076923,1.0,0.8181818181818182
+product,ground black pepper,1,1-5,0,1,0,0.0,,0.0
+product,halloumi cheese,8,6-20,0,1,0,0.0,,0.0
+product,halva,7,6-20,1,1,1,1.0,1.0,1.0
+product,ham,35,21+,4,7,5,0.5714285714285714,0.8,0.6666666666666666
+product,ham slices,2,1-5,1,1,1,1.0,1.0,1.0
+product,hazelnuts,3,1-5,4,4,4,1.0,1.0,1.0
+product,herbal supplement,0,OOS,0,0,1,,0.0,0.0
+product,herbal tea,1,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product,herbs and spices,0,OOS,0,0,1,,0.0,0.0
+product,herring,9,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product,honey,6,6-20,0,1,1,0.0,0.0,0.0
+product,horseradish in jars,3,1-5,1,1,1,1.0,1.0,1.0
+product,horses,1,1-5,1,1,1,1.0,1.0,1.0
+product,hot dog sausages,2,1-5,0,3,1,0.0,0.0,0.0
+product,hot dogs,7,6-20,0,0,2,,0.0,0.0
+product,hot sauce,1,1-5,0,0,1,,0.0,0.0
+product,houmous,0,OOS,0,0,1,,0.0,0.0
+product,ice cream,205,21+,36,36,41,1.0,0.8780487804878049,0.935064935064935
+product,ice cream cones,1,1-5,0,2,0,0.0,,0.0
+product,iced fruit tea,0,OOS,0,0,1,,0.0,0.0
+product,iced tea,2,1-5,0,1,0,0.0,,0.0
+product,ices and desserts,2,1-5,0,3,0,0.0,,0.0
+product,infant food,1,1-5,0,0,1,,0.0,0.0
+product,infant formula,15,6-20,3,3,3,1.0,1.0,1.0
+product,instant coffee,5,1-5,1,1,1,1.0,1.0,1.0
+product,instant noodles,7,6-20,0,4,0,0.0,,0.0
+product,jellies,26,21+,6,7,6,0.8571428571428571,1.0,0.9230769230769231
+product,jerky products,1,1-5,0,2,1,0.0,0.0,0.0
+product,juice drink,4,1-5,0,1,0,0.0,,0.0
+product,kale,8,6-20,1,1,1,1.0,1.0,1.0
+product,kefta (frozen meatballs),1,1-5,0,1,0,0.0,,0.0
+product,lamb,7,6-20,2,3,2,0.6666666666666666,1.0,0.8
+product,lemonade (lemon soda),2,1-5,0,1,0,0.0,,0.0
+product,lentils,2,1-5,1,1,1,1.0,1.0,1.0
+product,limes,1,1-5,0,0,1,,0.0,0.0
+product,luncheon meat,1,1-5,0,1,0,0.0,,0.0
+product,macadamia nuts,12,6-20,2,2,2,1.0,1.0,1.0
+product,maize,4,1-5,2,2,2,1.0,1.0,1.0
+product,mango,7,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product,margarine,2,1-5,2,2,2,1.0,1.0,1.0
+product,marinated chicken meat,4,1-5,0,1,1,0.0,0.0,0.0
+product,marshmalows,4,1-5,1,1,1,1.0,1.0,1.0
+product,mashed chickpeas (hummus),10,6-20,4,5,4,0.8,1.0,0.8888888888888888
+product,meal replacement,1,1-5,0,2,0,0.0,,0.0
+product,meat and meat products (other than poultry),8,6-20,0,2,1,0.0,0.0,0.0
+product,meat preparations,1,1-5,0,3,1,0.0,0.0,0.0
+product,meatballs,0,OOS,0,1,0,0.0,,0.0
+product,meatloaf,3,1-5,1,1,1,1.0,1.0,1.0
+product,mechanically separated chicken meat,1,1-5,1,1,1,1.0,1.0,1.0
+product,melon seeds,3,1-5,1,1,1,1.0,1.0,1.0
+product,melons,1,1-5,0,0,1,,0.0,0.0
+product,milk,40,21+,5,6,5,0.8333333333333334,1.0,0.9090909090909091
+product,milk chocolate covered raisins,10,6-20,2,2,2,1.0,1.0,1.0
+product,milk chocolates,15,6-20,2,4,4,0.5,0.5,0.5
+product,milk powder,6,6-20,1,1,1,1.0,1.0,1.0
+product,milk products,3,1-5,0,0,1,,0.0,0.0
+product,milk proteins,5,1-5,0,0,2,,0.0,0.0
+product,minced beef,5,1-5,0,0,1,,0.0,0.0
+product,minced pork,8,6-20,0,1,0,0.0,,0.0
+product,minced pork meat,0,OOS,0,0,1,,0.0,0.0
+product,mineral water,3,1-5,0,0,1,,0.0,0.0
+product,mint sauce,0,OOS,0,0,1,,0.0,0.0
+product,mitragyna speciosa (kratom),9,6-20,3,3,3,1.0,1.0,1.0
+product,mixed nuts,2,1-5,1,1,1,1.0,1.0,1.0
+product,mixed salad,1,1-5,0,0,2,,0.0,0.0
+product,mixed vegetables,5,1-5,0,1,1,0.0,0.0,0.0
+product,mouth freshener,0,OOS,0,0,1,,0.0,0.0
+product,muesli,14,6-20,0,1,0,0.0,,0.0
+product,muffins,11,6-20,3,5,3,0.6,1.0,0.75
+product,multi vitamin food supplement,1,1-5,1,1,1,1.0,1.0,1.0
+product,mushrooms,8,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product,mussels,2,1-5,0,2,0,0.0,,0.0
+product,nacho chips,1,1-5,0,1,0,0.0,,0.0
+product,natural breakfast bar,0,OOS,0,0,1,,0.0,0.0
+product,natural mineral water,0,OOS,0,0,1,,0.0,0.0
+product,natural seed mix,0,OOS,0,0,1,,0.0,0.0
+product,non diary cream,0,OOS,0,0,1,,0.0,0.0
+product,noodle,4,1-5,0,2,3,0.0,0.0,0.0
+product,noodles,17,6-20,1,1,4,1.0,0.25,0.4
+product,nut and fruit mixture,3,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product,nut mix,2,1-5,1,1,1,1.0,1.0,1.0
+product,nut snack (chanachur),0,OOS,0,0,1,,0.0,0.0
+product,nutrition shake,1,1-5,0,0,1,,0.0,0.0
+product,nuts,6,6-20,0,0,2,,0.0,0.0
+product,nuts mix,3,1-5,0,4,0,0.0,,0.0
+product,"nuts, nut products and seeds",1,1-5,0,0,1,,0.0,0.0
+product,oats,9,6-20,1,1,1,1.0,1.0,1.0
+product,olive oil,5,1-5,1,1,1,1.0,1.0,1.0
+product,olives,6,6-20,3,3,3,1.0,1.0,1.0
+product,onions,27,21+,2,3,2,0.6666666666666666,1.0,0.8
+product,orange juice,2,1-5,0,0,1,,0.0,0.0
+product,organic porridge flakes,0,OOS,0,0,1,,0.0,0.0
+product,other dairy products,24,21+,2,2,2,1.0,1.0,1.0
+product,other food additives and flavourings,0,OOS,0,0,1,,0.0,0.0
+product,other food product / mixed,1,1-5,0,3,0,0.0,,0.0
+product,other not classified meat products,40,21+,0,5,14,0.0,0.0,0.0
+product,other types of meat,21,21+,0,0,4,,0.0,0.0
+product,oysters,19,6-20,4,4,4,1.0,1.0,1.0
+product,palm oil,7,6-20,2,2,2,1.0,1.0,1.0
+product,pancakes,12,6-20,1,1,1,1.0,1.0,1.0
+product,pasta,22,21+,1,3,1,0.3333333333333333,1.0,0.5
+product,pasta salad,9,6-20,1,1,1,1.0,1.0,1.0
+product,pasta sauce,5,1-5,3,3,3,1.0,1.0,1.0
+product,pastry,7,6-20,0,0,1,,0.0,0.0
+product,pastry products,22,21+,0,4,0,0.0,,0.0
+product,pea shoots,2,1-5,1,1,1,1.0,1.0,1.0
+product,peanut butter,0,OOS,0,3,0,0.0,,0.0
+product,peanuts,56,21+,3,4,8,0.75,0.375,0.5
+product,pecan nuts,0,OOS,0,0,1,,0.0,0.0
+product,pecorino cheese,2,1-5,0,1,0,0.0,,0.0
+product,pepperoni,2,1-5,1,1,1,1.0,1.0,1.0
+product,pesto,5,1-5,0,7,0,0.0,,0.0
+product,pet feed,21,21+,2,2,2,1.0,1.0,1.0
+product,pickled cucumber,1,1-5,0,1,0,0.0,,0.0
+product,pickled vegetables,1,1-5,0,2,0,0.0,,0.0
+product,pickles,0,OOS,0,0,1,,0.0,0.0
+product,pickles (vegetables and fruits),0,OOS,0,0,1,,0.0,0.0
+product,pig meat - pork,17,6-20,0,2,3,0.0,0.0,0.0
+product,pigeon,0,OOS,0,0,1,,0.0,0.0
+product,pineapples,1,1-5,1,1,1,1.0,1.0,1.0
+product,pistachio nuts,37,21+,7,7,7,1.0,1.0,1.0
+product,pizza,17,6-20,0,1,0,0.0,,0.0
+product,plum bread & butter pudding,0,OOS,0,1,0,0.0,,0.0
+product,plum bread &amp; butter pudding,1,1-5,0,0,1,,0.0,0.0
+product,pop corn,3,1-5,0,4,0,0.0,,0.0
+product,poppy,5,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product,pork,0,OOS,0,1,0,0.0,,0.0
+product,pork fillets,1,1-5,0,1,0,0.0,,0.0
+product,pork loins - frozen,1,1-5,0,1,0,0.0,,0.0
+product,pork preparation,8,6-20,3,8,8,0.375,0.375,0.375
+product,pork sausage,27,21+,5,7,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+product,pork shoulder,1,1-5,0,0,1,,0.0,0.0
+product,pork stuffing,0,OOS,0,1,0,0.0,,0.0
+product,pork tenderloins,0,OOS,0,0,1,,0.0,0.0
+product,porridge,0,OOS,0,0,1,,0.0,0.0
+product,potato chips,29,21+,5,10,8,0.5,0.625,0.5555555555555556
+product,potato croquettes,2,1-5,1,1,1,1.0,1.0,1.0
+product,potato salad,13,6-20,2,2,2,1.0,1.0,1.0
+product,potato snack,0,OOS,0,0,2,,0.0,0.0
+product,potatoes,11,6-20,0,1,1,0.0,0.0,0.0
+product,poultry,3,1-5,0,2,1,0.0,0.0,0.0
+product,poultry meat,1,1-5,0,1,0,0.0,,0.0
+product,poultry meat and poultry meat products,3,1-5,0,0,1,,0.0,0.0
+product,prawns,9,6-20,3,3,3,1.0,1.0,1.0
+product,precooked cooked beef meat products,21,21+,0,1,0,0.0,,0.0
+product,prepacked salad,4,1-5,0,1,0,0.0,,0.0
+product,prepared dish,14,6-20,0,0,2,,0.0,0.0
+product,prepared dish with chicken,1,1-5,0,2,0,0.0,,0.0
+product,prepared dishes,4,1-5,0,8,1,0.0,0.0,0.0
+product,prepared dishes and snacks,10,6-20,0,0,1,,0.0,0.0
+product,prepared salads,14,6-20,1,11,2,0.09090909090909091,0.5,0.15384615384615385
+product,pretzel stick,4,1-5,1,1,1,1.0,1.0,1.0
+product,pretzels,4,1-5,1,1,1,1.0,1.0,1.0
+product,probiotic food supplement,3,1-5,0,1,0,0.0,,0.0
+product,probiotics for babies and children,0,OOS,0,0,1,,0.0,0.0
+product,protein balls,4,1-5,1,1,1,1.0,1.0,1.0
+product,protein bar,14,6-20,3,4,4,0.75,0.75,0.75
+product,protein bars,2,1-5,0,1,0,0.0,,0.0
+product,protein drink,3,1-5,0,1,0,0.0,,0.0
+product,protein powder,9,6-20,1,5,1,0.2,1.0,0.3333333333333333
+product,pâté,11,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product,quorn preparation,2,1-5,0,1,1,0.0,0.0,0.0
+product,ravioli,10,6-20,4,4,4,1.0,1.0,1.0
+product,raw beef meat,23,21+,5,5,6,1.0,0.8333333333333334,0.9090909090909091
+product,raw milk,8,6-20,1,1,1,1.0,1.0,1.0
+product,raw milk cheese reblochon,1,1-5,1,1,1,1.0,1.0,1.0
+product,raw pork meat and raw pork meat preparations,1,1-5,0,0,1,,0.0,0.0
+product,raw sausage,0,OOS,0,0,1,,0.0,0.0
+product,ready to eat - cook meals,84,21+,2,5,19,0.4,0.10526315789473684,0.16666666666666666
+product,ready to eat meat product,1,1-5,0,1,1,0.0,0.0,0.0
+product,ready-to-eat breaded chicken products,0,OOS,0,1,0,0.0,,0.0
+product,rice,5,1-5,0,2,1,0.0,0.0,0.0
+product,rice cakes,5,1-5,1,1,1,1.0,1.0,1.0
+product,rice cereal for children,1,1-5,1,1,1,1.0,1.0,1.0
+product,rice crackers,11,6-20,1,1,1,1.0,1.0,1.0
+product,rice flakes,2,1-5,0,1,0,0.0,,0.0
+product,rice flour,1,1-5,0,1,0,0.0,,0.0
+product,rice meal,2,1-5,0,0,1,,0.0,0.0
+product,rice preparation,0,OOS,0,0,1,,0.0,0.0
+product,rice snack,8,6-20,0,1,0,0.0,,0.0
+product,rice sticks,1,1-5,1,1,1,1.0,1.0,1.0
+product,ricotta cheese,4,1-5,1,1,1,1.0,1.0,1.0
+product,roast beef,0,OOS,0,1,0,0.0,,0.0
+product,rosemary,0,OOS,0,0,1,,0.0,0.0
+product,royal jelly,0,OOS,0,0,1,,0.0,0.0
+product,rye bread,0,OOS,0,0,1,,0.0,0.0
+product,salad dressing,4,1-5,0,0,4,,0.0,0.0
+product,salads,61,21+,4,9,9,0.4444444444444444,0.4444444444444444,0.4444444444444444
+product,salami,18,6-20,1,1,1,1.0,1.0,1.0
+product,salmon,58,21+,9,9,11,1.0,0.8181818181818182,0.9
+product,salt,5,1-5,1,1,1,1.0,1.0,1.0
+product,salt &amp; vinegar protein puffs,0,OOS,0,0,1,,0.0,0.0
+product,sandwich filling,1,1-5,1,1,1,1.0,1.0,1.0
+product,sandwiches,47,21+,6,6,8,1.0,0.75,0.8571428571428571
+product,sardines,3,1-5,1,1,1,1.0,1.0,1.0
+product,satay sauce,0,OOS,0,0,1,,0.0,0.0
+product,sauce,29,21+,2,6,3,0.3333333333333333,0.6666666666666666,0.4444444444444444
+product,sauces,20,6-20,0,0,3,,0.0,0.0
+product,saury,0,OOS,0,0,1,,0.0,0.0
+product,sausage,42,21+,3,18,4,0.16666666666666666,0.75,0.2727272727272727
+product,sausage (mettwurst in german),0,OOS,0,0,1,,0.0,0.0
+product,sausage products,12,6-20,1,2,4,0.5,0.25,0.3333333333333333
+product,seafood,5,1-5,1,2,2,0.5,0.5,0.5
+product,seafood products,2,1-5,0,0,1,,0.0,0.0
+product,seasoning,15,6-20,0,4,1,0.0,0.0,0.0
+product,seasoning blends,1,1-5,0,1,1,0.0,0.0,0.0
+product,seasoning mix,2,1-5,0,0,1,,0.0,0.0
+product,seaweed preparations,2,1-5,0,1,0,0.0,,0.0
+product,sesame,7,6-20,0,0,1,,0.0,0.0
+product,sesame seeds,11,6-20,2,2,2,1.0,1.0,1.0
+product,shrimps,20,6-20,3,3,5,1.0,0.6,0.75
+product,sliced ham,7,6-20,1,3,2,0.3333333333333333,0.5,0.4
+product,sliced mushrooms,0,OOS,0,0,1,,0.0,0.0
+product,smoked sausage,9,6-20,2,6,3,0.3333333333333333,0.6666666666666666,0.4444444444444444
+product,smoothie,1,1-5,1,1,1,1.0,1.0,1.0
+product,snack mix,17,6-20,0,0,4,,0.0,0.0
+product,snacks (various),18,6-20,1,9,5,0.1111111111111111,0.2,0.14285714285714285
+product,soft ripened cheese,1,1-5,1,1,1,1.0,1.0,1.0
+product,sorbets,2,1-5,1,1,1,1.0,1.0,1.0
+product,soup,53,21+,11,13,12,0.8461538461538461,0.9166666666666666,0.88
+product,soy sauce,5,1-5,1,1,1,1.0,1.0,1.0
+product,soya product,1,1-5,0,1,0,0.0,,0.0
+product,soybean,2,1-5,2,2,2,1.0,1.0,1.0
+product,spice mix,5,1-5,0,3,1,0.0,0.0,0.0
+product,spice mixture,2,1-5,0,1,0,0.0,,0.0
+product,spices,3,1-5,1,3,1,0.3333333333333333,1.0,0.5
+product,spinach,1,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product,spinach leaves,1,1-5,0,1,0,0.0,,0.0
+product,spread,5,1-5,1,3,1,0.3333333333333333,1.0,0.5
+product,spreads,5,1-5,0,0,1,,0.0,0.0
+product,spring rolls,17,6-20,0,1,0,0.0,,0.0
+product,spring water,4,1-5,1,1,1,1.0,1.0,1.0
+product,sprinkles,2,1-5,0,0,1,,0.0,0.0
+product,sprouts,9,6-20,0,2,1,0.0,0.0,0.0
+product,squid,2,1-5,1,1,1,1.0,1.0,1.0
+product,starch,1,1-5,1,1,1,1.0,1.0,1.0
+product,structured/textured fish meat products or fish paste,2,1-5,0,1,0,0.0,,0.0
+product,sugar,3,1-5,1,1,1,1.0,1.0,1.0
+product,sugar snap peas,0,OOS,0,0,1,,0.0,0.0
+product,sultanas,1,1-5,0,1,1,0.0,0.0,0.0
+product,sun dried apricots,0,OOS,0,0,1,,0.0,0.0
+product,sunflower seed,27,21+,4,8,4,0.5,1.0,0.6666666666666666
+product,sweet potato snack,0,OOS,0,0,1,,0.0,0.0
+product,sweeteners,2,1-5,1,1,1,1.0,1.0,1.0
+product,sweets,6,6-20,1,2,2,0.5,0.5,0.5
+product,tahini,25,21+,1,1,2,1.0,0.5,0.6666666666666666
+product,tallegio (cheese),1,1-5,0,1,0,0.0,,0.0
+product,tapioca chips,1,1-5,0,1,0,0.0,,0.0
+product,tea,7,6-20,1,2,2,0.5,0.5,0.5
+product,testosterone booster,1,1-5,0,0,1,,0.0,0.0
+product,thermal processed beef meat,23,21+,0,0,4,,0.0,0.0
+product,thermal processed pork meat,44,21+,0,1,11,0.0,0.0,0.0
+product,tilapia,2,1-5,1,1,1,1.0,1.0,1.0
+product,tofu,8,6-20,1,3,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+product,tofu basilico,0,OOS,0,0,1,,0.0,0.0
+product,tomato sauce,5,1-5,0,1,1,0.0,0.0,0.0
+product,tomatoes,3,1-5,0,0,1,,0.0,0.0
+product,tortilla,2,1-5,0,1,0,0.0,,0.0
+product,tortilla chips,7,6-20,2,2,2,1.0,1.0,1.0
+product,trouts,4,1-5,1,1,1,1.0,1.0,1.0
+product,tuna,15,6-20,3,3,3,1.0,1.0,1.0
+product,turbot flatfish (psetta maxima),1,1-5,1,1,1,1.0,1.0,1.0
+product,turkey,4,1-5,0,4,1,0.0,0.0,0.0
+product,turkey and cheese lunch kits,0,OOS,0,1,0,0.0,,0.0
+product,turkey and turkey preparations,27,21+,0,2,7,0.0,0.0,0.0
+product,turkey based products,5,1-5,1,2,4,0.5,0.25,0.3333333333333333
+product,various bakery products,3,1-5,0,0,1,,0.0,0.0
+product,various beef products,3,1-5,0,0,1,,0.0,0.0
+product,various chilled or frozen pork products,1,1-5,0,0,1,,0.0,0.0
+product,various fish products,1,1-5,0,1,0,0.0,,0.0
+product,various meat products,3,1-5,0,5,1,0.0,0.0,0.0
+product,various prepared dishes,2,1-5,0,2,0,0.0,,0.0
+product,various ready-to-eat meat products,1,1-5,0,2,0,0.0,,0.0
+product,various vegetable preparations,1,1-5,0,1,0,0.0,,0.0
+product,veal meat and offals,1,1-5,0,0,1,,0.0,0.0
+product,vegetable based products,3,1-5,0,0,2,,0.0,0.0
+product,vegetable burger,1,1-5,0,0,1,,0.0,0.0
+product,vegetable cheese,1,1-5,0,1,0,0.0,,0.0
+product,vegetable mix,4,1-5,0,1,0,0.0,,0.0
+product,vegetable ready to eat meals,3,1-5,0,0,1,,0.0,0.0
+product,vegetable snack,1,1-5,0,4,0,0.0,,0.0
+product,vegetables,2,1-5,0,1,1,0.0,0.0,0.0
+product,venison salami,0,OOS,0,0,1,,0.0,0.0
+product,vitamins,1,1-5,0,0,1,,0.0,0.0
+product,vitamins supplement,2,1-5,0,1,0,0.0,,0.0
+product,vodka,2,1-5,1,1,1,1.0,1.0,1.0
+product,wafers,4,1-5,1,3,1,0.3333333333333333,1.0,0.5
+product,waffles,7,6-20,0,0,1,,0.0,0.0
+product,walnuts,7,6-20,0,0,1,,0.0,0.0
+product,wasabi peas,0,OOS,0,0,1,,0.0,0.0
+product,white chocolate,2,1-5,0,1,1,0.0,0.0,0.0
+product,whole chicken,1,1-5,0,1,0,0.0,,0.0
+product,wine,15,6-20,9,9,9,1.0,1.0,1.0
+product,wraps,16,6-20,3,3,4,1.0,0.75,0.8571428571428571
+product,yeast powder,0,OOS,0,0,1,,0.0,0.0
+product,yoghurt,33,21+,7,8,7,0.875,1.0,0.9333333333333333
+product,yoghurt-like soya-based products containing bacteria cultures,0,OOS,0,0,1,,0.0,0.0
+product,yogurt raisins,2,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,Catfishes (freshwater),13,6-20,0,2,1,0.0,0.0,0.0
+product_given_correct_hazard,Dried pork meat,2,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,Fishes not identified,39,21+,0,2,5,0.0,0.0,0.0
+product_given_correct_hazard,Not classified pork meat,11,6-20,0,0,2,,0.0,0.0
+product_given_correct_hazard,Precooked cooked pork meat products,10,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,Saurida (generic),0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,Veggie Burger,6,6-20,1,3,1,0.3333333333333333,1.0,0.5
+product_given_correct_hazard,alfalfa sprouts,11,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,almond kernels,1,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,almond products,8,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,almonds,11,6-20,0,2,0,0.0,,0.0
+product_given_correct_hazard,amaranth,1,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,apple juice,11,6-20,0,3,0,0.0,,0.0
+product_given_correct_hazard,apples,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,assorted baklava,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,baby food,19,6-20,2,3,2,0.6666666666666666,1.0,0.8
+product_given_correct_hazard,baby food - canned,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,bagels,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,bakery products,18,6-20,1,1,4,1.0,0.25,0.4
+product_given_correct_hazard,baking mix,7,6-20,3,7,3,0.42857142857142855,1.0,0.6
+product_given_correct_hazard,baklava,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,barley,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,bars,16,6-20,1,2,4,0.5,0.25,0.3333333333333333
+product_given_correct_hazard,basil pesto sauce,13,6-20,0,0,3,,0.0,0.0
+product_given_correct_hazard,batter mix,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,bean curd,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,bean sprouts,3,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,beef,28,21+,2,7,5,0.2857142857142857,0.4,0.3333333333333333
+product_given_correct_hazard,beef cuts,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,beef meat,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,beef products,27,21+,1,2,3,0.5,0.3333333333333333,0.4
+product_given_correct_hazard,beef tongue,1,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,beer,28,21+,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,beverage,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,biscuits,56,21+,4,7,7,0.5714285714285714,0.5714285714285714,0.5714285714285714
+product_given_correct_hazard,bitter apricot kernels,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,blue cheese,15,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,blue poppy seeds,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,blueberries,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,boneless beef,2,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,bottled flavoured water,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,bottled mineral water,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,bottled natural mineral water,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,bottled water,11,6-20,1,5,1,0.2,1.0,0.3333333333333333
+product_given_correct_hazard,bovine meat and offal,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,bread,33,21+,6,10,7,0.6,0.8571428571428571,0.7058823529411765
+product_given_correct_hazard,bread and products therefor,9,6-20,0,0,2,,0.0,0.0
+product_given_correct_hazard,breakfast cereals,17,6-20,4,5,4,0.8,1.0,0.8888888888888888
+product_given_correct_hazard,brewer's yeast,2,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,brie cheese,7,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,broccoli,10,6-20,3,3,3,1.0,1.0,1.0
+product_given_correct_hazard,brownies,6,6-20,3,4,3,0.75,1.0,0.8571428571428571
+product_given_correct_hazard,bulgur,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,buns,11,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,burrito (ready to eat),6,6-20,1,5,1,0.2,1.0,0.3333333333333333
+product_given_correct_hazard,butter,7,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,cabbage,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,cakes,101,21+,10,10,13,1.0,0.7692307692307693,0.8695652173913043
+product_given_correct_hazard,camembert,2,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,candies,38,21+,1,2,7,0.5,0.14285714285714285,0.2222222222222222
+product_given_correct_hazard,canned chicken,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,canned corn,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,cantaloupe (fresh),1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,carbonated apple juice,0,OOS,0,0,2,,0.0,0.0
+product_given_correct_hazard,carbonated beverage,6,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,carbonated/sparkling water,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,cashew,8,6-20,0,0,2,,0.0,0.0
+product_given_correct_hazard,cauliflower,6,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,cbd products,5,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,cereal,8,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,cereal bars,14,6-20,1,2,2,0.5,0.5,0.5
+product_given_correct_hazard,cereal drink,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,cereal-based baby food,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,cereals,3,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,cheddar cheese,12,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,cheese,81,21+,5,7,9,0.7142857142857143,0.5555555555555556,0.625
+product_given_correct_hazard,cheese &amp; onion flavoured potato crisps,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,cheese (taleggio capriolo),1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,cheese sausages,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,cheese tray,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,cherries,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,chia seeds,7,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,chicken,28,21+,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,chicken and chicken preparations,4,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,chicken based products,153,21+,3,4,25,0.75,0.12,0.20689655172413793
+product_given_correct_hazard,chicken breast,34,21+,1,3,5,0.3333333333333333,0.2,0.25
+product_given_correct_hazard,chicken meat,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,chicken noodle soup,6,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,chicken pie,5,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,chicken preparations,30,21+,0,15,2,0.0,0.0,0.0
+product_given_correct_hazard,chicken products - frozen,9,6-20,0,2,1,0.0,0.0,0.0
+product_given_correct_hazard,chicken slices,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,chicken spices,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,chickpeas,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,chilled beef steaks,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,chilled pork meat and pork products,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,chilled salads,7,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,chilled smoked sausages,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,chilli paste,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,chilli sauce,8,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,chillies,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,chocolate,19,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,chocolate and chocolate products,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,chocolate bars,35,21+,3,4,7,0.75,0.42857142857142855,0.5454545454545454
+product_given_correct_hazard,chocolate candy cookie cake,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,chocolate chips,7,6-20,2,3,2,0.6666666666666666,1.0,0.8
+product_given_correct_hazard,chocolate confectionery,3,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,chocolate drink powder,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,chocolate eggs,11,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,chocolate products,32,21+,0,3,0,0.0,,0.0
+product_given_correct_hazard,chocolate truffles,2,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,chocolates,10,6-20,2,4,3,0.5,0.6666666666666666,0.5714285714285714
+product_given_correct_hazard,chocolatey peanut clusters,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,chorizo,11,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,chorizo sausage,3,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,cider,9,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,clams,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,coconut drink,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,coconut juice,13,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,coconut milk,7,6-20,1,3,1,0.3333333333333333,1.0,0.5
+product_given_correct_hazard,coconuts,25,21+,1,1,4,1.0,0.25,0.4
+product_given_correct_hazard,cod,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,cod fillets,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,coffee beans,7,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,concentrated apples,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,confectionery,9,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,confectionery products,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,cooked chicken,22,21+,0,0,1,,0.0,0.0
+product_given_correct_hazard,cooked meat products,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,cookies,87,21+,8,9,9,0.8888888888888888,0.8888888888888888,0.8888888888888888
+product_given_correct_hazard,cooking sauce,5,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,coriander,8,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,corn,31,21+,0,1,6,0.0,0.0,0.0
+product_given_correct_hazard,cottage pie,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,cotton candy,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,courgettes,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,crabs,6,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,crackers,22,21+,1,3,1,0.3333333333333333,1.0,0.5
+product_given_correct_hazard,cream cheese,7,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,croissants,4,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,crumpets,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,cucumbers,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,cured pork meat,4,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,curry,14,6-20,1,1,3,1.0,0.3333333333333333,0.5
+product_given_correct_hazard,curry powder,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,curry sauces,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,custard,3,1-5,3,3,3,1.0,1.0,1.0
+product_given_correct_hazard,custard cream powder,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,dark chocolate coated almonds,7,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,dark chocolates,34,21+,3,8,6,0.375,0.5,0.42857142857142855
+product_given_correct_hazard,desserts,26,21+,1,2,2,0.5,0.5,0.5
+product_given_correct_hazard,dietary supplement,29,21+,3,6,3,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,dip-sauce,13,6-20,3,3,4,1.0,0.75,0.8571428571428571
+product_given_correct_hazard,dressing,8,6-20,1,4,1,0.25,1.0,0.4
+product_given_correct_hazard,dressing sauces,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,dried and candied fruit mix,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,dried apricots,16,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,dried beef meat,26,21+,0,0,2,,0.0,0.0
+product_given_correct_hazard,dried cranberries,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,dried fruits,4,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,dried fruits with chocolate,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,dried herb powder ashwagandha (withania somnifera),1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,dried mushrooms,8,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,dried sausage,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,dried shitake mushrooms (lentinula edodes),1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,drink powder,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,drinking chocolate powder,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,dry ham,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,duck,6,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,dumplings,18,6-20,1,3,1,0.3333333333333333,1.0,0.5
+product_given_correct_hazard,egg protein,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,eggs,27,21+,7,8,8,0.875,0.875,0.875
+product_given_correct_hazard,eggs and egg products,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,energy drink,5,1-5,0,0,2,,0.0,0.0
+product_given_correct_hazard,essences and extracts,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,extra hot chilli peppers,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,fennel seeds,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,feta cheese,10,6-20,6,6,6,1.0,1.0,1.0
+product_given_correct_hazard,fish and fish products,4,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,fish pie,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,fish products,8,6-20,0,4,1,0.0,0.0,0.0
+product_given_correct_hazard,flavoured potato chips,2,1-5,0,0,3,,0.0,0.0
+product_given_correct_hazard,flavours,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,flour,30,21+,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+product_given_correct_hazard,food supplement,18,6-20,2,5,3,0.4,0.6666666666666666,0.5
+product_given_correct_hazard,free range eggs,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,fresh beef,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,fresh cantaloupe,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,fresh cut vegetables,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,fresh mushrooms,25,21+,2,4,2,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,fresh spinach,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,fresh strawberries,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,fresh vegetables,7,6-20,0,2,0,0.0,,0.0
+product_given_correct_hazard,frozen apple crumbs,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen apple pie,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen beef patties,14,6-20,2,4,2,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,frozen beef products,6,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen beef tongue,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,frozen breaded cod,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen broccoli,5,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,frozen burgers,3,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,frozen chicken,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen chicken leg,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen diced chicken roast,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,frozen dumplings with beef,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,frozen dumplings with pork,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,frozen fish fillets,6,6-20,0,2,0,0.0,,0.0
+product_given_correct_hazard,frozen fish products,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen fried rice,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,frozen hash browns,4,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,frozen peas,8,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,frozen pie,2,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,frozen pizza,14,6-20,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+product_given_correct_hazard,frozen potatoes,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,frozen poultry products,4,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen pre-fried breaded fish portions,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,frozen precooked mussels,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen ready to cook chicken,5,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen ready to eat products,4,1-5,0,3,0,0.0,,0.0
+product_given_correct_hazard,frozen sausage rolls,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,frozen seafood,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen spring rolls,1,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,frozen spring rolls with vegetables,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,frozen vegetables,5,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,frozen vegetables mix,2,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,frozen vegetarian cutlet,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,fruit bars,2,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,fruit juice,7,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,fruit pies,5,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,fruit salad,3,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,fruit snacks,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,fruits and vegetables,8,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,garlic powder,5,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,goat cheese,4,1-5,4,4,5,1.0,0.8,0.8888888888888888
+product_given_correct_hazard,golden raisins/sultanas,6,6-20,5,6,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+product_given_correct_hazard,gorgonzola cheese,4,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,gouda cheese,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,granola,10,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,gravy mix,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,green bean,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,green pesto,4,1-5,0,0,2,,0.0,0.0
+product_given_correct_hazard,grissini breadsticks,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,ground almonds,2,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,ground beef,60,21+,9,12,9,0.75,1.0,0.8571428571428571
+product_given_correct_hazard,halloumi cheese,8,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,halva,7,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,ham,35,21+,3,6,4,0.5,0.75,0.6
+product_given_correct_hazard,ham slices,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,hazelnuts,3,1-5,4,4,4,1.0,1.0,1.0
+product_given_correct_hazard,herbal supplement,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,herbal tea,1,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,herring,9,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,honey,6,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,horseradish in jars,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,horses,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,hot dog sausages,2,1-5,0,3,1,0.0,0.0,0.0
+product_given_correct_hazard,hot dogs,7,6-20,0,0,2,,0.0,0.0
+product_given_correct_hazard,hot sauce,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,houmous,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,ice cream,205,21+,35,35,40,1.0,0.875,0.9333333333333333
+product_given_correct_hazard,ice cream cones,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,ices and desserts,2,1-5,0,3,0,0.0,,0.0
+product_given_correct_hazard,infant food,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,infant formula,15,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,instant coffee,5,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,instant noodles,7,6-20,0,4,0,0.0,,0.0
+product_given_correct_hazard,jellies,26,21+,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,jerky products,1,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,juice drink,4,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,kefta (frozen meatballs),1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,lentils,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,limes,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,luncheon meat,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,macadamia nuts,12,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,maize,4,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,mango,7,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,margarine,2,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,marinated chicken meat,4,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,marshmalows,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,mashed chickpeas (hummus),10,6-20,4,5,4,0.8,1.0,0.8888888888888888
+product_given_correct_hazard,meal replacement,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,meat and meat products (other than poultry),8,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,meat preparations,1,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,meatballs,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,meatloaf,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,mechanically separated chicken meat,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,melon seeds,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,melons,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,milk,40,21+,3,4,3,0.75,1.0,0.8571428571428571
+product_given_correct_hazard,milk chocolate covered raisins,10,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,milk chocolates,15,6-20,2,4,4,0.5,0.5,0.5
+product_given_correct_hazard,milk products,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,milk proteins,5,1-5,0,0,2,,0.0,0.0
+product_given_correct_hazard,minced beef,5,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,minced pork,8,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,mineral water,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,mint sauce,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,mitragyna speciosa (kratom),9,6-20,3,3,3,1.0,1.0,1.0
+product_given_correct_hazard,mixed nuts,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,mixed salad,1,1-5,0,0,2,,0.0,0.0
+product_given_correct_hazard,mixed vegetables,5,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,muesli,14,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,muffins,11,6-20,2,4,2,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,mushrooms,8,6-20,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,mussels,2,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,nacho chips,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,natural breakfast bar,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,natural mineral water,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,natural seed mix,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,non diary cream,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,noodle,4,1-5,0,1,3,0.0,0.0,0.0
+product_given_correct_hazard,noodles,17,6-20,1,1,3,1.0,0.3333333333333333,0.5
+product_given_correct_hazard,nut and fruit mixture,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,nut mix,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,nuts,6,6-20,0,0,2,,0.0,0.0
+product_given_correct_hazard,nuts mix,3,1-5,0,3,0,0.0,,0.0
+product_given_correct_hazard,oats,9,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,olive oil,5,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,olives,6,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,onions,27,21+,2,3,2,0.6666666666666666,1.0,0.8
+product_given_correct_hazard,orange juice,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,organic porridge flakes,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,other dairy products,24,21+,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,other food additives and flavourings,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,other food product / mixed,1,1-5,0,3,0,0.0,,0.0
+product_given_correct_hazard,other not classified meat products,40,21+,0,3,8,0.0,0.0,0.0
+product_given_correct_hazard,other types of meat,21,21+,0,0,3,,0.0,0.0
+product_given_correct_hazard,oysters,19,6-20,4,4,4,1.0,1.0,1.0
+product_given_correct_hazard,palm oil,7,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,pancakes,12,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,pasta,22,21+,1,3,1,0.3333333333333333,1.0,0.5
+product_given_correct_hazard,pasta salad,9,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,pasta sauce,5,1-5,3,3,3,1.0,1.0,1.0
+product_given_correct_hazard,pastry,7,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,pastry products,22,21+,0,4,0,0.0,,0.0
+product_given_correct_hazard,pea shoots,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,peanut butter,0,OOS,0,3,0,0.0,,0.0
+product_given_correct_hazard,peanuts,56,21+,3,3,8,1.0,0.375,0.5454545454545454
+product_given_correct_hazard,pecorino cheese,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,pepperoni,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,pesto,5,1-5,0,6,0,0.0,,0.0
+product_given_correct_hazard,pet feed,21,21+,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,pickled cucumber,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,pickled vegetables,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,pickles,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,pickles (vegetables and fruits),0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,pig meat - pork,17,6-20,0,2,3,0.0,0.0,0.0
+product_given_correct_hazard,pigeon,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,pistachio nuts,37,21+,7,7,7,1.0,1.0,1.0
+product_given_correct_hazard,pizza,17,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,plum bread & butter pudding,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,plum bread &amp; butter pudding,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,pop corn,3,1-5,0,4,0,0.0,,0.0
+product_given_correct_hazard,poppy,5,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,pork fillets,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,pork loins - frozen,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,pork preparation,8,6-20,3,6,7,0.5,0.42857142857142855,0.46153846153846156
+product_given_correct_hazard,pork sausage,27,21+,5,6,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+product_given_correct_hazard,pork shoulder,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,pork tenderloins,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,porridge,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,potato chips,29,21+,5,10,8,0.5,0.625,0.5555555555555556
+product_given_correct_hazard,potato croquettes,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,potato salad,13,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,potato snack,0,OOS,0,0,2,,0.0,0.0
+product_given_correct_hazard,potatoes,11,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,poultry,3,1-5,0,2,1,0.0,0.0,0.0
+product_given_correct_hazard,poultry meat,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,prawns,9,6-20,3,3,3,1.0,1.0,1.0
+product_given_correct_hazard,precooked cooked beef meat products,21,21+,0,1,0,0.0,,0.0
+product_given_correct_hazard,prepared dish,14,6-20,0,0,2,,0.0,0.0
+product_given_correct_hazard,prepared dish with chicken,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,prepared dishes,4,1-5,0,7,1,0.0,0.0,0.0
+product_given_correct_hazard,prepared salads,14,6-20,1,9,1,0.1111111111111111,1.0,0.2
+product_given_correct_hazard,pretzel stick,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,pretzels,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,probiotic food supplement,3,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,probiotics for babies and children,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,protein balls,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,protein bar,14,6-20,2,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+product_given_correct_hazard,protein bars,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,protein powder,9,6-20,1,4,1,0.25,1.0,0.4
+product_given_correct_hazard,pâté,11,6-20,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,quorn preparation,2,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,ravioli,10,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,raw beef meat,23,21+,4,4,4,1.0,1.0,1.0
+product_given_correct_hazard,raw milk,8,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,raw milk cheese reblochon,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,raw pork meat and raw pork meat preparations,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,raw sausage,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,ready to eat - cook meals,84,21+,2,5,16,0.4,0.125,0.19047619047619047
+product_given_correct_hazard,ready to eat meat product,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,ready-to-eat breaded chicken products,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,rice,5,1-5,0,2,1,0.0,0.0,0.0
+product_given_correct_hazard,rice cakes,5,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,rice cereal for children,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,rice crackers,11,6-20,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,rice flakes,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,rice flour,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,rice meal,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,rice preparation,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,rice snack,8,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,ricotta cheese,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,rosemary,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,royal jelly,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,rye bread,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,salad dressing,4,1-5,0,0,2,,0.0,0.0
+product_given_correct_hazard,salads,61,21+,3,7,8,0.42857142857142855,0.375,0.4
+product_given_correct_hazard,salmon,58,21+,8,8,10,1.0,0.8,0.8888888888888888
+product_given_correct_hazard,salt,5,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,salt &amp; vinegar protein puffs,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,sandwich filling,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,sandwiches,47,21+,6,6,8,1.0,0.75,0.8571428571428571
+product_given_correct_hazard,satay sauce,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,sauce,29,21+,1,3,1,0.3333333333333333,1.0,0.5
+product_given_correct_hazard,sauces,20,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,saury,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,sausage,42,21+,1,12,2,0.08333333333333333,0.5,0.14285714285714285
+product_given_correct_hazard,sausage (mettwurst in german),0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,sausage products,12,6-20,1,2,4,0.5,0.25,0.3333333333333333
+product_given_correct_hazard,seafood,5,1-5,1,2,1,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,seafood products,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,seasoning,15,6-20,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,seasoning blends,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,sesame seeds,11,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,shrimps,20,6-20,3,3,4,1.0,0.75,0.8571428571428571
+product_given_correct_hazard,sliced ham,7,6-20,1,3,2,0.3333333333333333,0.5,0.4
+product_given_correct_hazard,sliced mushrooms,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,smoked sausage,9,6-20,2,6,3,0.3333333333333333,0.6666666666666666,0.4444444444444444
+product_given_correct_hazard,smoothie,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,snack mix,17,6-20,0,0,3,,0.0,0.0
+product_given_correct_hazard,snacks (various),18,6-20,1,8,5,0.125,0.2,0.15384615384615385
+product_given_correct_hazard,soft ripened cheese,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,sorbets,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,soup,53,21+,8,8,8,1.0,1.0,1.0
+product_given_correct_hazard,soy sauce,5,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,soya product,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,soybean,2,1-5,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,spice mix,5,1-5,0,3,0,0.0,,0.0
+product_given_correct_hazard,spice mixture,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,spices,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,spinach,1,1-5,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,spinach leaves,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,spread,5,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,spreads,5,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,spring rolls,17,6-20,0,1,0,0.0,,0.0
+product_given_correct_hazard,spring water,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,sprinkles,2,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,sprouts,9,6-20,0,2,1,0.0,0.0,0.0
+product_given_correct_hazard,squid,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,starch,1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,structured/textured fish meat products or fish paste,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,sugar,3,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,sugar snap peas,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,sultanas,1,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,sun dried apricots,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,sunflower seed,27,21+,4,8,4,0.5,1.0,0.6666666666666666
+product_given_correct_hazard,sweet potato snack,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,sweeteners,2,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,sweets,6,6-20,1,2,2,0.5,0.5,0.5
+product_given_correct_hazard,tahini,25,21+,1,1,2,1.0,0.5,0.6666666666666666
+product_given_correct_hazard,tallegio (cheese),1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,tapioca chips,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,tea,7,6-20,1,2,2,0.5,0.5,0.5
+product_given_correct_hazard,testosterone booster,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,thermal processed beef meat,23,21+,0,0,3,,0.0,0.0
+product_given_correct_hazard,thermal processed pork meat,44,21+,0,0,10,,0.0,0.0
+product_given_correct_hazard,tofu,8,6-20,1,3,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+product_given_correct_hazard,tofu basilico,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,tomato sauce,5,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,tomatoes,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,tortilla,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,tortilla chips,7,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,trouts,4,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,tuna,15,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,turbot flatfish (psetta maxima),1,1-5,1,1,1,1.0,1.0,1.0
+product_given_correct_hazard,turkey,4,1-5,0,4,1,0.0,0.0,0.0
+product_given_correct_hazard,turkey and cheese lunch kits,0,OOS,0,1,0,0.0,,0.0
+product_given_correct_hazard,turkey and turkey preparations,27,21+,0,2,6,0.0,0.0,0.0
+product_given_correct_hazard,turkey based products,5,1-5,1,2,3,0.5,0.3333333333333333,0.4
+product_given_correct_hazard,various bakery products,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,various beef products,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,various chilled or frozen pork products,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,various fish products,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,various meat products,3,1-5,0,2,1,0.0,0.0,0.0
+product_given_correct_hazard,various prepared dishes,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,various ready-to-eat meat products,1,1-5,0,2,0,0.0,,0.0
+product_given_correct_hazard,vegetable based products,3,1-5,0,0,2,,0.0,0.0
+product_given_correct_hazard,vegetable burger,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,vegetable cheese,1,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,vegetable mix,4,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,vegetable ready to eat meals,3,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,vegetable snack,1,1-5,0,3,0,0.0,,0.0
+product_given_correct_hazard,vegetables,2,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,vitamins,1,1-5,0,0,1,,0.0,0.0
+product_given_correct_hazard,vitamins supplement,2,1-5,0,1,0,0.0,,0.0
+product_given_correct_hazard,wafers,4,1-5,1,3,1,0.3333333333333333,1.0,0.5
+product_given_correct_hazard,waffles,7,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,walnuts,7,6-20,0,0,1,,0.0,0.0
+product_given_correct_hazard,wasabi peas,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,white chocolate,2,1-5,0,1,1,0.0,0.0,0.0
+product_given_correct_hazard,wine,15,6-20,2,2,2,1.0,1.0,1.0
+product_given_correct_hazard,wraps,16,6-20,3,3,3,1.0,1.0,1.0
+product_given_correct_hazard,yeast powder,0,OOS,0,0,1,,0.0,0.0
+product_given_correct_hazard,yoghurt,33,21+,4,4,4,1.0,1.0,1.0
+product_given_correct_hazard,yogurt raisins,2,1-5,2,2,2,1.0,1.0,1.0

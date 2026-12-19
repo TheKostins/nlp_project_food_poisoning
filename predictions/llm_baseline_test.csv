@@ -1,0 +1,998 @@
+index,hazard-category,product-category,hazard,product
+0,biological,"meat, egg and dairy products",listeria monocytogenes,sliced ham
+1,biological,prepared dishes and snacks,listeria monocytogenes,chicken breast and broccoli pot pies
+2,biological,"meat, egg and dairy products",listeria monocytogenes,hot dogs
+3,biological,"meat, egg and dairy products",listeria monocytogenes,sliced silverside
+4,foreign bodies,ices and desserts,metal fragment,ice cream
+5,biological,non-alcoholic beverages,salmonella,chilled fruit juice
+6,biological,"meat, egg and dairy products",listeria monocytogenes,ricotta cheese
+7,biological,"meat, egg and dairy products",listeria monocytogenes,sliced polony
+8,foreign bodies,"soups, broths, sauces and condiments",glass fragment,pasta sauces
+9,chemical,seafood,toxin,queenfish
+10,biological,"meat, egg and dairy products",escherichia coli,ground beef
+11,biological,"meat, egg and dairy products",listeria monocytogenes,roasted duckling
+12,allergens,ices and desserts,milk and products thereof,ice cream
+13,biological,"meat, egg and dairy products",listeria monocytogenes,vanilla custard
+14,chemical,fats and oils,other not classified chemical hazards,olive pomace oil
+15,foreign bodies,cereals and bakery products,metal fragment,english muffins
+16,allergens,other food product / mixed,soybeans and products thereof,ravioli
+17,chemical,alcoholic beverages,other,beer
+18,chemical,seafood,other not classified chemical hazards,frozen salted seasoned crab
+19,biological,cereals and bakery products,microbiological contamination,bread
+20,foreign bodies,"soups, broths, sauces and condiments",glass fragment,stirfry sauce
+21,allergens,"soups, broths, sauces and condiments",cereals containing gluten and products thereof,soup
+22,biological,"meat, egg and dairy products",escherichia coli,cheese
+23,foreign bodies,"soups, broths, sauces and condiments",rubber fragments,soup
+24,allergens,"soups, broths, sauces and condiments",milk and products thereof,chicken noodle soup mix
+25,allergens,"soups, broths, sauces and condiments",pine nuts,pasta sauce
+26,allergens,cereals and bakery products,eggs and products thereof,cake mix
+27,other hazard,"meat, egg and dairy products",processing,white hungarian salami
+28,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,chocolate drink powder
+29,foreign bodies,alcoholic beverages,glass fragment,wine
+30,organoleptic aspects,ices and desserts,spoilage,custard
+31,allergens,other food product / mixed,eggs and products thereof,pasta products
+32,allergens,ices and desserts,milk and products thereof,sorbets
+33,foreign bodies,"meat, egg and dairy products",metal fragment,cooked diced chicken breast
+34,biological,"meat, egg and dairy products",escherichia coli,cheese
+35,foreign bodies,"dietetic foods, food supplements, fortified foods",plastic fragment,baby food
+36,allergens,confectionery,peanuts and products thereof,milk chocolate sultanas
+37,allergens,confectionery,sulphur dioxide and sulphites,fruit bars
+38,allergens,cereals and bakery products,allergens,muffins
+39,allergens,herbs and spices,cereals containing gluten and products thereof,curry spices
+40,allergens,cereals and bakery products,sesame seeds and products thereof,bread mix
+41,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+42,allergens,prepared dishes and snacks,peanuts and products thereof,rice crackers
+43,fraud,"meat, egg and dairy products",incorrect labeling,frozen turkey
+44,allergens,herbs and spices,soybeans and products thereof,garlic powder
+45,foreign bodies,seafood,metal fragment,prawns
+46,allergens,prepared dishes and snacks,crustaceans and products thereof,sweet and sour chicken meal
+47,allergens,ices and desserts,cereals containing gluten and products thereof,ice cream
+48,biological,fruits and vegetables,escherichia coli,onions
+49,chemical,"meat, egg and dairy products",veterinary medicine residues,lamb meat and offal
+50,foreign bodies,"meat, egg and dairy products",metal fragment,beef tamales
+51,biological,"meat, egg and dairy products",listeria monocytogenes,pastrami
+52,foreign bodies,cereals and bakery products,foreign bodies,bread mix
+53,biological,non-alcoholic beverages,bacillus cereus,bottled water
+54,biological,"meat, egg and dairy products",listeria monocytogenes,fresh cabanossi and vintage cheddar cheese platter
+55,chemical,other food product / mixed,unauthorised genetically modified rice (Bt63),rice stick noodles
+56,biological,non-alcoholic beverages,escherichia coli,bottled water
+57,biological,"meat, egg and dairy products",escherichia coli,beef cheek meat
+58,allergens,alcoholic beverages,sulphur dioxide and sulphites,wine
+59,packaging defect,"meat, egg and dairy products",packaging defect,yoghurt
+60,biological,"meat, egg and dairy products",listeria monocytogenes,thinly sliced roast beef and pastrami
+61,biological,"meat, egg and dairy products",listeria monocytogenes,feta cheese
+62,foreign bodies,prepared dishes and snacks,rubber fragments,potato chips
+63,biological,"nuts, nut products and seeds",salmonella,peanut butter
+64,allergens,"soups, broths, sauces and condiments",cereals containing gluten and products thereof,barbecue sauce
+65,biological,ices and desserts,salmonella,ice cream
+66,biological,ices and desserts,salmonella,ice cream
+67,biological,ices and desserts,salmonella,ice cream
+68,biological,ices and desserts,salmonella,ice cream
+69,biological,ices and desserts,salmonella,ice cream
+70,biological,ices and desserts,salmonella,ice cream
+71,biological,ices and desserts,salmonella,ice cream
+72,biological,"meat, egg and dairy products",listeria monocytogenes,hot dogs
+73,biological,ices and desserts,salmonella,ice cream cones
+74,biological,ices and desserts,salmonella,ice cream
+75,allergens,cereals and bakery products,eggs and products thereof,lamingtons
+76,biological,confectionery,salmonella,chocolatey peanut clusters
+77,allergens,"meat, egg and dairy products",milk and products thereof,cheese substitute
+78,biological,"meat, egg and dairy products",salmonella,raw milk
+79,allergens,ices and desserts,almond,ice cream
+80,foreign bodies,ices and desserts,plastic fragment,ice cream
+81,chemical,"nuts, nut products and seeds",toxin,apricot kernels
+82,biological,ices and desserts,listeria monocytogenes,custard
+83,biological,"meat, egg and dairy products",escherichia coli,cheese
+84,allergens,"soups, broths, sauces and condiments",peanuts,sesame sauce
+85,allergens,ices and desserts,milk and products thereof,red bean jelly popsicles
+86,biological,prepared dishes and snacks,salmonella,potato chips
+87,biological,herbs and spices,salmonella,sesame seeds
+88,biological,fruits and vegetables,listeria monocytogenes,salads
+89,biological,prepared dishes and snacks,salmonella,frozen chicken and rice meals
+90,biological,"soups, broths, sauces and condiments",clostridium perfringens,chicken stock
+91,biological,non-alcoholic beverages,escherichia coli,bottled water
+92,biological,ices and desserts,salmonella,mamey ice cream
+93,foreign bodies,"meat, egg and dairy products",plastic fragment,yoghurt
+94,food additives and flavourings,cereals and bakery products,other,bakery products
+95,allergens,cereals and bakery products,peanuts and products thereof,cookies
+96,allergens,prepared dishes and snacks,milk and products thereof,snack foods
+97,biological,seafood,listeria monocytogenes,smoked salmon
+98,allergens,prepared dishes and snacks,peanuts and products thereof,vegetable spring rolls
+99,biological,"nuts, nut products and seeds",salmonella,almonds
+100,chemical,fats and oils,other,palm oil
+101,allergens,"meat, egg and dairy products",milk and products thereof,sausages
+102,biological,ices and desserts,microbiological contamination,ice cream
+103,biological,fruits and vegetables,salmonella,sprouts
+104,foreign bodies,alcoholic beverages,glass fragment,beer
+105,other hazard,"meat, egg and dairy products",processing,milk powder
+106,biological,cereals and bakery products,bacillus cereus,butter cookies
+107,chemical,other food product / mixed,iodine,dried seaweed strips
+108,chemical,prepared dishes and snacks,toxin,tapioca chips
+109,biological,prepared dishes and snacks,listeria monocytogenes,ready to eat - cook meals
+110,biological,prepared dishes and snacks,listeria monocytogenes,sandwiches
+111,allergens,ices and desserts,peanuts and products thereof,ice cream
+112,allergens,seafood,eggs and products thereof,squid rings
+113,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+114,allergens,"meat, egg and dairy products",milk and products thereof,beef sirloin products
+115,biological,prepared dishes and snacks,listeria monocytogenes,chicken salad
+116,fraud,"meat, egg and dairy products",inspection issues,beef chili with beans
+117,allergens,prepared dishes and snacks,eggs and products thereof,chicken caesar wraps
+118,allergens,"meat, egg and dairy products",milk and products thereof,sausage
+119,allergens,cereals and bakery products,peanuts and products thereof,cookies
+120,allergens,"meat, egg and dairy products",eggs and products thereof,sausage
+121,biological,non-alcoholic beverages,microbiological contamination,orange juice
+122,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+123,allergens,"meat, egg and dairy products",soybeans and products thereof,ground beef
+124,biological,"meat, egg and dairy products",listeria monocytogenes,sausage
+125,biological,fruits and vegetables,escherichia coli,salads
+126,biological,"meat, egg and dairy products",listeria monocytogenes,white milk
+127,biological,"meat, egg and dairy products",escherichia coli,cheese
+128,biological,"meat, egg and dairy products",escherichia coli,sour cream
+129,foreign bodies,cereals and bakery products,metal fragment,wraps
+130,biological,"nuts, nut products and seeds",salmonella,almonds
+131,fraud,"meat, egg and dairy products",misdescription,frozen meat patties
+132,biological,fruits and vegetables,salmonella,mangoes
+133,biological,other food product / mixed,bacillus cereus,tofu
+134,biological,"nuts, nut products and seeds",salmonella,peanut butter
+135,biological,"nuts, nut products and seeds",salmonella,almonds
+136,allergens,prepared dishes and snacks,soybeans and products thereof,chicken quesadillas
+137,biological,ices and desserts,salmonella,ice cream
+138,biological,"cocoa and cocoa preparations, coffee and tea",salmonella,milk chocolate bar
+139,biological,"meat, egg and dairy products",escherichia coli,ground beef
+140,allergens,ices and desserts,pecan nut,ice cream
+141,biological,fruits and vegetables,salmonella,spinach
+142,foreign bodies,"meat, egg and dairy products",plastic fragment,kielbasa
+143,food additives and flavourings,"meat, egg and dairy products",other,marinated pork and chicken products
+144,fraud,prepared dishes and snacks,misdescription,beef lasagne
+145,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,pork jerky
+146,foreign bodies,cereals and bakery products,plastic fragment,frozen pizza
+147,fraud,"meat, egg and dairy products",inspection issues,thermal processed pork meat
+148,allergens,cereals and bakery products,eggs and products thereof,biscuits
+149,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,chicken based products
+150,biological,seafood,listeria monocytogenes,cold smoked salmon
+151,allergens,ices and desserts,milk and products thereof,ice cream
+152,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+153,foreign bodies,"meat, egg and dairy products",plastic fragment,mechanically separated chicken
+154,biological,"nuts, nut products and seeds",salmonella,hazelnuts
+155,allergens,fats and oils,milk and products thereof,margarine
+156,biological,"nuts, nut products and seeds",salmonella,hazelnuts
+157,biological,"nuts, nut products and seeds",salmonella,hazelnuts
+158,biological,"nuts, nut products and seeds",salmonella,hazelnuts
+159,allergens,confectionery,peanuts and products thereof,jelly beans
+160,biological,"nuts, nut products and seeds",salmonella,pistachio nuts
+161,biological,"nuts, nut products and seeds",salmonella,pistachio nuts
+162,allergens,cereals and bakery products,milk and products thereof,bread
+163,biological,"nuts, nut products and seeds",salmonella,pistachio nuts
+164,biological,"nuts, nut products and seeds",salmonella,pistachio nuts
+165,biological,cereals and bakery products,salmonella,cookie dough
+166,biological,"cocoa and cocoa preparations, coffee and tea",salmonella,chocolate confections
+167,biological,"nuts, nut products and seeds",salmonella,trail mix
+168,biological,seafood,clostridium botulinum,white herring
+169,biological,"nuts, nut products and seeds",salmonella,peanuts
+170,biological,ices and desserts,salmonella,ice cream
+171,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+172,foreign bodies,fruits and vegetables,glass fragment,broccoli florets
+173,biological,"meat, egg and dairy products",escherichia coli,beef tongue root filet
+174,foreign bodies,cereals and bakery products,foreign bodies,bread
+175,biological,herbs and spices,salmonella,garlic powder
+176,fraud,"meat, egg and dairy products",inspection issues,ham
+177,allergens,"meat, egg and dairy products",soybeans and products thereof,chicken breast kebabs
+178,fraud,alcoholic beverages,incorrect labeling,vodka
+179,allergens,"soups, broths, sauces and condiments",cereals containing gluten and products thereof,chicken noodle soup
+180,biological,"meat, egg and dairy products",listeria monocytogenes,spiral sliced ham
+181,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,chicken tender products
+182,allergens,ices and desserts,nuts,ice cream
+183,allergens,confectionery,cereals containing gluten and products thereof,gulab jamun
+184,allergens,prepared dishes and snacks,cereals containing gluten and products thereof,sweet potato chips
+185,biological,herbs and spices,salmonella,coriander
+186,allergens,fruits and vegetables,sulphur dioxide and sulphites,sugar coated mixed fruit
+187,fraud,"meat, egg and dairy products",inspection issues,thermal processed pork meat
+188,allergens,"meat, egg and dairy products",soybeans and products thereof,barbecue pork
+189,biological,prepared dishes and snacks,listeria monocytogenes,chicken salad
+190,organoleptic aspects,ices and desserts,spoilage,bread & butter pudding
+191,allergens,cereals and bakery products,milk and products thereof,pies
+192,fraud,"meat, egg and dairy products",incorrect labeling,pork products
+193,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,chicken kiev
+194,biological,"nuts, nut products and seeds",salmonella,sprouted chia seed powder
+195,biological,"nuts, nut products and seeds",salmonella,sprouted chia seed powder
+196,foreign bodies,non-alcoholic beverages,foreign bodies,bottled water
+197,other hazard,"meat, egg and dairy products",specified risk material (srm),beef ribeye roasts
+198,allergens,"soups, broths, sauces and condiments",milk and products thereof,turkey base
+199,allergens,"meat, egg and dairy products","fish, shellfish and egg",pork mini buns
+200,allergens,"meat, egg and dairy products",soybeans and products thereof,sausage
+201,food additives and flavourings,"meat, egg and dairy products",other,pork cracklins
+202,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,pork nuggets
+203,allergens,cereals and bakery products,sesame seeds and products thereof,porridge
+204,foreign bodies,"meat, egg and dairy products",metal fragment,beef
+205,foreign bodies,seafood,plastic fragment,fish cakes
+206,allergens,"nuts, nut products and seeds",peanuts and products thereof,almonds
+207,biological,"meat, egg and dairy products",escherichia coli,ground beef
+208,biological,prepared dishes and snacks,listeria monocytogenes,chicken caesar salad kits
+209,allergens,ices and desserts,soybeans and products thereof,soy dessert
+210,foreign bodies,"meat, egg and dairy products",plastic fragment,ground beef
+211,allergens,"soups, broths, sauces and condiments",sulphur dioxide and sulphites,soup stock
+212,biological,"meat, egg and dairy products",listeria monocytogenes,chicken breast grilled strips
+213,organoleptic aspects,"meat, egg and dairy products",spoilage,milk
+214,fraud,"meat, egg and dairy products",inspection issues,lamb
+215,allergens,fruits and vegetables,walnut,broccoli kale salad with chicken
+216,foreign bodies,"soups, broths, sauces and condiments",plastic fragment,pasta sauce
+217,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,blood sausage
+218,allergens,fruits and vegetables,sulphur dioxide and sulphites,golden raisins
+219,organoleptic aspects,"meat, egg and dairy products",spoilage,yogurt
+220,allergens,prepared dishes and snacks,cereals containing gluten and products thereof,cottage pie
+221,allergens,prepared dishes and snacks,cereals containing gluten and products thereof,chicken kebabs
+222,biological,"meat, egg and dairy products",escherichia coli,ground beef
+223,allergens,prepared dishes and snacks,fish and products thereof,chef salad with ham and turkey
+224,foreign bodies,alcoholic beverages,glass fragment,sparkling shiraz
+225,foreign bodies,"meat, egg and dairy products",metal fragment,pork sausage
+226,biological,ices and desserts,listeria monocytogenes,ice cream
+227,biological,ices and desserts,listeria monocytogenes,ice cream
+228,fraud,"meat, egg and dairy products",inspection issues,lamb
+229,allergens,fruits and vegetables,sulphur dioxide and sulphites,sultanas
+230,fraud,"meat, egg and dairy products",inspection issues,dry cured ham
+231,foreign bodies,fruits and vegetables,glass fragment,sliced black olives
+232,fraud,"meat, egg and dairy products",inspection issues,dehydrated pork stock
+233,fraud,"meat, egg and dairy products",inspection issues,chicken thighs
+234,biological,"nuts, nut products and seeds",salmonella,ground melon seeds
+235,allergens,"soups, broths, sauces and condiments",peanuts and products thereof,chilli sauce
+236,allergens,fruits and vegetables,sulphur dioxide and sulphites,golden raisins
+237,allergens,seafood,mustard and products thereof,breaded cod fillets
+238,fraud,"meat, egg and dairy products",inspection issues,pork rinds
+239,allergens,"meat, egg and dairy products",milk and products thereof,pork tenderloin
+240,foreign bodies,alcoholic beverages,plastic fragment,wine
+241,foreign bodies,alcoholic beverages,plastic fragment,wine
+242,biological,prepared dishes and snacks,clostridium botulinum,pakora
+243,foreign bodies,non-alcoholic beverages,creatine particles,ready-to-drink milk shakes
+244,allergens,"cocoa and cocoa preparations, coffee and tea",nuts,chocolate
+245,allergens,seafood,almond,salmon portions
+246,foreign bodies,"dietetic foods, food supplements, fortified foods",glass fragment,sweet potato and chicken baby food
+247,other hazard,fats and oils,improper conditions,pork dripping
+248,allergens,prepared dishes and snacks,cereals containing gluten and products thereof,protein puffs
+249,foreign bodies,alcoholic beverages,glass fragment,wine
+250,allergens,herbs and spices,sulphur dioxide and sulphites,fruit chaat seasoning
+251,allergens,prepared dishes and snacks,soybeans and products thereof,tamales
+252,allergens,"meat, egg and dairy products",eggs and products thereof,beef patties
+253,allergens,"meat, egg and dairy products",soybeans and products thereof,sausage
+254,chemical,herbs and spices,unauthorised substance Sudan dyes,Sommak spice
+255,allergens,prepared dishes and snacks,cereals containing gluten and products thereof,potato crisps
+256,allergens,"meat, egg and dairy products",soybeans and products thereof,cooked barbequed pork with sauce
+257,allergens,non-alcoholic beverages,milk and products thereof,coconut milk powder mix
+258,packaging defect,alcoholic beverages,packaging defect,wine
+259,foreign bodies,herbs and spices,foreign bodies,ground black pepper
+260,biological,"soups, broths, sauces and condiments",staphylococcus aureus toxin,hummus
+261,allergens,"meat, egg and dairy products",eggs and products thereof,turkey and cheese lunch kit
+262,allergens,herbs and spices,mustard and products thereof,seasoning
+263,biological,"meat, egg and dairy products",escherichia coli,ground beef
+264,fraud,"meat, egg and dairy products",inspection issues,"chicken, beef and pork products"
+265,allergens,"meat, egg and dairy products",pork and sheep proteins,sausage
+266,allergens,cereals and bakery products,cereals containing gluten and products thereof,crumpets
+267,allergens,other food product / mixed,milk and products thereof,coconut cream powder
+268,biological,"meat, egg and dairy products",listeria monocytogenes,smoked sausage
+269,allergens,"soups, broths, sauces and condiments",eggs and products thereof,salad dressing
+270,allergens,non-alcoholic beverages,sulphur dioxide and sulphites,non-alcoholic beverages
+271,biological,"meat, egg and dairy products",escherichia coli,ground beef
+272,allergens,other food product / mixed,cereals containing gluten and products thereof,meat free beef steaks
+273,foreign bodies,other food product / mixed,plastic fragment,tofu
+274,chemical,fats and oils,other not classified chemical hazards,palm oil
+275,fraud,"meat, egg and dairy products",inspection issues,squab
+276,fraud,prepared dishes and snacks,inspection issues,turkey sausage breakfast burrito
+277,fraud,non-alcoholic beverages,incorrect labeling,iced tea
+278,allergens,herbs and spices,mustard and products thereof,coriander-cumin powder
+279,allergens,cereals and bakery products,milk and products thereof,chocolate covered honey graham crackers
+280,biological,"meat, egg and dairy products",listeria monocytogenes,double cream
+281,fraud,"meat, egg and dairy products",inspection issues,ham
+282,foreign bodies,"meat, egg and dairy products",bone fragments,chicken meatballs
+283,allergens,non-alcoholic beverages,milk and products thereof,coconut juice
+284,biological,fruits and vegetables,salmonella,spinach salads
+285,biological,fruits and vegetables,cyclospora,snap peas
+286,food additives and flavourings,"meat, egg and dairy products",other,"smoked bacon, ham and sausage products"
+287,biological,"meat, egg and dairy products",listeria monocytogenes,assorted deli meats
+288,fraud,"meat, egg and dairy products",inspection issues,dumplings
+289,allergens,prepared dishes and snacks,eggs and products thereof,salad kits
+290,fraud,cereals and bakery products,incorrect labeling,cookies
+291,allergens,"meat, egg and dairy products",soybeans and products thereof,beef products
+292,other hazard,"meat, egg and dairy products",unsatisfactory pH levels,yogurt
+293,allergens,"meat, egg and dairy products",milk and products thereof,roast beef
+294,allergens,cereals and bakery products,peanuts and products thereof,breakfast bar
+295,foreign bodies,fruits and vegetables,insects,chickpeas
+296,packaging defect,fruits and vegetables,bulging packaging,crushed pineapple
+297,allergens,herbs and spices,mustard and products thereof,spices for chicken
+298,foreign bodies,prepared dishes and snacks,foreign bodies,frozen entree meals
+299,foreign bodies,cereals and bakery products,insects,popping corn
+300,biological,fruits and vegetables,salmonella,cucumbers
+301,allergens,cereals and bakery products,walnut,pretzels
+302,allergens,cereals and bakery products,milk and products thereof,fish batter mix
+303,biological,fruits and vegetables,listeria monocytogenes,salads
+304,biological,"meat, egg and dairy products",coliforms,milk
+305,biological,ices and desserts,salmonella,pie filling
+306,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+307,allergens,seafood,soybeans and products thereof,breaded cod fillets
+308,foreign bodies,cereals and bakery products,metal fragment,corn starch
+309,allergens,cereals and bakery products,sesame seeds and products thereof,bread
+310,biological,prepared dishes and snacks,listeria monocytogenes,chicken salad
+311,foreign bodies,cereals and bakery products,rubber fragments,oat flakes
+312,allergens,"soups, broths, sauces and condiments",sulphur dioxide and sulphites,condiment
+313,biological,"cocoa and cocoa preparations, coffee and tea",salmonella,tea
+314,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+315,biological,"nuts, nut products and seeds",salmonella,macadamia nuts
+316,allergens,cereals and bakery products,milk and products thereof,cake mix
+317,allergens,cereals and bakery products,milk and products thereof,cakes
+318,biological,"nuts, nut products and seeds",salmonella,pistachio nuts
+319,allergens,"meat, egg and dairy products",sulphur dioxide and sulphites,basted turkey breast joint
+320,allergens,prepared dishes and snacks,sulphur dioxide and sulphites,sweet potato strips
+321,allergens,fruits and vegetables,eggs and products thereof,"asparagus, pea and ricotta salad"
+322,allergens,"meat, egg and dairy products",milk and products thereof,pork sausage
+323,allergens,fruits and vegetables,sulphur dioxide and sulphites,golden raisins
+324,biological,"soups, broths, sauces and condiments",clostridium botulinum,soup
+325,other hazard,prepared dishes and snacks,poor or insufficient controls,cooked chicken
+326,allergens,cereals and bakery products,peanuts and products thereof,cookies
+327,allergens,"soups, broths, sauces and condiments",molluscs and products thereof,stir fry sauce
+328,allergens,cereals and bakery products,milk and products thereof,apple crumb muffins
+329,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower seed
+330,biological,"dietetic foods, food supplements, fortified foods",listeria monocytogenes,protein bar
+331,biological,"meat, egg and dairy products",listeria monocytogenes,meat tamale products
+332,allergens,other food product / mixed,milk and products thereof,pasta products
+333,biological,prepared dishes and snacks,listeria monocytogenes,yakitori chicken with japanese-style fried rice
+334,biological,fruits and vegetables,listeria monocytogenes,frozen vegetables
+335,biological,fruits and vegetables,listeria monocytogenes,vegetable medley
+336,biological,fruits and vegetables,listeria monocytogenes,frozen mixed vegetables
+337,allergens,cereals and bakery products,almond,chocolate bake mix
+338,biological,prepared dishes and snacks,listeria monocytogenes,chicken fried rice
+339,biological,prepared dishes and snacks,listeria monocytogenes,trail mix
+340,biological,fruits and vegetables,listeria monocytogenes,corn
+341,foreign bodies,"meat, egg and dairy products",metal fragment,fully cooked chicken products
+342,biological,cereals and bakery products,listeria monocytogenes,granola bars
+343,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower seed
+344,biological,"nuts, nut products and seeds",listeria monocytogenes,trail mix
+345,allergens,"dietetic foods, food supplements, fortified foods",milk and products thereof,dietary supplement
+346,allergens,prepared dishes and snacks,milk and products thereof,burritos
+347,allergens,"meat, egg and dairy products",eggs and products thereof,meat pie
+348,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower kernels
+349,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower seed
+350,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower seeds
+351,biological,"nuts, nut products and seeds",listeria monocytogenes,paleo bars
+352,fraud,"meat, egg and dairy products",inspection issues,dried pork sausage
+353,biological,"meat, egg and dairy products",escherichia coli,beef
+354,biological,prepared dishes and snacks,listeria monocytogenes,wraps
+355,biological,fruits and vegetables,listeria monocytogenes,frozen peas
+356,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower kernels
+357,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower seeds
+358,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+359,fraud,"meat, egg and dairy products",incorrect use by dates,pork sausages
+360,allergens,other food product / mixed,eggs and products thereof,microwaveable rice
+361,biological,prepared dishes and snacks,listeria monocytogenes,potato salad
+362,biological,"meat, egg and dairy products",escherichia coli,not ready-to-eat meat and poultry products
+363,allergens,prepared dishes and snacks,crustaceans and products thereof,ready to eat - cook meals
+364,allergens,cereals and bakery products,milk and products thereof,pretzels
+365,chemical,seafood,other not classified chemical hazards,catfish
+366,allergens,prepared dishes and snacks,eggs and products thereof,shrimp scampi with linguini pasta
+367,biological,cereals and bakery products,salmonella,cake mixes
+368,foreign bodies,"meat, egg and dairy products",rubber fragments,yogurt
+369,foreign bodies,"meat, egg and dairy products",plastic fragment,sausage rolls
+370,allergens,ices and desserts,peanuts,ice cream
+371,chemical,herbs and spices,heavy metals,curry powder
+372,allergens,cereals and bakery products,eggs and products thereof,croissants
+373,allergens,"meat, egg and dairy products",milk and products thereof,smoked sausage
+374,foreign bodies,ices and desserts,metal fragment,ice cream
+375,allergens,"nuts, nut products and seeds",peanuts and products thereof,almond butter
+376,foreign bodies,confectionery,wood fragment,midget gems
+377,allergens,other food product / mixed,cereals containing gluten and products thereof,Veggie Burger
+378,allergens,cereals and bakery products,peanuts and products thereof,flattened rice (poha)
+379,biological,ices and desserts,listeria monocytogenes,ice cream
+380,foreign bodies,prepared dishes and snacks,plastic fragment,popcorn chicken
+381,packaging defect,alcoholic beverages,damaged packaging,cider
+382,allergens,prepared dishes and snacks,peanuts and products thereof,tea salad snack
+383,allergens,cereals and bakery products,walnut,brownies
+384,foreign bodies,"meat, egg and dairy products",foreign bodies,cooked chicken
+385,allergens,confectionery,peanuts and products thereof,chocolate covered coffee beans
+386,biological,"meat, egg and dairy products",escherichia coli,cheese
+387,biological,seafood,listeria monocytogenes,smoked salmon
+388,fraud,"meat, egg and dairy products",inspection issues,beef jerky
+389,allergens,other food product / mixed,eggs and products thereof,Veggie Burger
+390,allergens,prepared dishes and snacks,fish and products thereof,beef shepherd's pie
+391,other hazard,prepared dishes and snacks,processing,fully cooked grilled chicken breast fillets
+392,biological,prepared dishes and snacks,listeria monocytogenes,veggie and hummus snack tray
+393,allergens,"meat, egg and dairy products",soybeans and products thereof,cooked chicken
+394,biological,"soups, broths, sauces and condiments",listeria monocytogenes,chicken chili soup
+395,biological,"soups, broths, sauces and condiments",listeria monocytogenes,hummus
+396,biological,seafood,listeria monocytogenes,herring
+397,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+398,biological,prepared dishes and snacks,bacterial pathogens,ready-to-eat chicken products
+399,foreign bodies,cereals and bakery products,plastic fragment,chocolate hazelnut nut butter filled energy bars
+400,allergens,other food product / mixed,milk and products thereof,vegan macaroni and cheese
+401,biological,prepared dishes and snacks,salmonella,potato chips
+402,allergens,cereals and bakery products,milk and products thereof,cookies
+403,biological,"nuts, nut products and seeds",salmonella,pistachio nuts
+404,biological,seafood,clostridium botulinum,lizard fish
+405,foreign bodies,prepared dishes and snacks,plastic fragment,seasoned hashbrown breakfast cubes
+406,allergens,"soups, broths, sauces and condiments",eggs and products thereof,ranch dressing
+407,foreign bodies,prepared dishes and snacks,plastic fragment,beef and cheese tortillas
+408,biological,prepared dishes and snacks,salmonella,potato chips
+409,fraud,"meat, egg and dairy products",incorrect use by dates,pork stuffing
+410,biological,cereals and bakery products,salmonella,biscuit mix
+411,fraud,"soups, broths, sauces and condiments",incorrect use by dates,egg mayonnaise sandwich filler
+412,allergens,prepared dishes and snacks,soybeans and products thereof,corn chips
+413,foreign bodies,other food product / mixed,plastic fragment,hash browns
+414,allergens,fruits and vegetables,mustard and products thereof,organic vegetable snacking tray
+415,allergens,alcoholic beverages,sulphur dioxide and sulphites,cider
+416,other hazard,"meat, egg and dairy products",undercooked,turkey breast
+417,foreign bodies,cereals and bakery products,plastic fragment,bread
+418,allergens,"nuts, nut products and seeds",milk and products thereof,peanuts
+419,foreign bodies,"cocoa and cocoa preparations, coffee and tea",plastic fragment,milk chocolates
+420,food additives and flavourings,confectionery,e 425 - konjac unauthorised,jelly cups
+421,allergens,"soups, broths, sauces and condiments",mustard and products thereof,soup
+422,allergens,"soups, broths, sauces and condiments",milk and products thereof,tomato dressing
+423,biological,"meat, egg and dairy products",listeria monocytogenes,gouda cheese
+424,allergens,fruits and vegetables,milk and products thereof,fruit platters
+425,allergens,cereals and bakery products,cereals containing gluten and products thereof,cookies
+426,allergens,"cocoa and cocoa preparations, coffee and tea",eggs and products thereof,chocolate bars
+427,biological,fruits and vegetables,listeria monocytogenes,edamame
+428,biological,"meat, egg and dairy products",escherichia coli,boneless beef
+429,allergens,cereals and bakery products,milk and products thereof,brownies
+430,biological,fruits and vegetables,salmonella,microgreens
+431,organoleptic aspects,"soups, broths, sauces and condiments",bad smell / off odor,soup
+432,foreign bodies,"meat, egg and dairy products",metal fragment,breaded chicken products
+433,fraud,"meat, egg and dairy products",incorrect use by dates,chicken patties
+434,allergens,cereals and bakery products,walnut,muffins
+435,foreign bodies,"cocoa and cocoa preparations, coffee and tea",metal fragment,milk chocolates
+436,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+437,biological,ices and desserts,listeria monocytogenes,ice cream
+438,biological,non-alcoholic beverages,moulds,apple juice
+439,fraud,seafood,incorrect use by dates,prawns
+440,foreign bodies,"meat, egg and dairy products",plastic fragment,breaded chicken patties
+441,allergens,other food product / mixed,milk and products thereof,vegan pizza
+442,allergens,other food product / mixed,almond,vanilla extract
+443,foreign bodies,"meat, egg and dairy products",metal fragment,beef franks
+444,biological,cereals and bakery products,escherichia coli,flour
+445,allergens,"meat, egg and dairy products",milk and products thereof,cocktail sausages
+446,biological,cereals and bakery products,escherichia coli,flour
+447,allergens,cereals and bakery products,eggs and products thereof,cheesecake
+448,biological,fruits and vegetables,hepatitis A virus,frozen mixed berries
+449,biological,"meat, egg and dairy products",escherichia coli,ground beef
+450,allergens,"meat, egg and dairy products",milk and products thereof,sausage
+451,allergens,"meat, egg and dairy products",milk and products thereof,ready-to-eat breaded chicken products
+452,allergens,seafood,milk and products thereof,breaded swai fillets
+453,allergens,seafood,milk and products thereof,fish sticks
+454,allergens,"cocoa and cocoa preparations, coffee and tea",cereals containing gluten and products thereof,chocolate bars
+455,biological,"meat, egg and dairy products",listeria monocytogenes,ham
+456,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,protein bar
+457,allergens,cereals and bakery products,milk and products thereof,fruit teacakes
+458,biological,"meat, egg and dairy products",clostridium botulinum,haggis
+459,organoleptic aspects,"meat, egg and dairy products",spoilage,wieners
+460,chemical,"meat, egg and dairy products",unauthorised substance chloramphenicol,frozen buffalo meat
+461,allergens,"meat, egg and dairy products",soybeans and products thereof,chicken based products
+462,biological,fruits and vegetables,escherichia coli,broccoli florettes
+463,foreign bodies,cereals and bakery products,glass fragment,meat pasties
+464,biological,"meat, egg and dairy products",listeria monocytogenes,sausage
+465,biological,fruits and vegetables,listeria monocytogenes,pitted cherries
+466,chemical,herbs and spices,toxin,chillies
+467,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,chocolate chips
+468,allergens,seafood,milk and products thereof,seafood salad
+469,allergens,"dietetic foods, food supplements, fortified foods",cereals containing gluten and products thereof,baby food
+470,biological,"meat, egg and dairy products",escherichia coli,sausage
+471,allergens,"meat, egg and dairy products",milk and products thereof,sausage
+472,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,milk chocolates
+473,allergens,seafood,milk and products thereof,seafood products
+474,allergens,other food product / mixed,cereals containing gluten and products thereof,wasabi peas
+475,foreign bodies,"meat, egg and dairy products",plastic fragment,shredded beef
+476,allergens,cereals and bakery products,peanuts and products thereof,cookies
+477,allergens,"dietetic foods, food supplements, fortified foods",soybeans and products thereof,energy gel
+478,allergens,cereals and bakery products,nuts,cookies
+479,biological,"meat, egg and dairy products",escherichia coli,beef steak
+480,allergens,prepared dishes and snacks,eggs and products thereof,sandwiches
+481,biological,seafood,clostridium botulinum,smoked fish products
+482,biological,fruits and vegetables,escherichia coli,salads
+483,allergens,"nuts, nut products and seeds",brazil nuts,fruit and nut mix
+484,biological,seafood,salmonella,tuna loins
+485,biological,prepared dishes and snacks,listeria monocytogenes,ready-to-eat pork and chicken burritos and wraps
+486,allergens,"nuts, nut products and seeds",milk and products thereof,dark chocolate almonds and cashews
+487,allergens,"nuts, nut products and seeds",nuts,snacking pockets
+488,other hazard,"meat, egg and dairy products",specified risk material (srm),beef tongue
+489,allergens,cereals and bakery products,cereals containing gluten and products thereof,flour
+490,foreign bodies,"dietetic foods, food supplements, fortified foods",plastic fragment,protein bars
+491,allergens,"meat, egg and dairy products",eggs and products thereof,beef meatballs
+492,foreign bodies,alcoholic beverages,glass fragment,wine
+493,biological,"dietetic foods, food supplements, fortified foods",salmonella,baby food
+494,allergens,seafood,eggs and products thereof,breaded shrimp
+495,biological,"meat, egg and dairy products",listeria monocytogenes,blue cheese
+496,biological,fruits and vegetables,listeria monocytogenes,salads
+497,biological,prepared dishes and snacks,listeria monocytogenes,sandwiches
+498,packaging defect,alcoholic beverages,packaging defect,wine
+499,biological,cereals and bakery products,listeria monocytogenes,biscuits
+500,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,instant coffee
+501,biological,herbs and spices,salmonella,sesame seeds
+502,biological,"meat, egg and dairy products",listeria monocytogenes,cream cheese
+503,chemical,"meat, egg and dairy products",other not classified chemical hazards,milk
+504,allergens,ices and desserts,nuts,frozen dessert
+505,foreign bodies,cereals and bakery products,metal fragment,bread
+506,allergens,"soups, broths, sauces and condiments",eggs and products thereof,mint sauce
+507,allergens,prepared dishes and snacks,pecan nut,vegan buffalo chicken bites
+508,allergens,prepared dishes and snacks,eggs and products thereof,pork and shrimp dumplings
+509,biological,prepared dishes and snacks,salmonella,chicken salad
+510,allergens,fruits and vegetables,eggs and products thereof,kale salad
+511,allergens,"soups, broths, sauces and condiments",cashew,pesto sauce
+512,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,chocolate dip eggs
+513,chemical,other food product / mixed,unauthorised substance rhodamine b,pan masala mouth freshener
+514,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,breakfast burritos
+515,allergens,"meat, egg and dairy products",sulphur dioxide and sulphites,pork sausages
+516,biological,"dietetic foods, food supplements, fortified foods",salmonella,kratom powder and capsules
+517,biological,"meat, egg and dairy products",listeria monocytogenes,cooked roast beef
+518,allergens,confectionery,peanuts and products thereof,yogurt raisins
+519,allergens,prepared dishes and snacks,allergens,salmon in puff pastry
+520,biological,"meat, egg and dairy products",listeria monocytogenes,frozen ready-to-eat and not-ready-to-eat meat and poultry products
+521,biological,"dietetic foods, food supplements, fortified foods",salmonella,dietary supplement
+522,allergens,confectionery,milk and products thereof,candies
+523,biological,"meat, egg and dairy products",listeria monocytogenes,ham
+524,chemical,"dietetic foods, food supplements, fortified foods",other not classified chemical hazards,dietary supplement
+525,allergens,"dietetic foods, food supplements, fortified foods",milk and products thereof,dietary supplement
+526,biological,cereals and bakery products,salmonella,flour
+527,foreign bodies,"meat, egg and dairy products",plastic fragment,beef patties
+528,biological,"meat, egg and dairy products",salmonella,shell eggs
+529,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+530,biological,"meat, egg and dairy products",listeria monocytogenes,roast beef
+531,biological,"meat, egg and dairy products",salmonella,shell eggs
+532,biological,prepared dishes and snacks,listeria monocytogenes,sandwich
+533,biological,"meat, egg and dairy products",escherichia coli,pork products
+534,foreign bodies,"meat, egg and dairy products",rubber fragments,yogurt
+535,allergens,"soups, broths, sauces and condiments",fish and products thereof,creamy caesar dressing
+536,allergens,"soups, broths, sauces and condiments",eggs and products thereof,salad dressing
+537,allergens,ices and desserts,nuts,gelato
+538,allergens,"soups, broths, sauces and condiments",milk and products thereof,dried soup mix
+539,packaging defect,"cocoa and cocoa preparations, coffee and tea",improper packaging,coffee beans
+540,allergens,"soups, broths, sauces and condiments",eggs and products thereof,caesar dressing
+541,biological,"meat, egg and dairy products",escherichia coli,cheese
+542,allergens,prepared dishes and snacks,milk and products thereof,filled potato croquettes
+543,allergens,cereals and bakery products,peanuts and products thereof,cookies
+544,biological,fruits and vegetables,listeria monocytogenes,broccoli
+545,biological,"dietetic foods, food supplements, fortified foods",salmonella,kratom powder
+546,foreign bodies,"dietetic foods, food supplements, fortified foods",metal fragment,protein bars
+547,biological,cereals and bakery products,salmonella,cereal
+548,fraud,"meat, egg and dairy products",incorrect labeling,poultry products
+549,biological,fruits and vegetables,cyclospora,vegetable trays
+550,foreign bodies,"soups, broths, sauces and condiments",glass fragment,soy sauce
+551,foreign bodies,cereals and bakery products,insects,porridge flakes
+552,allergens,cereals and bakery products,milk and products thereof,crackers
+553,chemical,food additives and flavourings,heavy metals,cake decoration dyes
+554,allergens,"soups, broths, sauces and condiments",mustard and products thereof,pickles
+555,fraud,"meat, egg and dairy products",inspection issues,pork and beef products
+556,allergens,seafood,crustaceans and products thereof,seafood salad
+557,biological,other food product / mixed,salmonella,pasta products
+558,biological,prepared dishes and snacks,salmonella,crackers
+559,biological,"meat, egg and dairy products",salmonella,chicken nuggets
+560,allergens,"soups, broths, sauces and condiments",fish and products thereof,taramasalata
+561,biological,cereals and bakery products,salmonella,crackers
+562,foreign bodies,sugars and syrups,metal fragment,granulated sugar
+563,biological,fruits and vegetables,listeria monocytogenes,frozen mixed vegetables
+564,foreign bodies,confectionery,glass fragment,gumball
+565,allergens,ices and desserts,peanuts and products thereof,ice cream
+566,biological,"dietetic foods, food supplements, fortified foods",salmonella,kratom powder and capsules
+567,allergens,"meat, egg and dairy products",fish and products thereof,meatloaf
+568,foreign bodies,fruits and vegetables,plastic fragment,sliced mushrooms
+569,biological,"meat, egg and dairy products",escherichia coli,cheese
+570,allergens,confectionery,cereals containing gluten and products thereof,cotton candy
+571,biological,"meat, egg and dairy products",salmonella,eggs
+572,other hazard,non-alcoholic beverages,poor or insufficient controls,bottled water
+573,fraud,"meat, egg and dairy products",inspection issues,beef dumplings
+574,biological,"meat, egg and dairy products",listeria monocytogenes,scotch eggs
+575,biological,seafood,salmonella,oysters
+576,foreign bodies,"meat, egg and dairy products",metal fragment,beef jerky
+577,biological,"soups, broths, sauces and condiments",listeria monocytogenes,basil pesto
+578,allergens,ices and desserts,milk and products thereof,dairy-free frozen desserts
+579,allergens,prepared dishes and snacks,milk and products thereof,tortilla chips
+580,biological,"nuts, nut products and seeds",escherichia coli,macadamia nuts
+581,fraud,non-alcoholic beverages,incorrect labeling,lemonade
+582,biological,fruits and vegetables,listeria monocytogenes,salad leaves
+583,foreign bodies,"cocoa and cocoa preparations, coffee and tea",plastic fragment,chocolate truffles
+584,allergens,"meat, egg and dairy products",mustard and products thereof,ham
+585,allergens,cereals and bakery products,milk and products thereof,coconut wafer roll
+586,biological,"meat, egg and dairy products",listeria monocytogenes,meat and potato products
+587,chemical,herbs and spices,heavy metals,curry
+588,biological,"nuts, nut products and seeds",salmonella,pistachio nuts
+589,foreign bodies,"meat, egg and dairy products",metal fragment,pork patties
+590,allergens,"dietetic foods, food supplements, fortified foods",milk and products thereof,meal replacement powder shake
+591,allergens,prepared dishes and snacks,eggs and products thereof,chicken burrito
+592,biological,"meat, egg and dairy products",salmonella,cheese
+593,organoleptic aspects,"meat, egg and dairy products",taste disturbance,meatballs
+594,biological,prepared dishes and snacks,listeria monocytogenes,chicken salad
+595,biological,"soups, broths, sauces and condiments",salmonella,green pesto
+596,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+597,allergens,"dietetic foods, food supplements, fortified foods",milk and products thereof,protein powder
+598,foreign bodies,cereals and bakery products,plastic fragment,mince pies
+599,other hazard,fruits and vegetables,processing,canned corn seasoned with red & green peppers
+600,allergens,"nuts, nut products and seeds",peanut,ground almonds
+601,food additives and flavourings,confectionery,e 425 - konjac unauthorised,jellies
+602,biological,"meat, egg and dairy products",salmonella,ground turkey
+603,organoleptic aspects,other food product / mixed,spoilage,beancurd sheet and dried beancurd strips
+604,biological,"nuts, nut products and seeds",listeria monocytogenes,sunflower butter
+605,foreign bodies,cereals and bakery products,glass fragment,bread
+606,packaging defect,alcoholic beverages,packaging defect,beer
+607,foreign bodies,"meat, egg and dairy products",foreign bodies,milk
+608,fraud,seafood,inspection issues,frozen sheat fish
+609,biological,"meat, egg and dairy products",salmonella,chicken breast nuggets
+610,biological,cereals and bakery products,salmonella,pizza dough premix
+611,allergens,cereals and bakery products,walnut,cookies
+612,fraud,seafood,inspection issues,sheat fish
+613,biological,"meat, egg and dairy products",escherichia coli,cheese
+614,allergens,cereals and bakery products,milk and products thereof,baklawah
+615,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,protein bar
+616,other hazard,"meat, egg and dairy products",processing,smoked sausage
+617,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,brewer's yeast
+618,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolate honeycomb
+619,foreign bodies,herbs and spices,glass fragment,seasoning
+620,allergens,"soups, broths, sauces and condiments",cashew,marinara sauce
+621,chemical,fats and oils,other not classified chemical hazards,coconut oil
+622,allergens,cereals and bakery products,cereals containing gluten and products thereof,cereal
+623,chemical,non-alcoholic beverages,other not classified chemical hazards,bottled water
+624,foreign bodies,fruits and vegetables,metal fragment,onions
+625,foreign bodies,"meat, egg and dairy products",plastic fragment,deli ham
+626,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+627,fraud,seafood,inspection issues,basa fillets
+628,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+629,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,brewer's yeast powder
+630,allergens,confectionery,milk and products thereof,marshmallows
+631,foreign bodies,"meat, egg and dairy products",metal fragment,breaded chicken patties
+632,biological,cereals and bakery products,salmonella,wafers
+633,biological,"meat, egg and dairy products",salmonella,eggs
+634,allergens,"nuts, nut products and seeds",milk and products thereof,nut mix
+635,allergens,prepared dishes and snacks,milk and products thereof,potato chips
+636,fraud,"meat, egg and dairy products",incorrect labeling,pork skins
+637,biological,"meat, egg and dairy products",salmonella,sausage
+638,biological,"meat, egg and dairy products",escherichia coli,beef
+639,biological,"meat, egg and dairy products",salmonella,eggs
+640,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+641,foreign bodies,cereals and bakery products,plastic fragment,muffins
+642,foreign bodies,other food product / mixed,plastic fragment,raw bars
+643,biological,"cocoa and cocoa preparations, coffee and tea",salmonella,loose-leaf tea
+644,allergens,"dietetic foods, food supplements, fortified foods",cereals containing gluten and products thereof,dietary supplement
+645,fraud,"meat, egg and dairy products",incorrect labeling,smoked venison sausage
+646,foreign bodies,"meat, egg and dairy products",bone fragment,turkey meatballs
+647,foreign bodies,other food product / mixed,metal fragment,veggie burgers
+648,biological,fruits and vegetables,listeria monocytogenes,pea shoots
+649,foreign bodies,"nuts, nut products and seeds",metal fragment,halva
+650,allergens,"meat, egg and dairy products",milk and products thereof,turkey thigh roast
+651,biological,"meat, egg and dairy products",salmonella,eggs
+652,biological,fruits and vegetables,salmonella,coconuts
+653,foreign bodies,"dietetic foods, food supplements, fortified foods",rubber fragments,baby food
+654,biological,"meat, egg and dairy products",escherichia coli,cheese
+655,foreign bodies,cereals and bakery products,plastic fragment,rye bread
+656,allergens,cereals and bakery products,cereals containing gluten and products thereof,biscuits
+657,allergens,"cocoa and cocoa preparations, coffee and tea",nuts,chocolate
+658,allergens,prepared dishes and snacks,milk and products thereof,potato chips
+659,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,plant based protein shake powder
+660,allergens,ices and desserts,peanuts and products thereof,ice cream
+661,allergens,"cocoa and cocoa preparations, coffee and tea",almond,chocolate covered coffee beans
+662,allergens,herbs and spices,crustaceans and products thereof,seasoning
+663,allergens,herbs and spices,eggs and products thereof,rice flavourings
+664,allergens,prepared dishes and snacks,eggs and products thereof,quiche
+665,allergens,herbs and spices,eggs and products thereof,rice seasoning
+666,chemical,seafood,other not classified chemical hazards,dried mud fish
+667,biological,"meat, egg and dairy products",salmonella,eggs
+668,fraud,prepared dishes and snacks,incorrect use by dates,dumplings
+669,allergens,ices and desserts,cashew,mochi ice cream
+670,allergens,"cocoa and cocoa preparations, coffee and tea",sesame seeds and products thereof,boxed chocolates
+671,biological,fruits and vegetables,listeria monocytogenes,fresh vegetables
+672,biological,seafood,vibrio parahaemolyticus,oysters
+673,allergens,fruits and vegetables,sulphur dioxide and sulphites,golden sultanas
+674,chemical,seafood,toxin,clams
+675,biological,"meat, egg and dairy products",escherichia coli,goat cheese
+676,foreign bodies,cereals and bakery products,plastic fragment,bread
+677,allergens,seafood,milk and products thereof,fish cakes
+678,biological,herbs and spices,salmonella,fennel seeds
+679,allergens,"meat, egg and dairy products",milk and products thereof,beef sticks
+680,allergens,"meat, egg and dairy products",eggs and products thereof,fish sausage
+681,allergens,"meat, egg and dairy products",milk and products thereof,beef and pork meatballs
+682,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolate truffles
+683,biological,prepared dishes and snacks,listeria monocytogenes,fish pie
+684,chemical,non-alcoholic beverages,heavy metals,bottled water
+685,other hazard,"meat, egg and dairy products",processing,breaded chicken products
+686,foreign bodies,food additives and flavourings,plastic fragment,baking powder
+687,allergens,prepared dishes and snacks,milk and products thereof,chicken curry
+688,biological,cereals and bakery products,moulds,brownies
+689,biological,"cocoa and cocoa preparations, coffee and tea",salmonella,herbal tea
+690,biological,"meat, egg and dairy products",listeria monocytogenes,pâtés
+691,biological,prepared dishes and snacks,listeria monocytogenes,frozen meals
+692,biological,"meat, egg and dairy products",escherichia coli,beef cheek meat
+693,biological,"meat, egg and dairy products",listeria monocytogenes,deli trays
+694,biological,"meat, egg and dairy products",escherichia coli,ground beef
+695,biological,prepared dishes and snacks,listeria monocytogenes,sandwiches
+696,foreign bodies,ices and desserts,plastic fragment,ice cream
+697,biological,"meat, egg and dairy products",clostridium botulinum,marinated feta cheese and olives
+698,biological,"meat, egg and dairy products",escherichia coli,raw beef and veal products
+699,biological,"meat, egg and dairy products",escherichia coli,raw beef and raw veal products
+700,fraud,"meat, egg and dairy products",incorrect labeling,sausage
+701,foreign bodies,"meat, egg and dairy products",plastic fragment,chicken nuggets
+702,biological,"meat, egg and dairy products",escherichia coli,raw beef and raw veal products
+703,allergens,"meat, egg and dairy products",milk and products thereof,chicken pie
+704,biological,prepared dishes and snacks,salmonella,frozen meals
+705,allergens,other food product / mixed,peanuts,green pesto
+706,biological,"dietetic foods, food supplements, fortified foods",cronobacter spp.,infant formula
+707,foreign bodies,"meat, egg and dairy products",metal fragment,beef patties
+708,biological,"meat, egg and dairy products",escherichia coli,raw beef
+709,biological,"soups, broths, sauces and condiments",salmonella,houmous
+710,organoleptic aspects,confectionery,taste disturbance,caramel spread
+711,fraud,"meat, egg and dairy products",misdescription,beef tamales
+712,biological,fruits and vegetables,listeria monocytogenes,salads
+713,foreign bodies,"meat, egg and dairy products",metal fragment,poultry products
+714,biological,"meat, egg and dairy products",escherichia coli,raw beef and raw veal products
+715,biological,"meat, egg and dairy products",listeria monocytogenes,back bacon
+716,fraud,seafood,inspection issues,tilapia fillets
+717,allergens,"soups, broths, sauces and condiments",fish and products thereof,soup
+718,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,chicken based products
+719,allergens,cereals and bakery products,cereals containing gluten and products thereof,cakes
+720,biological,"meat, egg and dairy products",salmonella,ground beef
+721,biological,"meat, egg and dairy products",listeria monocytogenes,sausage
+722,biological,"meat, egg and dairy products",escherichia coli,cheese
+723,allergens,cereals and bakery products,pecan nut,granola
+724,biological,"meat, egg and dairy products",listeria monocytogenes,hard cooked eggs
+725,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,hand made chocolates
+726,biological,prepared dishes and snacks,listeria monocytogenes,sandwiches
+727,biological,"meat, egg and dairy products",listeria monocytogenes,hard boiled eggs
+728,biological,prepared dishes and snacks,listeria monocytogenes,apple snack packs with hard boiled egg and cheese
+729,biological,prepared dishes and snacks,listeria monocytogenes,potato salad
+730,allergens,cereals and bakery products,peanuts and products thereof,brownies
+731,allergens,confectionery,almond,milk chocolate covered raspberries
+732,foreign bodies,fats and oils,plastic fragment,margarine
+733,chemical,"meat, egg and dairy products",unauthorised substance clenbuterol,horse meat
+734,packaging defect,"soups, broths, sauces and condiments",packaging defect,chilli sauce
+735,allergens,confectionery,peanuts,wafers
+736,biological,"meat, egg and dairy products",microbial contamination,cooked sausage
+737,chemical,"meat, egg and dairy products",other not classified chemical hazards,milk
+738,allergens,prepared dishes and snacks,soybeans and products thereof,pepperoni stuffed pizza sandwich
+739,allergens,"soups, broths, sauces and condiments",mustard and products thereof,soup
+740,fraud,seafood,misdescription,uncooked sweet potato crusted Alaska pollack nuggets
+741,allergens,"meat, egg and dairy products",milk and products thereof,beef sticks
+742,allergens,"soups, broths, sauces and condiments",peanuts,pesto sauce
+743,biological,prepared dishes and snacks,listeria monocytogenes,smoothie kits
+744,foreign bodies,other food product / mixed,foreign bodies,small green lentils
+745,allergens,seafood,eggs and products thereof,fish cakes
+746,biological,seafood,bacterial contamination,sardines
+747,allergens,other food product / mixed,peanuts and products thereof,green pesto
+748,allergens,"cocoa and cocoa preparations, coffee and tea",hazelnut,dark chocolates
+749,biological,fruits and vegetables,salmonella,bean sprouts
+750,allergens,other food product / mixed,milk and products thereof,instant noodles
+751,chemical,seafood,toxin,tuna
+752,allergens,fruits and vegetables,peanuts and products thereof,salads
+753,allergens,seafood,cereals containing gluten and products thereof,salmon
+754,allergens,ices and desserts,milk and products thereof,ice lollies
+755,allergens,prepared dishes and snacks,milk and products thereof,pork spring rolls
+756,allergens,cereals and bakery products,soybeans and products thereof,croissants
+757,allergens,cereals and bakery products,peanuts and products thereof,bread
+758,allergens,"soups, broths, sauces and condiments",peanuts and products thereof,basil dip
+759,foreign bodies,"meat, egg and dairy products",foreign bodies,chicken bowl products
+760,allergens,"nuts, nut products and seeds",peanuts and products thereof,deluxe mixed nuts
+761,biological,"meat, egg and dairy products",escherichia coli,sliced pepperoni
+762,biological,fruits and vegetables,listeria monocytogenes,fresh mushrooms
+763,biological,"meat, egg and dairy products",salmonella,chicken based products
+764,packaging defect,fruits and vegetables,packaging defect,sweetcorn
+765,allergens,cereals and bakery products,milk and products thereof,oatmeal
+766,foreign bodies,ices and desserts,metal fragment,ice lollies
+767,biological,other food product / mixed,escherichia coli,ravioli
+768,allergens,"soups, broths, sauces and condiments",sesame seeds and products thereof,eggplant dip
+769,other hazard,"meat, egg and dairy products",processing,meat and meat preparations
+770,allergens,"soups, broths, sauces and condiments",milk and products thereof,gravy powder
+771,allergens,prepared dishes and snacks,milk and products thereof,mushroom pie
+772,allergens,"soups, broths, sauces and condiments",fish and products thereof,seafood dips
+773,biological,"meat, egg and dairy products",escherichia coli,ground beef
+774,biological,fruits and vegetables,escherichia coli,dried cranberries
+775,allergens,ices and desserts,milk and products thereof,ice cream
+776,biological,"meat, egg and dairy products",listeria monocytogenes,smoked salmon paté
+777,allergens,"soups, broths, sauces and condiments",mustard and products thereof,curry sauce mix
+778,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+779,allergens,"nuts, nut products and seeds",almond,trail mix
+780,allergens,cereals and bakery products,eggs and products thereof,pastries
+781,fraud,"meat, egg and dairy products",inspection issues,beef and chicken patties
+782,biological,fruits and vegetables,salmonella,onions
+783,foreign bodies,fruits and vegetables,foreign bodies,kale
+784,biological,"meat, egg and dairy products",listeria monocytogenes,smoked sausage
+785,biological,fruits and vegetables,listeria monocytogenes,potatoes
+786,allergens,fruits and vegetables,sulphur dioxide and sulphites,dried fruit
+787,foreign bodies,confectionery,choking risk,jelly sweets
+788,allergens,"soups, broths, sauces and condiments",milk and products thereof,canned soup
+789,allergens,non-alcoholic beverages,milk and products thereof,rice milk
+790,allergens,cereals and bakery products,soybeans and products thereof,cakes
+791,allergens,"meat, egg and dairy products",soybeans and products thereof,smoked sausage
+792,allergens,confectionery,peanut,milk chocolate coated sultanas
+793,allergens,"dietetic foods, food supplements, fortified foods",soybeans and products thereof,food supplement
+794,allergens,other food product / mixed,crustaceans and products thereof,vegetarian dumplings
+795,biological,"meat, egg and dairy products",listeria monocytogenes,chicken wurst
+796,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,ham
+797,foreign bodies,prepared dishes and snacks,glass fragment,popcorn
+798,foreign bodies,prepared dishes and snacks,glass fragment,popcorn
+799,biological,seafood,listeria monocytogenes,smoked salmon
+800,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,chicken based products
+801,organoleptic aspects,"soups, broths, sauces and condiments",spoilage,soup
+802,foreign bodies,"meat, egg and dairy products",plastic fragment,ground beef
+803,allergens,"meat, egg and dairy products",mustard and products thereof,seasoned pork loin roast
+804,food additives and flavourings,food additives and flavourings,e 951 - aspartame undeclared,sweetener tablets
+805,biological,fruits and vegetables,salmonella,cantaloupe
+806,allergens,other food product / mixed,eggs and products thereof,spinach noodles
+807,other hazard,confectionery,choking hazard,jellies
+808,foreign bodies,cereals and bakery products,metal fragment,cakes
+809,biological,seafood,salmonella,mussels
+810,biological,"dietetic foods, food supplements, fortified foods",moulds,food supplement
+811,food additives and flavourings,"meat, egg and dairy products",other,chicken goujons
+812,biological,"meat, egg and dairy products",listeria monocytogenes,goat's cheese
+813,allergens,cereals and bakery products,cereals containing gluten and products thereof,cereals
+814,allergens,"soups, broths, sauces and condiments",fish and products thereof,chilli paste
+815,biological,"meat, egg and dairy products",escherichia coli,cheese
+816,fraud,alcoholic beverages,incorrect labeling,beer
+817,foreign bodies,"dietetic foods, food supplements, fortified foods",plastic fragment,baby cereal
+818,chemical,"dietetic foods, food supplements, fortified foods",other not classified chemical hazards,plant-based shake
+819,biological,prepared dishes and snacks,moulds,salisbury meat pot pie
+820,allergens,fruits and vegetables,sulphur dioxide and sulphites,apples
+821,allergens,"meat, egg and dairy products",almond,baked brie cheese
+822,chemical,cereals and bakery products,unauthorised substance ethylene oxide,rice cakes
+823,chemical,"nuts, nut products and seeds",unauthorised substance ethylene oxide,tahini
+824,biological,fruits and vegetables,listeria monocytogenes,frozen edamame
+825,allergens,cereals and bakery products,milk and products thereof,macarons
+826,allergens,fruits and vegetables,sulphur dioxide and sulphites,dates
+827,chemical,fruits and vegetables,heavy metals,dried mangoes
+828,fraud,"meat, egg and dairy products",inspection issues,pork roll
+829,allergens,"nuts, nut products and seeds",peanuts and products thereof,"almond, brazil & cashew spread"
+830,allergens,ices and desserts,milk and products thereof,non-dairy whip topping
+831,allergens,"soups, broths, sauces and condiments",eggs and products thereof,soup
+832,foreign bodies,"meat, egg and dairy products",rubber fragments,sausage
+833,chemical,cereals and bakery products,unauthorised substance ethylene oxide,bread
+834,biological,seafood,salmonella,seafood selection
+835,allergens,cereals and bakery products,soybeans and products thereof,cakes
+836,allergens,seafood,eggs and products thereof,fish balls
+837,allergens,cereals and bakery products,eggs and products thereof,rice pancakes
+838,foreign bodies,fruits and vegetables,glass fragment,pickles
+839,chemical,seafood,unauthorised substance ethylene oxide,salmon fillets
+840,allergens,fruits and vegetables,fish and products thereof,salad kit
+841,organoleptic aspects,"cocoa and cocoa preparations, coffee and tea",taste disturbance,chocolate bars
+842,biological,"meat, egg and dairy products",escherichia coli,ground beef
+843,allergens,"soups, broths, sauces and condiments",pistachio nut,basil pesto sauce
+844,packaging defect,fruits and vegetables,packaging defect,olives
+845,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,protein balls
+846,allergens,prepared dishes and snacks,fish and products thereof,buffalo cauliflower bites
+847,fraud,"dietetic foods, food supplements, fortified foods",incorrect labeling,multivitamin supplements
+848,allergens,cereals and bakery products,almond,muesli
+849,chemical,"cocoa and cocoa preparations, coffee and tea",unauthorised substance ethylene oxide,herbal tea
+850,allergens,"meat, egg and dairy products",milk and products thereof,beef meatballs
+851,allergens,cereals and bakery products,milk and products thereof,biscuits
+852,biological,"meat, egg and dairy products",salmonella,chicken products
+853,chemical,seafood,other not classified chemical hazards,walking catfish
+854,allergens,confectionery,peanuts and products thereof,yogurt raisins
+855,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,chocolate bars
+856,allergens,cereals and bakery products,milk and products thereof,cookies
+857,chemical,"nuts, nut products and seeds",toxin,dried apricot seed mix
+858,fraud,"meat, egg and dairy products",inspection issues,beef tallow hot pot base
+859,allergens,fruits and vegetables,sulphur dioxide and sulphites,sultanas
+860,biological,"soups, broths, sauces and condiments",salmonella,hummus
+861,allergens,cereals and bakery products,hazelnut,cakes
+862,biological,seafood,clostridium botulinum,smoked trout
+863,foreign bodies,"meat, egg and dairy products",foreign bodies,chorizo sausage
+864,allergens,"dietetic foods, food supplements, fortified foods",milk and products thereof,protein powder
+865,biological,"meat, egg and dairy products",salmonella,ground turkey
+866,biological,fruits and vegetables,hepatitis a virus,dried dates
+867,allergens,cereals and bakery products,fish and products thereof,frozen pizza
+868,allergens,"nuts, nut products and seeds",almond,peanut butter
+869,allergens,"nuts, nut products and seeds",cashew,peanut butter
+870,organoleptic aspects,cereals and bakery products,spoilage,banana bread
+871,biological,"meat, egg and dairy products",salmonella,duck burgers
+872,fraud,"cocoa and cocoa preparations, coffee and tea",incorrect use by dates,chocolate spread
+873,allergens,prepared dishes and snacks,milk and products thereof,potato chips
+874,allergens,"cocoa and cocoa preparations, coffee and tea",hazelnut,milk chocolates
+875,allergens,"nuts, nut products and seeds",almond,peanut butter
+876,allergens,cereals and bakery products,sesame seeds and products thereof,breadsticks
+877,allergens,prepared dishes and snacks,milk and products thereof,frozen pie
+878,allergens,prepared dishes and snacks,cereals containing gluten and products thereof,pea snacks
+879,allergens,prepared dishes and snacks,eggs and products thereof,chicken street taco kit
+880,allergens,prepared dishes and snacks,milk and products thereof,popcorn
+881,allergens,prepared dishes and snacks,milk and products thereof,rice and pea chips
+882,biological,fruits and vegetables,listeria monocytogenes,fresh mushrooms
+883,biological,herbs and spices,salmonella,coriander
+884,allergens,"nuts, nut products and seeds",cashew,hemp butter
+885,biological,pet feed,salmonella,dog food
+886,allergens,fruits and vegetables,sulphur dioxide and sulphites,dried mushrooms
+887,biological,seafood,salmonella,shrimp
+888,allergens,prepared dishes and snacks,cereals containing gluten and products thereof,onion bhaji and mango chutney snack pot
+889,allergens,ices and desserts,cereals containing gluten and products thereof,ice cream
+890,allergens,prepared dishes and snacks,crustaceans and products thereof,curry products
+891,allergens,"soups, broths, sauces and condiments",sesame seeds and products thereof,hummus
+892,chemical,"meat, egg and dairy products",toxin,cheese
+893,allergens,other food product / mixed,cereals containing gluten and products thereof,ravioli
+894,food additives and flavourings,confectionery,e 425 - konjac unauthorised,jellies
+895,biological,"meat, egg and dairy products",listeria monocytogenes,cheese
+896,biological,fruits and vegetables,listeria monocytogenes,zucchini spirals
+897,biological,herbs and spices,listeria monocytogenes,seasoning blend
+898,chemical,pet feed,toxin,pet feed
+899,allergens,prepared dishes and snacks,milk and products thereof,potato chips
+900,allergens,seafood,crustaceans and products thereof,breaded fish fillets
+901,biological,"meat, egg and dairy products",staphylococcus aureus,cheese
+902,chemical,"dietetic foods, food supplements, fortified foods",heavy metals,baby rice cereal
+903,allergens,cereals and bakery products,peanuts and products thereof,chocolate candy cookie cake
+904,biological,fruits and vegetables,listeria monocytogenes,broccoli floret
+905,biological,cereals and bakery products,listeria monocytogenes,hamburger buns
+906,chemical,"dietetic foods, food supplements, fortified foods",unauthorised substance ethylene oxide,food supplements
+907,chemical,"dietetic foods, food supplements, fortified foods",unauthorised substance ethylene oxide,sports food products
+908,allergens,cereals and bakery products,walnut,cakes
+909,allergens,other food product / mixed,sulphur dioxide and sulphites,shrimp noodles
+910,foreign bodies,herbs and spices,plastic fragment,salt mills
+911,biological,fruits and vegetables,listeria monocytogenes,chopped salad kits
+912,allergens,other food product / mixed,milk and products thereof,mixed food box
+913,biological,prepared dishes and snacks,listeria monocytogenes,cooked chicken
+914,foreign bodies,other food product / mixed,metal fragment,stuffed shells
+915,chemical,"dietetic foods, food supplements, fortified foods",unauthorised substance,cbd products
+916,chemical,non-alcoholic beverages,toxin,apple juice
+917,chemical,non-alcoholic beverages,toxin,fruit juice
+918,foreign bodies,prepared dishes and snacks,plastic fragment,chicken and vegetable potstickers
+919,biological,seafood,listeria monocytogenes,salmon
+920,biological,fruits and vegetables,clostridium botulinum,sliced olives
+921,foreign bodies,ices and desserts,plastic fragment,vanilla ice cream
+922,chemical,other food product / mixed,unauthorised substance ethylene oxide,instant noodles
+923,biological,fruits and vegetables,listeria monocytogenes,bean sprouts
+924,biological,seafood,salmonella,Fishes not identified
+925,chemical,prepared dishes and snacks,unauthorised substance ethylene oxide,ready to eat - cook meals
+926,biological,fruits and vegetables,salmonella,onions
+927,foreign bodies,fruits and vegetables,metal fragment,blueberries
+928,biological,"dietetic foods, food supplements, fortified foods",pseudomonas aeruginosa,liquid probiotic
+929,allergens,cereals and bakery products,sesame seeds and products thereof,bread
+930,allergens,fruits and vegetables,sulphur dioxide and sulphites,dried apricots
+931,chemical,other food product / mixed,unauthorised substance ethylene oxide,instant noodles
+932,allergens,"meat, egg and dairy products",sesame seeds and products thereof,feta cheese
+933,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,chocolate products
+934,allergens,"dietetic foods, food supplements, fortified foods",milk and products thereof,protein powder
+935,allergens,fruits and vegetables,sulphur dioxide and sulphites,dried dates
+936,foreign bodies,"meat, egg and dairy products",metal fragment,butter
+937,allergens,fruits and vegetables,mustard and products thereof,pickled walnuts
+938,allergens,other food product / mixed,milk and products thereof,rotini pasta meal kit
+939,biological,seafood,listeria monocytogenes,smoked fish
+940,chemical,seafood,toxin,tuna steaks
+941,allergens,"cocoa and cocoa preparations, coffee and tea",eggs and products thereof,chocolate products
+942,allergens,prepared dishes and snacks,almond,caramel corn
+943,foreign bodies,other food product / mixed,foreign bodies,rice
+944,organoleptic aspects,"nuts, nut products and seeds",bad smell / off odor,cashews
+945,allergens,"cocoa and cocoa preparations, coffee and tea",soybeans and products thereof,baking chips
+946,fraud,seafood,inspection issues,swai fish fillets
+947,biological,"meat, egg and dairy products",salmonella,pork with apple sauce
+948,allergens,"meat, egg and dairy products",cereals containing gluten and products thereof,beef stick
+949,biological,prepared dishes and snacks,listeria monocytogenes,coleslaw
+950,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
+951,foreign bodies,prepared dishes and snacks,plastic fragment,chicken salad
+952,other hazard,other food product / mixed,processing,instant noodles
+953,allergens,cereals and bakery products,cereals containing gluten and products thereof,tortillas
+954,allergens,"meat, egg and dairy products",eggs and products thereof,yogurt
+955,biological,fruits and vegetables,listeria monocytogenes,fresh cut fruits and vegetables
+956,biological,fruits and vegetables,listeria monocytogenes,enoki mushrooms
+957,biological,fruits and vegetables,listeria monocytogenes,fresh mushrooms
+958,allergens,fruits and vegetables,sulphur dioxide and sulphites,dried plums
+959,biological,"meat, egg and dairy products",listeria monocytogenes,halloumi cheese
+960,biological,seafood,norovirus,oysters
+961,food additives and flavourings,confectionery,other,jelly
+962,allergens,fats and oils,milk and products thereof,coconut milk
+963,chemical,cereals and bakery products,other not classified chemical hazards,cookies
+964,biological,seafood,norovirus,oysters
+965,biological,herbs and spices,salmonella,poppy seeds
+966,biological,confectionery,salmonella,chocolate
+967,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,protein powder
+968,biological,herbs and spices,salmonella,poppy seeds
+969,allergens,other food product / mixed,milk and products thereof,frozen cheese pierogi
+970,allergens,"soups, broths, sauces and condiments",cereals containing gluten and products thereof,sauce
+971,biological,seafood,coronavirus,shrimps
+972,foreign bodies,"meat, egg and dairy products",metal fragment,bacon
+973,organoleptic aspects,"meat, egg and dairy products",other,wieners
+974,allergens,"soups, broths, sauces and condiments",cashew,spinach artichoke dip
+975,biological,prepared dishes and snacks,salmonella,celery peanut butter cups
+976,biological,prepared dishes and snacks,salmonella,snack packs
+977,biological,fruits and vegetables,salmonella,fresh-cut fruit snack trays
+978,allergens,ices and desserts,almond,ice cream
+979,allergens,"dietetic foods, food supplements, fortified foods",peanuts and products thereof,prune and senna softgels
+980,biological,confectionery,salmonella,peanut butter cups
+981,allergens,fruits and vegetables,cereals containing gluten and products thereof,salad kit
+982,biological,seafood,norovirus,spot prawns
+983,biological,"dietetic foods, food supplements, fortified foods",salmonella,powdered infant formula
+984,biological,ices and desserts,norovirus,gelato
+985,allergens,cereals and bakery products,milk and products thereof,biscuits
+986,allergens,"soups, broths, sauces and condiments",soybeans and products thereof,tomato paste
+987,fraud,"meat, egg and dairy products",inspection issues,rendered pork fat
+988,chemical,honey and royal jelly,unauthorised substance sildenafil,honey
+989,allergens,herbs and spices,peanuts and products thereof,spices
+990,allergens,cereals and bakery products,cereals containing gluten and products thereof,bulgur
+991,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,chocolate products
+992,allergens,"meat, egg and dairy products",pea protein,chicken wieners
+993,biological,cereals and bakery products,salmonella,amaranth grain
+994,biological,seafood,listeria monocytogenes,smoked fish
+995,chemical,prepared dishes and snacks,toxin,tortilla chips
+996,allergens,"cocoa and cocoa preparations, coffee and tea",milk and products thereof,dark chocolates
