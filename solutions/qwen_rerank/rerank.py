@@ -166,7 +166,8 @@ def process(run, config, batch, timeout, depth=0):
         trace["response"] = response
         save(log, trace)
         choice = response["choices"][0]
-        text = choice["message"]["content"] if config["api"] == "chat" else choice["text"]
+        # A truncated reasoning-only response may omit content. Retry missing IDs below.
+        text = choice["message"].get("content") if config["api"] == "chat" else choice["text"]
         good = parse(text or "", batch)
     except TooLarge as exc:
         trace["error"] = str(exc)

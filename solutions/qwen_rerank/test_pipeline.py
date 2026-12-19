@@ -24,6 +24,21 @@ def job(i):
 
 
 class Tests(unittest.TestCase):
+    def test_truncated_chat_retries_without_content(self):
+        cfg = dict(model="mock", api="chat", extra={})
+        batch = [job(1), job(2)]
+        replies = [{"choices": [{"message": {"role": "assistant"}, "finish_reason": "length"}]}]
+        for i in (1, 2):
+            text = json.dumps([{"id": i, "product": 0, "hazard": 0}])
+            replies.append({"choices": [{"message": {"content": text}}]})
+        with tempfile.TemporaryDirectory() as tmp, patch.object(rerank, "send", side_effect=replies) as send:
+            run = Path(tmp)
+            (run / "answers").mkdir()
+            (run / "requests").mkdir()
+            rerank.process(run, cfg, batch, 10)
+            self.assertEqual(send.call_count, 3)
+            self.assertEqual(set(rerank.load_predictions(run, batch)), {1, 2})
+
     def test_bm25(self):
         scores = retrieval.bm25_scores(["pear pear", "apple"], ["pear pear", "pear", "unknown"])
         expected = math.log(2) * 2 * 2.2 / (2 + 1.2 * (0.25 + 0.75 * 2 / 1.5))
