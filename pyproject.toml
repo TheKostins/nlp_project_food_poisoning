@@ -1,14 +1,18 @@
 [project]
 name = "nlp-project-food-poisoning"
 version = "0.1.0"
-description = "Add your description here"
+description = "Классификация пищевых инцидентов (SemEval-2025 Task 9)"
 requires-python = ">=3.14"
 dependencies = [
-    "accelerate>=1.16.0",
-    "datasets>=5.2.0",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
-    "scikit-learn>=1.10.0",
+    "scikit-learn>=1.10.0,<1.12",  # liblinear for the sparse one-vs-rest baseline
+]
+
+[dependency-groups]
+ml = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
     "torch>=2.16.0",
     "tqdm>=4.70.2",
     "transformers>=5.27.1",
