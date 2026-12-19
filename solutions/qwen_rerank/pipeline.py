@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from sklearn.metrics import f1_score
 
-from retrieval import DATA, ROLES, dense, digest, prepare, read_split
+from retrieval import DATA, ROLES, add_examples, dense, digest, prepare, read_split
 from rerank import infer, load_jobs, load_predictions
 
 ROOT = Path(__file__).resolve().parent / "artifacts"
@@ -36,6 +36,13 @@ def plan(args):
         jobs.append(job)
         if args.limit and len(jobs) >= args.limit:
             break
+
+    if args.bm25_shots:
+        if digest(DATA / "incidents_train.csv") != meta["sha256"]["train"]:
+            raise ValueError("Train changed since prepare")
+        train = read_split("train", gold=True)
+        meta["bm25_shots"] = args.bm25_shots
+        meta["example_row_ids"] = add_examples(jobs, train, args.bm25_shots, args.chars)
 
     args.run.mkdir(parents=True, exist_ok=False)
     path = args.run / "jobs.jsonl"
@@ -127,6 +134,7 @@ def main():
     build.add_argument("--chars", type=positive, default=1400)
     build.add_argument("--limit", type=positive)
     build.add_argument("--dense-weight", type=float, default=0.0)
+    build.add_argument("--bm25-shots", type=positive, help="Add nearest labeled train examples per record")
     llm = commands["infer"]
     llm.add_argument("--base-url", required=True, help="Local OpenAI-compatible base URL ending in /v1")
     llm.add_argument("--model", required=True)

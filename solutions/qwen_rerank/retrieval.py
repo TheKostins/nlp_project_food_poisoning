@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.multiclass import OneVsRestClassifier
 
@@ -25,6 +25,36 @@ def read_split(split, gold=False):
 
 def inputs(frame):
     return frame.title + "\n" + frame.text
+
+
+def bm25_scores(documents, queries, k1=1.2, b=0.75):
+    """BM25 with positive IDF and one contribution per distinct query term."""
+    vectorizer = CountVectorizer(token_pattern=r"(?u)\b\w+\b", dtype=np.float64)
+    docs = vectorizer.fit_transform(documents).tocsr()
+    query = vectorizer.transform(queries).tocsr()
+    query.data.fill(1)
+    df = np.bincount(docs.indices, minlength=docs.shape[1])
+    idf = np.log1p((docs.shape[0] - df + 0.5) / (df + 0.5))
+    length = docs.sum(axis=1).A1
+    norm = k1 * (1 - b + b * length / length.mean())
+    docs.data *= (k1 + 1) / (docs.data + np.repeat(norm, np.diff(docs.indptr)))
+    docs.data *= idf[docs.indices]
+    return (query @ docs.T).toarray()
+
+
+def add_examples(jobs, train, shots, chars):
+    train = train.drop_duplicates(["title", "text"])
+    if shots > len(train):
+        raise ValueError("Too few distinct training records for requested examples")
+    documents = train.title + "\n" + train.text.str.split().str.join(" ").str[:chars]
+    scores = bm25_scores(documents, [j["title"] + "\n" + j["excerpt"] for j in jobs])
+    examples = train[["title", *ROLES]].to_dict("records")
+    rows = []
+    for job, scores_row in zip(jobs, scores, strict=True):
+        nearest = np.argsort(-scores_row, kind="stable")[:shots]
+        job["examples"] = [examples[i] for i in nearest]
+        rows.append(train.index[nearest].tolist())
+    return rows
 
 
 def by_product(similarity, groups, count):

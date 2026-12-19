@@ -21,6 +21,11 @@ Return ONLY a JSON array, one object per input id, in input order. Example forma
 No explanations. Input records:
 """
 
+EXAMPLE_INSTRUCTION = """Each record includes similar labeled training examples. Use them to infer
+annotation conventions. Classify only the input record, using its own candidate
+arrays. Examples may have different products and hazards. Do not output examples.
+"""
+
 
 def compact(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
@@ -87,7 +92,7 @@ def load_predictions(run, jobs):
 
 
 def payload(config, batch):
-    prompt = INSTRUCTION + compact(batch)
+    prompt = config.get("instruction", INSTRUCTION) + compact(batch)
     body = {"model": config["model"], "temperature": 0, "stream": False,
             "max_tokens": config.get("max_tokens") or 128 + 48 * len(batch), **config["extra"]}
     if config["api"] == "chat":
@@ -207,6 +212,8 @@ def infer(args):
     run = args.run
     jobs = load_jobs(run)
     config = settings(args)
+    if "examples" in jobs[0]:
+        config["instruction"] = EXAMPLE_INSTRUCTION + INSTRUCTION
     with (run / "plan.json").open() as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         path = run / "inference.json"

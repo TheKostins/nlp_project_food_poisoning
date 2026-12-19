@@ -1,5 +1,6 @@
 """Offline regression tests. No project data, model server or model downloads."""
 import json
+import math
 import sys
 import tempfile
 import unittest
@@ -23,6 +24,24 @@ def job(i):
 
 
 class Tests(unittest.TestCase):
+    def test_bm25(self):
+        scores = retrieval.bm25_scores(["pear pear", "apple"], ["pear pear", "pear", "unknown"])
+        expected = math.log(2) * 2 * 2.2 / (2 + 1.2 * (0.25 + 0.75 * 2 / 1.5))
+        self.assertAlmostEqual(scores[0, 0], expected)
+        self.assertEqual(scores[0].tolist(), scores[1].tolist())
+        self.assertEqual(scores[2].tolist(), [0, 0])
+
+    def test_nearest_examples(self):
+        train = pd.DataFrame(dict(title=["fruit", "fruit", "fruit", "pie"],
+                                  text=["milk", "milk", "pear", "pear"],
+                                  product=["a", "a", "b", "c"], hazard=["x", "x", "y", "z"]))
+        jobs = [dict(job(0), title="fruit", excerpt="pear")]
+        self.assertEqual(retrieval.add_examples(jobs, train, 3, 1400)[0][0], 2)
+        self.assertEqual(jobs[0]["examples"][0], {"title": "fruit", "product": "b", "hazard": "y"})
+        self.assertEqual(len(jobs[0]["examples"]), 3)
+        with self.assertRaises(ValueError):
+            retrieval.add_examples(jobs, train, 4, 1400)
+
     def test_strict_ids(self):
         items = [{"id": i, "product": p, "hazard": 0}
                  for i, p in [(0, 1), (0, 0), (1, -1), (2, True), (3, 0), (4, 2)]]
@@ -96,3 +115,16 @@ class Tests(unittest.TestCase):
                 metrics = json.loads((run / "metrics.json").read_text())
                 self.assertEqual(metrics["retrieval"]["product"]["known"], 1)
                 self.assertEqual(metrics["n"], 2)
+                cli("plan", "--run", "few", "--bm25-shots", "2")
+                few = rerank.load_jobs(root / "runs" / "few")
+                self.assertNotIn("unseen", json.dumps(few))
+                for original, augmented in zip(jobs, few, strict=True):
+                    self.assertEqual(len(augmented.pop("examples")), 2)
+                    self.assertEqual(augmented, original)
+                send.side_effect = None
+                send.return_value = {"choices": [{"message": {"content": json.dumps(
+                    [{"id": i, "product": 0, "hazard": 0} for i in [1, 2]])}}]}
+                cli("infer", "--run", "few", *args[3:])
+                prompt = send.call_args.args[1]["messages"][0]["content"]
+                self.assertTrue(prompt.startswith(rerank.EXAMPLE_INSTRUCTION + rerank.INSTRUCTION))
+                self.assertIn('"examples"', prompt)
