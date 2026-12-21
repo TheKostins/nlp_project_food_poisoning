@@ -17,6 +17,10 @@ ml = [
     "tqdm>=4.70.2",
     "transformers>=5.27.1",
 ]
+retrieval = [
+    "bm25s>=0.3.17",
+    "catboost>=1.2.10",
+]
 
 [project.scripts]
 nlp-project-food-poisoning = "nlp_project_food_poisoning:main"

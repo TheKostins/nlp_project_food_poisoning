@@ -12,3 +12,6 @@ __pycache__/
 /.idea/
 /.env
 /.env.local
+/runs/
+/unsloth_compiled_cache/
+/.venv-gpu/

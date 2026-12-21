@@ -18,16 +18,16 @@
   3. все predictions/parts/*.csv (склеиваются в порядке имён).
 
 Запуск:
-    uv run python scripts/compute_baseline_metrics.py
-    uv run python scripts/compute_baseline_metrics.py predictions/my.csv
-    uv run python scripts/compute_baseline_metrics.py --per-class
+    uv run python old/scripts/compute_baseline_metrics.py
+    uv run python old/scripts/compute_baseline_metrics.py predictions/my.csv
+    uv run python old/scripts/compute_baseline_metrics.py --per-class
 """
 
 import argparse
 import csv
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 TRUTH = ROOT / "data" / "incidents_test.csv"
 DEFAULT_PRED = ROOT / "predictions" / "llm_baseline_test.csv"
 PARTS_DIR = ROOT / "predictions" / "parts"
