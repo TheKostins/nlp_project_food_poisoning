@@ -1,0 +1,998 @@
+row_id,swift_mix_hazard,swift_mix_product,boost_product,boost_hazard,votes_product,votes_hazard,ensemble_product,ensemble_hazard
+0,listeria monocytogenes,ham slices,sliced ham,listeria monocytogenes,ham slices,listeria monocytogenes,sausage,listeria monocytogenes
+1,listeria monocytogenes,chicken breast,chicken breast,listeria monocytogenes,chicken breast,listeria monocytogenes,chicken breast,listeria monocytogenes
+2,listeria monocytogenes,hot dogs,hot dogs,listeria monocytogenes,hot dogs,listeria monocytogenes,hot dogs,listeria monocytogenes
+3,listeria monocytogenes,precooked cooked beef meat products,sliced ham,listeria monocytogenes,sliced ham,listeria monocytogenes,sliced ham,listeria monocytogenes
+4,metal fragment,ice cream,ice cream,metal fragment,ice cream,metal fragment,ice cream,metal fragment
+5,salmonella,fruit juice,fruit juice,salmonella,fruit juice,salmonella,fruit juice,salmonella
+6,listeria monocytogenes,ricotta cheese,ricotta cheese,listeria monocytogenes,ricotta cheese,listeria monocytogenes,ricotta cheese,listeria monocytogenes
+7,listeria monocytogenes,cooked meat products,sliced ham,listeria monocytogenes,sliced ham,listeria monocytogenes,sliced ham,listeria monocytogenes
+8,glass fragment,pasta sauce,sauces,glass fragment,pasta sauce,glass fragment,pasta sauce,glass fragment
+9,toxin,frozen fish fillets,Fishes not identified,fish and products thereof,frozen fish fillets,fish and products thereof,frozen fish fillets,fish and products thereof
+10,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+11,listeria monocytogenes,ready to eat - cook meals,ready to eat - cook meals,listeria monocytogenes,ready to eat - cook meals,listeria monocytogenes,ready to eat - cook meals,listeria monocytogenes
+12,milk and products thereof,ice cream,ice cream,dairy products,ice cream,dairy products,ice cream,dairy products
+13,listeria monocytogenes,custard,custard,listeria monocytogenes,custard,listeria monocytogenes,custard,listeria monocytogenes
+14,polycyclic aromatic hydrocarbons,olive oil,olive oil,polycyclic aromatic hydrocarbons,olive oil,polycyclic aromatic hydrocarbons,olive oil,polycyclic aromatic hydrocarbons
+15,metal fragment,muffins,muffins,metal fragment,muffins,metal fragment,muffins,metal fragment
+16,soybeans and products thereof,frozen pork trimmings,ready to eat - cook meals,listeria monocytogenes,ready to eat - cook meals,soybeans and products thereof,ready to eat - cook meals,soybeans and products thereof
+17,other not classified chemical hazards,beer,beer,other not classified chemical hazards,beer,other not classified chemical hazards,beer,other not classified chemical hazards
+18,plastic fragment,crabs,crabs,chemical,crabs,chemical,crabs,plastic fragment
+19,salmonella,bread,bread,microbiological contamination,bread,salmonella,bread,salmonella
+20,glass fragment,sauce,sauce,glass fragment,sauce,glass fragment,sauce,glass fragment
+21,cereals containing gluten and products thereof,noodle soup,noodles,cereals containing gluten and products thereof,noodles,cereals containing gluten and products thereof,noodles,cereals containing gluten and products thereof
+22,escherichia coli,feta cheese,feta cheese,escherichia coli,feta cheese,escherichia coli,feta cheese,escherichia coli
+23,rubber fragments,soup,soup,rubber fragments,soup,rubber fragments,soup,rubber fragments
+24,milk and products thereof,chicken noodle soup,chicken noodle soup,milk and products thereof,chicken noodle soup,milk and products thereof,chicken noodle soup,milk and products thereof
+25,nuts,pasta sauce,pine nuts,nuts,pasta sauce,nuts,pasta sauce,nuts
+26,eggs and products thereof,baking mix,cakes,labelling/misdescription,cakes,eggs and products thereof,cakes,eggs and products thereof
+27,other,salami,salami,listeria monocytogenes,salami,listeria monocytogenes,salami,listeria monocytogenes
+28,milk and products thereof,chocolate drink powder,chocolate drink powder,milk and products thereof,chocolate drink powder,milk and products thereof,chocolate drink powder,milk and products thereof
+29,glass fragment,wine,wine,glass fragment,wine,glass fragment,wine,glass fragment
+30,spoilage,custard,custard,spoilage,custard,spoilage,custard,spoilage
+31,labelling/misdescription,ravioli,ravioli,labelling/misdescription,ravioli,labelling/misdescription,ravioli,labelling/misdescription
+32,milk and products thereof,sorbets,ice cream,milk and products thereof,sorbets,milk and products thereof,sorbets,milk and products thereof
+33,metal fragment,cooked chicken,chicken breast,metal fragment,cooked chicken,metal fragment,cooked chicken,metal fragment
+34,escherichia coli,cheese,cheese,escherichia coli,cheese,escherichia coli,cheese,escherichia coli
+35,plastic fragment,baby food,baby food,glass fragment,baby food,plastic fragment,baby food,plastic fragment
+36,peanuts and products thereof,milk chocolates,milk chocolate covered raisins,peanuts and products thereof,milk chocolate covered raisins,peanuts and products thereof,milk chocolate covered raisins,peanuts and products thereof
+37,sulphur dioxide and sulphites,fruit bars,sugar,sulphur dioxide and sulphites,sugar,sulphur dioxide and sulphites,fruit bars,sulphur dioxide and sulphites
+38,labelling/misdescription,muffins,muffins,packaging defect,muffins,labelling/misdescription,muffins,labelling/misdescription
+39,cereals containing gluten and products thereof,spices,curry,cereals containing gluten and products thereof,spices,cereals containing gluten and products thereof,spices,cereals containing gluten and products thereof
+40,sesame seeds and products thereof,bread mix,bread,sesame seeds and products thereof,bread mix,sesame seeds and products thereof,bread mix,sesame seeds and products thereof
+41,listeria monocytogenes,fresh goat cheese,fresh goat cheese,listeria monocytogenes,fresh goat cheese,listeria monocytogenes,fresh goat cheese,listeria monocytogenes
+42,peanuts and products thereof,rice crackers,rice crackers,sesame seeds and products thereof,rice crackers,peanuts and products thereof,rice crackers,peanuts and products thereof
+43,labelling/misdescription,turkey,turkey and turkey preparations,plastic fragment,turkey and turkey preparations,labelling/misdescription,turkey and turkey preparations,labelling/misdescription
+44,soybeans and products thereof,garlic powder,garlic powder,soybeans and products thereof,garlic powder,soybeans and products thereof,garlic powder,soybeans and products thereof
+45,metal fragment,prawns,prawns,metal fragment,prawns,metal fragment,prawns,metal fragment
+46,other,chicken based products,ready to eat - cook meals,incorrect use by dates,chicken based products,incorrect use by dates,chicken based products,incorrect use by dates
+47,cereals containing gluten and products thereof,ice cream,ice cream,cereals containing gluten and products thereof,ice cream,cereals containing gluten and products thereof,ice cream,cereals containing gluten and products thereof
+48,escherichia coli,sprouts,sprouts,escherichia coli,sprouts,escherichia coli,sprouts,escherichia coli
+49,other,lamb,lamb,other,lamb,other,lamb,other
+50,metal fragment,frozen beef products,frozen beef products,metal fragment,frozen beef products,metal fragment,frozen beef products,metal fragment
+51,listeria monocytogenes,precooked cooked beef meat products,beef,listeria monocytogenes,beef,listeria monocytogenes,beef,listeria monocytogenes
+52,other,various vegetable preparations,muesli,milk and products thereof,muesli,milk and products thereof,cakes,yeasts
+53,bacillus spp.,bottled water,bottled water,bacillus spp.,bottled water,bacillus spp.,bottled water,bacillus spp.
+54,listeria monocytogenes,cheddar cheese,cheddar cheese,listeria monocytogenes,cheddar cheese,listeria monocytogenes,cheddar cheese,listeria monocytogenes
+55,other,rice sticks,rice noodles,other,rice sticks,other,rice sticks,other
+56,escherichia coli,bottled water,bottled water,escherichia coli,bottled water,escherichia coli,bottled water,escherichia coli
+57,escherichia coli,beef,beef products,escherichia coli,beef,escherichia coli,beef,escherichia coli
+58,sulphur dioxide and sulphites,wine,wine,labelling/misdescription,wine,sulphur dioxide and sulphites,wine,sulphur dioxide and sulphites
+59,other,yoghurt,yoghurt,other not classified,yoghurt,other not classified,yoghurt,other not classified
+60,listeria monocytogenes,thermal processed beef meat,beef,listeria monocytogenes,beef,listeria monocytogenes,beef,listeria monocytogenes
+61,listeria monocytogenes,feta cheese,feta cheese,listeria monocytogenes,feta cheese,listeria monocytogenes,feta cheese,listeria monocytogenes
+62,rubber fragments,potato chips,potato chips,rubber fragments,potato chips,rubber fragments,potato chips,rubber fragments
+63,salmonella,peanuts,peanuts,salmonella,peanuts,salmonella,peanuts,salmonella
+64,labelling/misdescription,barbecue sauce,black pepper,soybeans and products thereof,black pepper,labelling/misdescription,mustard sauce,labelling/misdescription
+65,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+66,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+67,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+68,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+69,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+70,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+71,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+72,listeria monocytogenes,hot dogs,hot dogs,listeria monocytogenes,hot dogs,listeria monocytogenes,hot dogs,listeria monocytogenes
+73,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+74,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+75,eggs and products thereof,cakes,cakes,labelling/misdescription,cakes,labelling/misdescription,cakes,labelling/misdescription
+76,salmonella,candies,candies,salmonella,candies,salmonella,candies,salmonella
+77,milk and products thereof,cheese,cheddar cheese,milk and products thereof,cheddar cheese,milk and products thereof,cheddar cheese,milk and products thereof
+78,salmonella,raw milk,raw milk,salmonella,raw milk,salmonella,raw milk,salmonella
+79,almond,ice cream,ice cream,almond,ice cream,almond,ice cream,almond
+80,plastic fragment,ice cream,ice cream,plastic fragment,ice cream,plastic fragment,ice cream,plastic fragment
+81,amygdalin,apricot kernels,apricot kernels,amygdalin,apricot kernels,amygdalin,apricot kernels,amygdalin
+82,listeria monocytogenes,custard,custard,listeria monocytogenes,custard,listeria monocytogenes,custard,listeria monocytogenes
+83,escherichia coli,cheese,cheese,escherichia coli,cheese,escherichia coli,cheese,escherichia coli
+84,peanuts and products thereof,sesame,sesame,labelling/misdescription,sesame,peanuts and products thereof,sesame,peanuts and products thereof
+85,milk and products thereof,jellies,jellies,labelling/misdescription,jellies,milk and products thereof,jellies,milk and products thereof
+86,salmonella,flavoured potato chips,potato chips,salmonella,potato chips,salmonella,potato chips,salmonella
+87,salmonella,sesame seeds,sesame seeds,salmonella,sesame seeds,salmonella,sesame seeds,salmonella
+88,listeria monocytogenes,salads,chicken based products,listeria monocytogenes,salads,listeria monocytogenes,salads,listeria monocytogenes
+89,salmonella,chicken products - frozen,chicken based products,salmonella,chicken based products,salmonella,chicken products - frozen,salmonella
+90,microbiological contamination,chicken broth,beer,clostridium botulinum,beer,clostridium botulinum,beer,damaged packaging
+91,escherichia coli,spring water,spring water,escherichia coli,spring water,escherichia coli,spring water,escherichia coli
+92,salmonella,crushed red pepper,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+93,plastic fragment,yoghurt,yoghurt,plastic fragment,yoghurt,plastic fragment,yoghurt,plastic fragment
+94,allergens,bakery products,preserved red bean curd,other,bakery products,allergens,bakery products,allergens
+95,peanuts and products thereof,cookies,cookies,peanuts and products thereof,cookies,peanuts and products thereof,cookies,peanuts and products thereof
+96,milk and products thereof,snacks (various),snacks (various),soybeans and products thereof,snacks (various),milk and products thereof,snacks (various),milk and products thereof
+97,listeria monocytogenes,salmon,salmon,listeria monocytogenes,salmon,listeria monocytogenes,salmon,listeria monocytogenes
+98,peanuts and products thereof,frozen spring rolls,spring rolls,peanuts and products thereof,frozen spring rolls,peanuts and products thereof,frozen spring rolls,peanuts and products thereof
+99,salmonella,almond kernels,almond kernels,salmonella,almond kernels,salmonella,almond kernels,salmonella
+100,unauthorised colour sudan 4,palm oil,palm oil,chemical,palm oil,unauthorised colour sudan 4,palm oil,unauthorised colour sudan 4
+101,milk and products thereof,dried pork sausages,sausage,milk and products thereof,cheese sausages,milk and products thereof,cheese sausages,milk and products thereof
+102,other,ice cream,ice cream,microbiological contamination,ice cream,microbiological contamination,ice cream,microbiological contamination
+103,salmonella,alfalfa sprouts,alfalfa sprouts,salmonella,alfalfa sprouts,salmonella,alfalfa sprouts,salmonella
+104,glass fragment,beer,beer,glass fragment,beer,glass fragment,beer,glass fragment
+105,abnormal smell,sauces,milk powder,milk and products thereof,milk powder,milk and products thereof,milk powder,milk and products thereof
+106,bacillus spp.,cookies,cookies,bacillus spp.,cookies,bacillus spp.,cookies,bacillus spp.
+107,chemical compound (high content),seaweed preparations,algae,chemical compound (high content),seaweed preparations,chemical compound (high content),seaweed preparations,chemical compound (high content)
+108,chemical compound (high content),tapioca chips,tapioca chips,high content of cyanide,tapioca chips,chemical compound (high content),tapioca chips,chemical compound (high content)
+109,listeria monocytogenes,ready to eat - cook meals,ready to eat - cook meals,listeria monocytogenes,ready to eat - cook meals,listeria monocytogenes,ready to eat - cook meals,listeria monocytogenes
+110,listeria monocytogenes,sandwiches,sandwiches,salmonella,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes
+111,peanuts and products thereof,ice cream,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof
+112,eggs and products thereof,squid,squid,eggs and products thereof,squid,eggs and products thereof,squid,eggs and products thereof
+113,listeria monocytogenes,cheese,cheese,listeria monocytogenes,cheese,listeria monocytogenes,cheese,listeria monocytogenes
+114,milk and products thereof,beef products,beef products,milk and products thereof,beef products,milk and products thereof,beef products,milk and products thereof
+115,listeria monocytogenes,chicken based products,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes
+116,inspection issues,other not classified meat products,red chili,inspection issues,beef products,inspection issues,beef products,inspection issues
+117,eggs and products thereof,wraps,wraps,eggs and products thereof,wraps,eggs and products thereof,wraps,eggs and products thereof
+118,milk and products thereof,smoked sausage,smoked sausage,incorrect labeling,smoked sausage,milk and products thereof,smoked sausage,milk and products thereof
+119,peanuts and products thereof,turkey,cookies,peanuts and products thereof,cookies,peanuts and products thereof,cookies,peanuts and products thereof
+120,eggs and products thereof,sausage products,sausage products,eggs and products thereof,sausage products,eggs and products thereof,sausage products,eggs and products thereof
+121,other,orange juice,fruit juice,microbiological contamination,orange juice,microbiological contamination,orange juice,microbiological contamination
+122,milk and products thereof,chocolates,chocolate products,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof
+123,soybeans and products thereof,beef products,seasoning,soybeans and products thereof,cheese burgers,soybeans and products thereof,beef products,soybeans and products thereof
+124,listeria monocytogenes,chorizo sausage,chorizo,listeria monocytogenes,chorizo sausage,listeria monocytogenes,chorizo sausage,listeria monocytogenes
+125,escherichia coli,salads,other dairy products,escherichia coli,salads,escherichia coli,salads,escherichia coli
+126,listeria monocytogenes,milk,milk,listeria monocytogenes,milk,listeria monocytogenes,milk,listeria monocytogenes
+127,escherichia coli,feta cheese,feta cheese,escherichia coli,feta cheese,escherichia coli,feta cheese,escherichia coli
+128,escherichia coli,other dairy products,other dairy products,escherichia coli,other dairy products,escherichia coli,other dairy products,escherichia coli
+129,metal fragment,wraps,wraps,metal fragment,wraps,metal fragment,wraps,metal fragment
+130,salmonella,almonds,almonds,salmonella,almonds,salmonella,almonds,salmonella
+131,inspection issues,other types of meat,barbecue sauce,undeclared additive,other types of meat,inspection issues,other types of meat,inspection issues
+132,salmonella,mango,mango,salmonella,mango,salmonella,mango,salmonella
+133,bacillus spp.,preserved red bean curd,bean sauce,bacillus spp.,preserved red bean curd,bacillus spp.,preserved red bean curd,bacillus spp.
+134,salmonella,almond products,tahini,salmonella,almond products,salmonella,almond products,salmonella
+135,salmonella,almond kernels,almonds,salmonella,almond kernels,salmonella,almond kernels,salmonella
+136,soybeans and products thereof,prepared dish with chicken,chicken preparations,soybeans and products thereof,chicken preparations,soybeans and products thereof,chicken preparations,soybeans and products thereof
+137,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+138,salmonella,milk chocolates,chocolate bars,salmonella,milk chocolates,salmonella,milk chocolates,salmonella
+139,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+140,pecan nut,ice cream,ice cream,pecan nut,ice cream,pecan nut,ice cream,pecan nut
+141,salmonella,spinach,spinach,salmonella,spinach,salmonella,spinach,salmonella
+142,plastic fragment,sausage products,other types of meat,plastic fragment,sausage products,plastic fragment,sausage products,plastic fragment
+143,undeclared additive,vacuum packed marinated pork,chicken based products,undeclared additive,chicken based products,undeclared additive,chicken based products,undeclared additive
+144,other,frozen beef lasagne,lasagne,other,frozen beef lasagne,other,frozen beef lasagne,other
+145,cereals containing gluten and products thereof,jerky products,dried beef meat,cereals containing gluten and products thereof,jerky products,cereals containing gluten and products thereof,jerky products,cereals containing gluten and products thereof
+146,plastic fragment,frozen pizza,pizza,plastic fragment,frozen pizza,plastic fragment,frozen pizza,plastic fragment
+147,inspection issues,smoked sausage,pork sausage,inspection issues,smoked sausage,inspection issues,smoked sausage,inspection issues
+148,eggs and products thereof,biscuits,biscuits,eggs and products thereof,biscuits,eggs and products thereof,biscuits,eggs and products thereof
+149,soybeans and products thereof,chicken breast,chicken based products,soybeans and products thereof,chicken breast,soybeans and products thereof,chicken breast,soybeans and products thereof
+150,listeria monocytogenes,salmon,salmon,listeria monocytogenes,salmon,listeria monocytogenes,salmon,listeria monocytogenes
+151,milk and products thereof,ice cream,ice cream,milk and products thereof,ice cream,milk and products thereof,ice cream,milk and products thereof
+152,milk and products thereof,chocolate bars,chocolate bars,milk and products thereof,chocolate bars,milk and products thereof,chocolate bars,milk and products thereof
+153,plastic fragment,mechanically separated chicken meat,mechanically separated chicken meat,plastic fragment,mechanically separated chicken meat,plastic fragment,mechanically separated chicken meat,plastic fragment
+154,salmonella,hazelnuts,hazelnuts,salmonella,hazelnuts,salmonella,hazelnuts,salmonella
+155,milk and products thereof,spread,spread,milk and products thereof,spread,milk and products thereof,spread,milk and products thereof
+156,salmonella,hazelnuts,hazelnuts,salmonella,hazelnuts,salmonella,hazelnuts,salmonella
+157,salmonella,hazelnuts,hazelnuts,salmonella,hazelnuts,salmonella,hazelnuts,salmonella
+158,salmonella,hazelnuts,hazelnuts,salmonella,hazelnuts,salmonella,hazelnuts,salmonella
+159,peanuts and products thereof,candies,jellies,peanuts and products thereof,jellies,peanuts and products thereof,jellies,peanuts and products thereof
+160,salmonella,pistachio nuts,pistachio nuts,salmonella,pistachio nuts,salmonella,pistachio nuts,salmonella
+161,salmonella,pistachio nuts,pistachio nuts,salmonella,pistachio nuts,salmonella,pistachio nuts,salmonella
+162,milk and products thereof,bread,bread,milk and products thereof,bread,milk and products thereof,bread,milk and products thereof
+163,salmonella,pistachio nuts,pistachio nuts,salmonella,pistachio nuts,salmonella,pistachio nuts,salmonella
+164,salmonella,pistachio nuts,pistachio nuts,salmonella,pistachio nuts,salmonella,pistachio nuts,salmonella
+165,salmonella,cookies,cookies,salmonella,cookies,salmonella,cookies,salmonella
+166,salmonella,chocolate,chocolate,salmonella,chocolate,salmonella,chocolate,salmonella
+167,salmonella,ice cream,snack mix,salmonella,snack mix,salmonella,snack mix,salmonella
+168,clostridium botulinum,herring,herring,clostridium botulinum,herring,clostridium botulinum,herring,clostridium botulinum
+169,salmonella,peanuts,peanuts,salmonella,peanuts,salmonella,peanuts,salmonella
+170,salmonella,ice cream,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+171,listeria monocytogenes,gorgonzola cheese,gorgonzola cheese,listeria monocytogenes,gorgonzola cheese,listeria monocytogenes,gorgonzola cheese,listeria monocytogenes
+172,glass fragment,broccoli,broccoli,glass fragment,broccoli,glass fragment,broccoli,glass fragment
+173,escherichia coli,beef products,beef products,escherichia coli,beef products,escherichia coli,beef products,escherichia coli
+174,foreign bodies,bread,bread,plastic fragment,bread,plastic fragment,bread,plastic fragment
+175,salmonella,garlic powder,garlic powder,salmonella,garlic powder,salmonella,garlic powder,salmonella
+176,inspection issues,ham,thermal processed pork meat,inspection issues,ham,inspection issues,ham,inspection issues
+177,soybeans and products thereof,frozen ready to cook chicken,frozen ready to cook chicken,soybeans and products thereof,frozen ready to cook chicken,soybeans and products thereof,frozen ready to cook chicken,soybeans and products thereof
+178,labelling/misdescription,vodka,pomegranate,packaging defect,vodka,incorrect labeling,vodka,incorrect labeling
+179,cereals containing gluten and products thereof,chicken noodle soup,chicken noodle soup,cereals containing gluten and products thereof,chicken noodle soup,cereals containing gluten and products thereof,chicken noodle soup,cereals containing gluten and products thereof
+180,listeria monocytogenes,sliced ham,sliced ham,listeria monocytogenes,sliced ham,listeria monocytogenes,sliced ham,listeria monocytogenes
+181,cereals containing gluten and products thereof,chicken products - frozen,chicken based products,cereals containing gluten and products thereof,chicken products - frozen,cereals containing gluten and products thereof,chicken products - frozen,cereals containing gluten and products thereof
+182,nuts,ice cream,ice cream,nuts,ice cream,nuts,ice cream,nuts
+183,cereals containing gluten and products thereof,sweets,chocolate products,cereals containing gluten and products thereof,sweets,cereals containing gluten and products thereof,sweets,cereals containing gluten and products thereof
+184,cereals containing gluten and products thereof,flavoured potato chips,potato chips,cereals containing gluten and products thereof,potato chips,cereals containing gluten and products thereof,potato chips,cereals containing gluten and products thereof
+185,salmonella,coriander,coriander,salmonella,coriander,salmonella,coriander,salmonella
+186,sulphur dioxide and sulphites,fruit mix,sugar,sulphur dioxide and sulphites,fruit mix,sulphur dioxide and sulphites,fruit mix,sulphur dioxide and sulphites
+187,inspection issues,chilled pork ribs,Precooked cooked pork meat products,inspection issues,Precooked cooked pork meat products,inspection issues,Precooked cooked pork meat products,inspection issues
+188,soybeans and products thereof,Precooked cooked pork meat products,thermal processed pork meat,soybeans and products thereof,Precooked cooked pork meat products,soybeans and products thereof,Precooked cooked pork meat products,soybeans and products thereof
+189,listeria monocytogenes,chicken based products,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes
+190,processing,plum bread &amp; butter pudding,plum bread &amp; butter pudding,processing,plum bread &amp; butter pudding,processing,plum bread &amp; butter pudding,processing
+191,milk and products thereof,spring water,cakes,milk and products thereof,cakes,milk and products thereof,cakes,milk and products thereof
+192,incorrect labeling,pig meat - pork,poultry meat and poultry meat products,inspection issues,poultry meat and poultry meat products,incorrect labeling,poultry meat and poultry meat products,incorrect labeling
+193,incorrect labeling,chilled chicken parts,chicken based products,soybeans and products thereof,chicken based products,soybeans and products thereof,chicken based products,soybeans and products thereof
+194,salmonella,chia seeds,chia seeds,salmonella,chia seeds,salmonella,chia seeds,salmonella
+195,salmonella,chia seeds,chia seeds,salmonella,chia seeds,salmonella,chia seeds,salmonella
+196,heavy metals,mineral water,mineral water,other,mineral water,other,mineral water,other
+197,specified risk material (srm),beef products,beef products,specified risk material (srm),beef products,specified risk material (srm),beef products,specified risk material (srm)
+198,eggs and products thereof,turkey based products,turkey and turkey preparations,milk and products thereof,turkey based products,milk and products thereof,turkey based products,milk and products thereof
+199,eggs and products thereof,frozen pork preparations,buns,eggs and products thereof,buns,eggs and products thereof,buns,eggs and products thereof
+200,soybeans and products thereof,sausage products,sausage products,soybeans and products thereof,sausage products,soybeans and products thereof,sausage products,soybeans and products thereof
+201,undeclared additive,pig meat - pork,pig meat - pork,undeclared additive,pig meat - pork,undeclared additive,pig meat - pork,undeclared additive
+202,cereals containing gluten and products thereof,pork preparation,various pasta products,cereals containing gluten and products thereof,various pasta products,cereals containing gluten and products thereof,chicken based products,cereals containing gluten and products thereof
+203,sesame seeds and products thereof,cereal,cereal,sesame seeds and products thereof,cereal,sesame seeds and products thereof,cereal,sesame seeds and products thereof
+204,foreign bodies,beef products,beef products,metal fragment,beef products,metal fragment,beef products,metal fragment
+205,plastic fragment,fish products,fish products,plastic fragment,fish products,plastic fragment,fish products,plastic fragment
+206,peanuts and products thereof,ground almonds,ground almonds,peanuts and products thereof,ground almonds,peanuts and products thereof,ground almonds,peanuts and products thereof
+207,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+208,listeria monocytogenes,prepacked salad,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes,prepacked salad,listeria monocytogenes
+209,soybeans and products thereof,tofu,tofu,soybeans and products thereof,tofu,soybeans and products thereof,tofu,soybeans and products thereof
+210,plastic fragment,minced beef,minced beef,plastic fragment,minced beef,plastic fragment,minced beef,plastic fragment
+211,sulphur dioxide and sulphites,soup,soup,sulphur dioxide and sulphites,soup,sulphur dioxide and sulphites,soup,sulphur dioxide and sulphites
+212,listeria monocytogenes,chicken breast,chicken breast,listeria monocytogenes,chicken breast,listeria monocytogenes,chicken breast,listeria monocytogenes
+213,spoilage,milk,milk products,spoilage,milk,spoilage,milk,spoilage
+214,inspection issues,lamb,lamb,inspection issues,lamb,inspection issues,lamb,inspection issues
+215,walnut,dried beef meat,chicken based products,walnut,chicken based products,walnut,chicken based products,walnut
+216,plastic fragment,pasta sauce,pasta sauce,plastic fragment,pasta sauce,plastic fragment,pasta sauce,plastic fragment
+217,undeclared constituent,sausage products,sausage products,soybeans and products thereof,sausage products,soybeans and products thereof,sausage products,soybeans and products thereof
+218,sulphur dioxide and sulphites,golden raisins/sultanas,golden raisins/sultanas,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites
+219,spoilage,yoghurt,yoghurt,spoilage,yoghurt,spoilage,yoghurt,spoilage
+220,cereals containing gluten and products thereof,cottage pie,cottage pie,cereals containing gluten and products thereof,cottage pie,cereals containing gluten and products thereof,cottage pie,cereals containing gluten and products thereof
+221,cereals containing gluten and products thereof,chicken based products,chicken based products,cereals containing gluten and products thereof,chicken based products,cereals containing gluten and products thereof,chicken based products,cereals containing gluten and products thereof
+222,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+223,fish and products thereof,chilled salads,turkey and turkey preparations,fish and products thereof,salads,fish and products thereof,salads,fish and products thereof
+224,packaging defect,sparkling beverages,wine,glass fragment,wine,glass fragment,sparkling beverages,glass fragment
+225,metal fragment,pork sausage,pork sausage,metal fragment,pork sausage,metal fragment,pork sausage,metal fragment
+226,listeria monocytogenes,ice cream,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes
+227,listeria monocytogenes,ice cream,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes
+228,inspection issues,lamb,lamb,inspection issues,lamb,inspection issues,lamb,inspection issues
+229,sulphur dioxide and sulphites,golden raisins/sultanas,golden raisins/sultanas,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites
+230,inspection issues,frozen pizza,ham,inspection issues,ham,inspection issues,beef products,inspection issues
+231,glass fragment,olives,olives,glass fragment,olives,glass fragment,olives,glass fragment
+232,inspection issues,meat broth,beef products,inspection issues,beef products,inspection issues,beef products,inspection issues
+233,inspection issues,Catfishes (freshwater),beef products,inspection issues,beef products,inspection issues,poultry meat and poultry meat products,inspection issues
+234,salmonella,melon seeds,melon seeds,salmonella,melon seeds,salmonella,melon seeds,salmonella
+235,peanuts and products thereof,chilli sauce,chilli sauce,peanuts and products thereof,chilli sauce,peanuts and products thereof,chilli sauce,peanuts and products thereof
+236,sulphur dioxide and sulphites,golden raisins/sultanas,golden raisins/sultanas,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites
+237,mustard and products thereof,cod fillets,cod fillets,mustard and products thereof,cod fillets,mustard and products thereof,cod fillets,mustard and products thereof
+238,inspection issues,other not classified meat products,Not classified pork meat,inspection issues,Not classified pork meat,inspection issues,Not classified pork meat,inspection issues
+239,milk and products thereof,raw pork meat and raw pork meat preparations,pig meat - pork,milk and products thereof,raw pork meat and raw pork meat preparations,milk and products thereof,raw pork meat and raw pork meat preparations,milk and products thereof
+240,packaging defect,wine,wine,plastic fragment,wine,plastic fragment,wine,plastic fragment
+241,packaging defect,wine,wine,plastic fragment,wine,packaging defect,wine,packaging defect
+242,clostridium botulinum,chicken based products,trouts,poor or insufficient controls,chicken based products,poor or insufficient controls,chicken based products,poor or insufficient controls
+243,foreign bodies,chocolate and strawberry flavoured cyclone milk,chocolate and strawberry flavoured cyclone milk,other not classified,chocolate and strawberry flavoured cyclone milk,other not classified,chocolate and strawberry flavoured cyclone milk,other not classified
+244,cashew,chocolate products,chocolate eggs,peanuts and products thereof,chocolate products,peanuts and products thereof,chocolate products,peanuts and products thereof
+245,almond,whey protein,salmon,almond,salmon,almond,salmon,almond
+246,glass fragment,baby food,baby food,glass fragment,baby food,glass fragment,baby food,glass fragment
+247,incorrect labeling,dipping sauce,dipping sauce,poor or insufficient controls,dipping sauce,poor or insufficient controls,dipping sauce,poor or insufficient controls
+248,cereals containing gluten and products thereof,protein balls,protein bar,cereals containing gluten and products thereof,protein balls,cereals containing gluten and products thereof,protein balls,cereals containing gluten and products thereof
+249,glass fragment,wine,wine,bulging packaging,wine,bulging packaging,wine,bulging packaging
+250,sulphur dioxide and sulphites,seasoning,seasoning,sulphur dioxide and sulphites,seasoning,sulphur dioxide and sulphites,seasoning,sulphur dioxide and sulphites
+251,soybeans and products thereof,pork preparation,pork preparation,soybeans and products thereof,pork preparation,soybeans and products thereof,pork preparation,soybeans and products thereof
+252,eggs and products thereof,beef products,frozen beef patties,allergens,beef products,eggs and products thereof,beef products,eggs and products thereof
+253,soybeans and products thereof,sausage products,sausage products,soybeans and products thereof,sausage products,soybeans and products thereof,sausage products,soybeans and products thereof
+254,other,spices,masala spice mix,unauthorised colour sudan 4,spices,other,spices,other
+255,cereals containing gluten and products thereof,crisps,crisps,cereals containing gluten and products thereof,crisps,cereals containing gluten and products thereof,crisps,cereals containing gluten and products thereof
+256,soybeans and products thereof,thermal processed pork meat,thermal processed pork meat,soybeans and products thereof,thermal processed pork meat,soybeans and products thereof,thermal processed pork meat,soybeans and products thereof
+257,milk and products thereof,coconuts,coconuts,milk and products thereof,coconuts,milk and products thereof,coconuts,milk and products thereof
+258,packaging defect,wine,wine,bulging packaging,wine,bulging packaging,wine,bulging packaging
+259,foreign bodies,black pepper,seasoning,other not classified hazards for foreign bodies,black pepper,other not classified hazards for foreign bodies,black pepper,other not classified hazards for foreign bodies
+260,staphylococcus,mashed chickpeas (hummus),mashed chickpeas (hummus),staphylococcus,mashed chickpeas (hummus),staphylococcus,mashed chickpeas (hummus),staphylococcus
+261,eggs and products thereof,turkey based products,turkey and turkey preparations,eggs and products thereof,turkey based products,eggs and products thereof,turkey based products,eggs and products thereof
+262,mustard and products thereof,spices,spices,mustard and products thereof,spices,mustard and products thereof,spices,mustard and products thereof
+263,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+264,inspection issues,various meat products,dried beef meat,inspection issues,various meat products,inspection issues,various meat products,inspection issues
+265,misbranding,chicken based products,turkey and turkey preparations,insufficient labelling/documentation,sausage products,insufficient labelling/documentation,sausage products,insufficient labelling/documentation
+266,cereals containing gluten and products thereof,various bakery products,various bakery products,cereals containing gluten and products thereof,various bakery products,cereals containing gluten and products thereof,various bakery products,cereals containing gluten and products thereof
+267,milk and products thereof,coconuts,coconuts,milk and products thereof,coconuts,milk and products thereof,coconuts,milk and products thereof
+268,listeria monocytogenes,corn,pig meat - pork,listeria monocytogenes,pig meat - pork,listeria monocytogenes,precooked cooked beef meat products,listeria monocytogenes
+269,eggs and products thereof,dressing,dressing,eggs and products thereof,dressing,eggs and products thereof,dressing,eggs and products thereof
+270,sulphur dioxide and sulphites,Fishes not identified,dried elder berries,sulphur dioxide and sulphites,juice drink,sulphur dioxide and sulphites,juice drink,sulphur dioxide and sulphites
+271,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+272,cereals containing gluten and products thereof,quorn preparation,quorn preparation,cereals containing gluten and products thereof,quorn preparation,cereals containing gluten and products thereof,quorn preparation,cereals containing gluten and products thereof
+273,plastic fragment,tofu,tofu,plastic fragment,tofu,plastic fragment,tofu,plastic fragment
+274,unauthorised colour sudan 4,palm oil,palm oil,unauthorised colour sudan 4,palm oil,unauthorised colour sudan 4,palm oil,unauthorised colour sudan 4
+275,inspection issues,Catfishes (freshwater),beef products,inspection issues,beef products,inspection issues,beef products,inspection issues
+276,inspection issues,turkey and turkey preparations,turkey and turkey preparations,inspection issues,turkey and turkey preparations,inspection issues,turkey and turkey preparations,inspection issues
+277,labelling/misdescription,iced tea,iced tea,labelling/misdescription,iced tea,labelling/misdescription,iced tea,labelling/misdescription
+278,mustard and products thereof,cumin powder,cumin powder,mustard and products thereof,cumin powder,mustard and products thereof,cumin powder,mustard and products thereof
+279,milk and products thereof,chocolate confectionery,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof
+280,listeria monocytogenes,other dairy products,other dairy products,listeria monocytogenes,other dairy products,listeria monocytogenes,other dairy products,listeria monocytogenes
+281,inspection issues,ham,ham,inspection issues,ham,inspection issues,ham,inspection issues
+282,bone fragment,chicken meat products,other not classified meat products,bone fragment,other not classified meat products,bone fragment,other not classified meat products,bone fragment
+283,milk and products thereof,coconut drink,coconut juice,milk and products thereof,coconut drink,milk and products thereof,coconut drink,milk and products thereof
+284,salmonella,spinach,baby spinach,salmonella,spinach,salmonella,baby spinach,salmonella
+285,cyclospora,peas,salads,cyclospora,peas,cyclospora,peas,cyclospora
+286,other,various meat products,ham,non compliance with HACCP,various meat products,other,various meat products,other
+287,listeria monocytogenes,poultry meat and poultry meat products,thermal processed pork meat,listeria monocytogenes,poultry meat and poultry meat products,listeria monocytogenes,poultry meat and poultry meat products,listeria monocytogenes
+288,inspection issues,frozen dumplings with pork,chicken based products,inspection issues,frozen dumplings with pork,inspection issues,frozen dumplings with pork,inspection issues
+289,eggs and products thereof,chicken based products,prepared salads,fish and products thereof,prepared salads,eggs and products thereof,prepared salads,eggs and products thereof
+290,other,cookies,cookies,patulin,cookies,patulin,cookies,mislabelled
+291,soybeans and products thereof,beef products,beef products,soybeans and products thereof,beef products,soybeans and products thereof,beef products,soybeans and products thereof
+292,other,yoghurt,yoghurt,other,yoghurt,other,yoghurt,other
+293,milk and products thereof,beef products,thermal processed beef meat,milk and products thereof,beef products,milk and products thereof,beef products,milk and products thereof
+294,peanuts and products thereof,apricot kernels,breakfast cereals,peanuts and products thereof,breakfast cereals,peanuts and products thereof,breakfast cereals,peanuts and products thereof
+295,insects,chickpeas,chickpeas,insects,chickpeas,insects,chickpeas,insects
+296,chemical,fruit juice,apple juice,chemical,fruit juice,chemical,ice cream,chemical
+297,mustard and products thereof,spice mixture,chicken based products,mustard and products thereof,spice mixture,mustard and products thereof,spice mixture,mustard and products thereof
+298,plastic fragment,frozen pork ribs,frozen pork ribs,plastic fragment,frozen pork ribs,plastic fragment,frozen pork ribs,plastic fragment
+299,insects,pop corn,corn,insects,corn,insects,corn,insects
+300,salmonella,ground hot pepper,pickled cucumber,salmonella,pickled cucumber,salmonella,pickled cucumber,salmonella
+301,walnut,pretzels,pretzel stick,walnut,pretzels,walnut,pretzels,walnut
+302,milk and products thereof,batter mix,batter mix,milk and products thereof,batter mix,milk and products thereof,batter mix,milk and products thereof
+303,listeria monocytogenes,salads,fresh vegetables,listeria monocytogenes,salads,listeria monocytogenes,salads,listeria monocytogenes
+304,coliforms,milk,milk,coliforms,milk,coliforms,milk,coliforms
+305,salmonella,almonds,ice cream,salmonella,ice cream,salmonella,ice cream,salmonella
+306,listeria monocytogenes,camembert,camembert,listeria monocytogenes,camembert,listeria monocytogenes,camembert,listeria monocytogenes
+307,soybeans and products thereof,cod fillets,cod fillets,soybeans and products thereof,cod fillets,soybeans and products thereof,cod fillets,soybeans and products thereof
+308,metal fragment,starch,corn,metal fragment,starch,metal fragment,starch,metal fragment
+309,sesame seeds and products thereof,bakery products,sesame seeds,sesame seeds and products thereof,bakery products,sesame seeds and products thereof,bakery products,sesame seeds and products thereof
+310,listeria monocytogenes,chicken based products,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes
+311,rubber fragments,breakfast cereals,blue cheese,rubber fragments,blue cheese,rubber fragments,blue cheese,rubber fragments
+312,sulphur dioxide and sulphites,horseradish in jars,horseradish in jars,sulphur dioxide and sulphites,horseradish in jars,sulphur dioxide and sulphites,horseradish in jars,sulphur dioxide and sulphites
+313,salmonella,tea,tea,salmonella,tea,salmonella,tea,salmonella
+314,milk and products thereof,dark chocolates,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof
+315,salmonella,macadamia nuts,macadamia nuts,salmonella,macadamia nuts,salmonella,macadamia nuts,salmonella
+316,milk and products thereof,baking mix,cakes,milk and products thereof,cakes,milk and products thereof,cupcakes,milk and products thereof
+317,milk and products thereof,cakes,cakes,milk and products thereof,cakes,milk and products thereof,cakes,milk and products thereof
+318,salmonella,pistachio nuts,pistachio nuts,salmonella,pistachio nuts,salmonella,pistachio nuts,salmonella
+319,sulphur dioxide and sulphites,turkey and turkey preparations,turkey and turkey preparations,sulphur dioxide and sulphites,turkey and turkey preparations,sulphur dioxide and sulphites,turkey and turkey preparations,sulphur dioxide and sulphites
+320,sulphur dioxide and sulphites,potato chips,potato chips,sulphur dioxide and sulphites,potato chips,sulphur dioxide and sulphites,potato chips,sulphur dioxide and sulphites
+321,eggs and products thereof,salads,asparagus,eggs and products thereof,salads,eggs and products thereof,salads,eggs and products thereof
+322,soybeans and products thereof,pork sausage,pork sausage,soybeans and products thereof,pork sausage,soybeans and products thereof,pork sausage,soybeans and products thereof
+323,sulphates/sulphites,golden raisins/sultanas,raisins,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites,golden raisins/sultanas,sulphur dioxide and sulphites
+324,clostridium botulinum,soup,soup,clostridium botulinum,soup,clostridium botulinum,soup,clostridium botulinum
+325,incorrect use by dates,cooked chicken,chicken based products,incorrect use by dates,cooked chicken,incorrect use by dates,cooked chicken,incorrect use by dates
+326,peanuts and products thereof,cookies,cookies,peanuts and products thereof,cookies,peanuts and products thereof,cookies,peanuts and products thereof
+327,cereals containing gluten and products thereof,sauce,sauce,cereals containing gluten and products thereof,sauce,cereals containing gluten and products thereof,sauce,cereals containing gluten and products thereof
+328,milk and products thereof,apple cake,bread crumb,milk and products thereof,apple cake,milk and products thereof,apple cake,milk and products thereof
+329,listeria monocytogenes,sunflower seed,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+330,listeria monocytogenes,protein bars,biscuits,listeria monocytogenes,protein bars,listeria monocytogenes,protein bars,listeria monocytogenes
+331,listeria monocytogenes,other not classified meat products,meat and meat products (other than poultry),listeria monocytogenes,other not classified meat products,listeria monocytogenes,other not classified meat products,listeria monocytogenes
+332,milk and products thereof,noodles,noodles,milk and products thereof,noodles,milk and products thereof,noodles,milk and products thereof
+333,listeria monocytogenes,chicken and chicken preparations,Veggie Burger,listeria monocytogenes,chicken,listeria monocytogenes,chicken,listeria monocytogenes
+334,listeria monocytogenes,frozen vegetables,frozen vegetables,listeria monocytogenes,frozen vegetables,listeria monocytogenes,frozen vegetables,listeria monocytogenes
+335,listeria monocytogenes,mixed vegetables,frozen vegetables,listeria monocytogenes,frozen vegetables,listeria monocytogenes,frozen vegetables,listeria monocytogenes
+336,listeria monocytogenes,mixed vegetables,mixed vegetables,listeria monocytogenes,mixed vegetables,listeria monocytogenes,mixed vegetables,listeria monocytogenes
+337,almond,nut mix,cakes,almond,cakes,almond,cakes,almond
+338,listeria monocytogenes,chicken based products,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes
+339,listeria monocytogenes,salads,snack mix,listeria monocytogenes,snack mix,listeria monocytogenes,snack mix,listeria monocytogenes
+340,listeria monocytogenes,corn,corn,listeria monocytogenes,corn,listeria monocytogenes,corn,listeria monocytogenes
+341,metal fragment,chicken based products,frozen poultry products,foreign bodies,frozen poultry products,foreign bodies,frozen poultry products,foreign bodies
+342,listeria monocytogenes,bars,bars,listeria monocytogenes,bars,listeria monocytogenes,bars,listeria monocytogenes
+343,listeria monocytogenes,sunflower seed,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+344,listeria monocytogenes,snack mix,bars,listeria monocytogenes,snack mix,listeria monocytogenes,snack mix,listeria monocytogenes
+345,milk and products thereof,other dairy products,dietary supplement,milk and products thereof,food supplement,milk and products thereof,food supplement,milk and products thereof
+346,milk and products thereof,burrito (ready to eat),burrito (ready to eat),milk and products thereof,burrito (ready to eat),milk and products thereof,burrito (ready to eat),milk and products thereof
+347,misbranding,dried beef meat,other not classified meat products,inspection issues,other not classified meat products,inspection issues,other not classified meat products,inspection issues
+348,listeria monocytogenes,snack mix,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+349,listeria monocytogenes,sunflower seed,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+350,listeria monocytogenes,sunflower seed,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+351,listeria monocytogenes,bars,sunflower seed,listeria monocytogenes,bars,listeria monocytogenes,bars,listeria monocytogenes
+352,inspection issues,sausage,pork sausage,inspection issues,sausage,inspection issues,sausage,inspection issues
+353,escherichia coli,beef products,beef products,escherichia coli,beef products,escherichia coli,beef products,escherichia coli
+354,listeria monocytogenes,wraps,wraps,listeria monocytogenes,wraps,listeria monocytogenes,wraps,listeria monocytogenes
+355,listeria monocytogenes,frozen peas,frozen peas,listeria monocytogenes,frozen peas,listeria monocytogenes,frozen peas,listeria monocytogenes
+356,listeria monocytogenes,sunflower seed,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+357,listeria monocytogenes,sunflower seed,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+358,milk and products thereof,milk chocolates,milk chocolates,milk and products thereof,milk chocolates,milk and products thereof,milk chocolates,milk and products thereof
+359,incorrect use by dates,pork sausage,sausage,incorrect use by dates,pork sausage,incorrect use by dates,pork sausage,incorrect use by dates
+360,eggs and products thereof,rice,vegetable mix,eggs and products thereof,rice,eggs and products thereof,vegetable mix,eggs and products thereof
+361,listeria monocytogenes,minced pork,pasta salad,listeria monocytogenes,pasta salad,listeria monocytogenes,pasta salad,listeria monocytogenes
+362,escherichia coli,other not classified meat products,chicken preparations,escherichia coli,chicken preparations,escherichia coli,poultry meat and poultry meat products,escherichia coli
+363,crustaceans and products thereof,chicken,chicken,crustaceans and products thereof,chicken,crustaceans and products thereof,chicken,crustaceans and products thereof
+364,milk and products thereof,pretzel stick,pretzel stick,milk and products thereof,pretzel stick,milk and products thereof,pretzel stick,milk and products thereof
+365,chemical compound (unauthorised),Catfishes (freshwater),Catfishes (freshwater),chemical compound (unauthorised),Catfishes (freshwater),chemical compound (unauthorised),Catfishes (freshwater),chemical compound (unauthorised)
+366,eggs and products thereof,shrimps,shrimps,eggs and products thereof,shrimps,eggs and products thereof,shrimps,eggs and products thereof
+367,salmonella,baking mix,coconuts,salmonella,coconuts,salmonella,baking mix,salmonella
+368,rubber fragments,yoghurt,yoghurt,rubber fragments,yoghurt,rubber fragments,yoghurt,rubber fragments
+369,plastic fragment,frozen sausage rolls,bakery products,plastic fragment,frozen sausage rolls,plastic fragment,frozen sausage rolls,plastic fragment
+370,peanuts and products thereof,ice cream,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof
+371,heavy metals,curry,curry,heavy metals,curry,heavy metals,curry,heavy metals
+372,eggs and products thereof,croissants,croissants,eggs and products thereof,croissants,eggs and products thereof,croissants,eggs and products thereof
+373,milk and products thereof,smoked sausage,chicken based products,milk and products thereof,smoked sausage,milk and products thereof,smoked sausage,milk and products thereof
+374,metal fragment,ice cream,ice cream,metal fragment,ice cream,metal fragment,ice cream,metal fragment
+375,peanuts and products thereof,almond products,almond products,peanuts and products thereof,almond products,peanuts and products thereof,almond products,peanuts and products thereof
+376,other,candies,chicken preparations,pieces of wood,candies,pieces of wood,chicken preparations,pieces of wood
+377,cereals containing gluten and products thereof,vegetable burger,corn,cereals containing gluten and products thereof,vegetable burger,cereals containing gluten and products thereof,vegetable burger,cereals containing gluten and products thereof
+378,peanuts and products thereof,spirits,peanuts,peanuts and products thereof,peanuts,peanuts and products thereof,peanuts,peanuts and products thereof
+379,listeria monocytogenes,ice cream,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes
+380,plastic fragment,chicken based products,chicken based products,plastic fragment,chicken based products,plastic fragment,chicken based products,plastic fragment
+381,glass fragment,cider,cider,bulging packaging,cider,bulging packaging,cider,bulging packaging
+382,peanuts and products thereof,salads,tea,peanuts and products thereof,salads,peanuts and products thereof,salads,peanuts and products thereof
+383,walnut,brownies,walnuts,walnut,brownies,walnut,brownies,walnut
+384,foreign bodies,canned chicken,chicken breast,plastic fragment,canned chicken,foreign bodies,canned chicken,foreign bodies
+385,peanuts and products thereof,dark chocolates,coffee beans,peanuts and products thereof,dark chocolates,peanuts and products thereof,dark chocolates,peanuts and products thereof
+386,escherichia coli,feta cheese,feta cheese,escherichia coli,feta cheese,escherichia coli,feta cheese,escherichia coli
+387,listeria monocytogenes,salmon,salmon,listeria monocytogenes,salmon,listeria monocytogenes,salmon,listeria monocytogenes
+388,inspection issues,dried beef meat,dried beef meat,misdescription,dried beef meat,misdescription,dried beef meat,misdescription
+389,eggs and products thereof,Veggie Burger,Veggie Burger,eggs and products thereof,Veggie Burger,eggs and products thereof,Veggie Burger,eggs and products thereof
+390,fish and products thereof,beef products,thermal processed pork meat,fish and products thereof,beef products,fish and products thereof,beef products,fish and products thereof
+391,processing,chicken breast,chicken breast,processing,chicken breast,processing,chicken breast,processing
+392,listeria monocytogenes,vegetable mix,sandwich spread,listeria monocytogenes,sandwich spread,listeria monocytogenes,sandwich spread,listeria monocytogenes
+393,soybeans and products thereof,marinated chicken meat,marinated chicken meat,soybeans and products thereof,marinated chicken meat,soybeans and products thereof,marinated chicken meat,soybeans and products thereof
+394,listeria monocytogenes,soup,soup,listeria monocytogenes,soup,listeria monocytogenes,soup,listeria monocytogenes
+395,listeria monocytogenes,soup,mashed chickpeas (hummus),listeria monocytogenes,mashed chickpeas (hummus),listeria monocytogenes,mashed chickpeas (hummus),listeria monocytogenes
+396,listeria monocytogenes,herring,herring,listeria monocytogenes,herring,listeria monocytogenes,herring,listeria monocytogenes
+397,listeria monocytogenes,goat cheese,goat cheese,listeria monocytogenes,goat cheese,listeria monocytogenes,goat cheese,listeria monocytogenes
+398,processing,chicken meat products,chicken meat products,processing,chicken meat products,processing,chicken meat products,processing
+399,plastic fragment,protein bars,bars,plastic fragment,bars,plastic fragment,bars,plastic fragment
+400,milk and products thereof,cheese,cheddar cheese,milk and products thereof,cheese,milk and products thereof,cheese,milk and products thereof
+401,salmonella,flavoured potato chips,tortilla chips,salmonella,flavoured potato chips,salmonella,flavoured potato chips,salmonella
+402,milk and products thereof,cookies,cookies,milk and products thereof,cookies,milk and products thereof,cookies,milk and products thereof
+403,salmonella,pistachio nuts,pistachio nuts,salmonella,pistachio nuts,salmonella,pistachio nuts,salmonella
+404,clostridium botulinum,Fishes not identified,Fishes not identified,clostridium botulinum,Fishes not identified,clostridium botulinum,Fishes not identified,clostridium botulinum
+405,plastic fragment,frozen hash browns,potatoes,plastic fragment,potatoes,plastic fragment,potatoes,plastic fragment
+406,eggs and products thereof,dressing,dressing,eggs and products thereof,dressing,eggs and products thereof,dressing,eggs and products thereof
+407,plastic fragment,tortilla products,tortilla products,plastic fragment,tortilla products,plastic fragment,tortilla products,plastic fragment
+408,salmonella,potato chips,potato chips,salmonella,potato chips,salmonella,potato chips,salmonella
+409,incorrect use by dates,pork sausage,pork sausage,incorrect use by dates,pork sausage,incorrect use by dates,pork sausage,incorrect use by dates
+410,salmonella,bread mix,biscuit mix,salmonella,bread mix,salmonella,baking mix,salmonella
+411,incorrect use by dates,sandwich filling,mayonnaise,incorrect use by dates,mayonnaise,incorrect use by dates,mayonnaise,incorrect use by dates
+412,cereals containing gluten and products thereof,corn,corn,soybeans and products thereof,corn,cereals containing gluten and products thereof,corn,cereals containing gluten and products thereof
+413,plastic fragment,frozen hash browns,frozen hash browns,plastic fragment,frozen hash browns,plastic fragment,frozen hash browns,plastic fragment
+414,eggs and products thereof,peaches,salads,eggs and products thereof,salads,eggs and products thereof,salads,eggs and products thereof
+415,sulphur dioxide and sulphites,cider,cider,sulphur dioxide and sulphites,cider,sulphur dioxide and sulphites,cider,sulphur dioxide and sulphites
+416,other,turkey and turkey preparations,turkey and turkey preparations,processing,turkey and turkey preparations,processing,turkey and turkey preparations,processing
+417,plastic fragment,bread,bread,plastic fragment,bread,plastic fragment,bread,plastic fragment
+418,milk and products thereof,peanuts,peanuts,milk and products thereof,peanuts,milk and products thereof,peanuts,milk and products thereof
+419,plastic fragment,milk chocolates,milk chocolates,plastic fragment,milk chocolates,plastic fragment,milk chocolates,plastic fragment
+420,e 425 - konjac unauthorised,jellies,jellies,e 425 - konjac unauthorised,jellies,e 425 - konjac unauthorised,jellies,e 425 - konjac unauthorised
+421,mustard and products thereof,soup,soup,mustard and products thereof,soup,mustard and products thereof,soup,mustard and products thereof
+422,milk and products thereof,dressing,dressing,milk and products thereof,dressing,milk and products thereof,dressing,milk and products thereof
+423,listeria monocytogenes,gouda cheese,gouda cheese,listeria monocytogenes,gouda cheese,listeria monocytogenes,gouda cheese,listeria monocytogenes
+424,milk and products thereof,cereal bars with chocolate,dried fruits with chocolate,milk and products thereof,cereal bars with chocolate,milk and products thereof,cereal bars with chocolate,milk and products thereof
+425,cereals containing gluten and products thereof,cookies,milk chocolates,cereals containing gluten and products thereof,milk chocolates,cereals containing gluten and products thereof,milk chocolates,cereals containing gluten and products thereof
+426,eggs and products thereof,chocolate bars,chocolate bars,eggs and products thereof,chocolate bars,eggs and products thereof,chocolate bars,eggs and products thereof
+427,listeria monocytogenes,fresh vegetables,salads,listeria monocytogenes,fresh vegetables,listeria monocytogenes,fresh vegetables,listeria monocytogenes
+428,escherichia coli,boneless beef,boneless beef,escherichia coli,boneless beef,escherichia coli,boneless beef,escherichia coli
+429,milk and products thereof,various bakery products,biscuits,milk and products thereof,various bakery products,milk and products thereof,various bakery products,milk and products thereof
+430,salmonella,fresh vegetables,organic chlorella powder,salmonella,fresh vegetables,salmonella,fresh vegetables,salmonella
+431,other,vegetable crispbakes,soup,incorrect use by dates,soup,other,soup,other
+432,metal fragment,chicken based products,chicken based products,metal fragment,chicken based products,metal fragment,chicken based products,metal fragment
+433,incorrect use by dates,other types of meat,frozen beef patties,incorrect use by dates,frozen beef patties,incorrect use by dates,frozen beef patties,incorrect use by dates
+434,walnut,muffins,muffins,walnut,muffins,walnut,muffins,walnut
+435,metal fragment,chocolate bars,chocolate bars,metal fragment,chocolate bars,metal fragment,chocolate bars,metal fragment
+436,milk and products thereof,chocolate eggs,dark chocolates,milk and products thereof,chocolate eggs,milk and products thereof,chocolate eggs,milk and products thereof
+437,listeria monocytogenes,ice cream,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes,ice cream,listeria monocytogenes
+438,moulds,apple juice,concentrated apples,moulds,apple juice,moulds,apple juice,moulds
+439,incorrect use by dates,prawns,prawns,incorrect use by dates,prawns,incorrect use by dates,prawns,incorrect use by dates
+440,plastic fragment,frozen poultry products,chicken based products,plastic fragment,frozen poultry products,plastic fragment,frozen poultry products,plastic fragment
+441,milk and products thereof,pizza,pizza,milk and products thereof,pizza,milk and products thereof,pizza,milk and products thereof
+442,almond,vanilla drink,almonds,almond,vanilla drink,almond,vanilla drink,almond
+443,metal fragment,thermal processed beef meat,beef products,metal fragment,beef products,metal fragment,thermal processed beef meat,metal fragment
+444,escherichia coli,flour,flour,escherichia coli,flour,escherichia coli,flour,escherichia coli
+445,milk and products thereof,vegan sausages,vegan sausages,milk and products thereof,vegan sausages,milk and products thereof,vegan sausages,milk and products thereof
+446,escherichia coli,flour,flour,escherichia coli,flour,escherichia coli,flour,escherichia coli
+447,eggs and products thereof,cakes,cakes,eggs and products thereof,cakes,eggs and products thereof,cakes,eggs and products thereof
+448,enteroviruses,frozen berries mix,raspberries,enteroviruses,frozen berries mix,enteroviruses,frozen berries mix,enteroviruses
+449,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+450,milk and products thereof,pork sausage,sausage,milk and products thereof,pork sausage,milk and products thereof,pork sausage,milk and products thereof
+451,milk and products thereof,chicken based products,chicken based products,milk and products thereof,chicken based products,milk and products thereof,chicken based products,milk and products thereof
+452,milk and products thereof,Fishes not identified,Fishes not identified,milk and products thereof,Fishes not identified,milk and products thereof,Fishes not identified,milk and products thereof
+453,milk and products thereof,fish products,Fishes not identified,milk and products thereof,fish products,milk and products thereof,fish products,milk and products thereof
+454,cereals containing gluten and products thereof,chocolate,cookies,cereals containing gluten and products thereof,cookies,cereals containing gluten and products thereof,chocolate,cereals containing gluten and products thereof
+455,listeria monocytogenes,ham,ham,listeria monocytogenes,ham,listeria monocytogenes,ham,listeria monocytogenes
+456,peanuts and products thereof,protein bars,protein bar,cereals containing gluten and products thereof,protein bar,peanuts and products thereof,protein bar,peanuts and products thereof
+457,milk and products thereof,cakes,cakes,milk and products thereof,cakes,milk and products thereof,cakes,milk and products thereof
+458,clostridium botulinum,pudding,pudding,poor or insufficient controls,pudding,clostridium botulinum,pudding,clostridium botulinum
+459,spoilage,hot dog sausages,hot dog sausages,spoilage,hot dog sausages,spoilage,hot dog sausages,spoilage
+460,"antibiotics, vet drugs",frozen beef,duck,"antibiotics, vet drugs",frozen beef,"antibiotics, vet drugs",frozen beef,"antibiotics, vet drugs"
+461,soybeans and products thereof,poultry meat,chicken based products,soybeans and products thereof,poultry meat,soybeans and products thereof,poultry meat,soybeans and products thereof
+462,escherichia coli,broccoli,broccoli,escherichia coli,broccoli,escherichia coli,broccoli,escherichia coli
+463,glass fragment,various bakery products,beef products,glass fragment,various bakery products,glass fragment,various bakery products,glass fragment
+464,listeria monocytogenes,pork sausage,pork sausage,listeria monocytogenes,pork sausage,listeria monocytogenes,pork sausage,listeria monocytogenes
+465,listeria monocytogenes,frozen ready to eat products,dark chocolates,listeria monocytogenes,dark chocolates,listeria monocytogenes,dark chocolates,listeria monocytogenes
+466,other,chillies,chilli powder,Aflatoxin,chillies,Aflatoxin,chillies,Aflatoxin
+467,milk and products thereof,chocolate chips,chocolate chips,milk and products thereof,chocolate chips,milk and products thereof,chocolate chips,milk and products thereof
+468,milk and products thereof,salads,yoghurt,milk and products thereof,yoghurt,milk and products thereof,yoghurt,milk and products thereof
+469,cereals containing gluten and products thereof,breakfast cereals for babies,infant formula,cereals containing gluten and products thereof,infant formula,cereals containing gluten and products thereof,baby spinach,cereals containing gluten and products thereof
+470,escherichia coli,chorizo,chorizo,escherichia coli,chorizo,escherichia coli,chorizo,escherichia coli
+471,milk and products thereof,pork sausage,pork sausage,milk and products thereof,pork sausage,milk and products thereof,pork sausage,milk and products thereof
+472,milk and products thereof,milk chocolates,chocolate,milk and products thereof,milk chocolates,milk and products thereof,milk chocolates,milk and products thereof
+473,milk and products thereof,seafood products,pork sausage,milk and products thereof,seafood products,milk and products thereof,seafood products,milk and products thereof
+474,cereals containing gluten and products thereof,peas,ready to eat - cook meals,cereals containing gluten and products thereof,peas,cereals containing gluten and products thereof,peas,cereals containing gluten and products thereof
+475,plastic fragment,precooked cooked beef meat products,smoked sausage,plastic fragment,precooked cooked beef meat products,plastic fragment,precooked cooked beef meat products,plastic fragment
+476,peanuts and products thereof,cookies,cookies,peanuts and products thereof,cookies,peanuts and products thereof,cookies,peanuts and products thereof
+477,milk and products thereof,energy drink,energy and protein bars,milk and products thereof,energy drink,milk and products thereof,energy drink,milk and products thereof
+478,peanuts and products thereof,cookies,cookies,peanuts and products thereof,cookies,peanuts and products thereof,cookies,peanuts and products thereof
+479,escherichia coli,beef,mechanically separated chicken meat,escherichia coli,mechanically separated chicken meat,escherichia coli,mechanically separated chicken meat,escherichia coli
+480,eggs and products thereof,sandwiches,sandwiches,eggs and products thereof,sandwiches,eggs and products thereof,sandwiches,eggs and products thereof
+481,clostridium botulinum,sauce,salmon,clostridium botulinum,fish products,clostridium botulinum,fish products,clostridium botulinum
+482,escherichia coli,prepared salads,prepared dishes and snacks,escherichia coli,prepared dishes and snacks,escherichia coli,prepared dishes and snacks,escherichia coli
+483,nuts,nut and fruit mixture,brazil nuts,brazil nut,brazil nuts,nuts,brazil nuts,nuts
+484,salmonella,tuna,tuna,salmonella,tuna,salmonella,tuna,salmonella
+485,listeria monocytogenes,burrito (ready to eat),chicken based products,listeria monocytogenes,burrito (ready to eat),listeria monocytogenes,burrito (ready to eat),listeria monocytogenes
+486,milk and products thereof,dark chocolate coated almonds,dark chocolate coated almonds,milk and products thereof,dark chocolate coated almonds,milk and products thereof,dark chocolate coated almonds,milk and products thereof
+487,nuts,snack mix,peanuts,sulphur dioxide and sulphites,peanuts,sulphur dioxide and sulphites,peanuts,sulphur dioxide and sulphites
+488,specified risk material (srm),frozen beef tongue,frozen beef tongue,specified risk material (srm),frozen beef tongue,specified risk material (srm),frozen beef tongue,specified risk material (srm)
+489,cereals containing gluten and products thereof,rice flour,cakes,cereals containing gluten and products thereof,rice flour,cereals containing gluten and products thereof,rice flour,cereals containing gluten and products thereof
+490,plastic fragment,protein bars,chocolate bars,plastic fragment,protein bars,plastic fragment,protein bars,plastic fragment
+491,eggs and products thereof,other not classified meat products,other not classified meat products,eggs and products thereof,other not classified meat products,eggs and products thereof,other not classified meat products,eggs and products thereof
+492,glass fragment,wine,wine,glass fragment,wine,glass fragment,wine,glass fragment
+493,salmonella,infant formula,infant formula,salmonella,infant formula,salmonella,infant formula,salmonella
+494,eggs and products thereof,shrimps,shrimps,eggs and products thereof,shrimps,eggs and products thereof,shrimps,eggs and products thereof
+495,listeria monocytogenes,blue cheese,blue cheese,listeria monocytogenes,blue cheese,listeria monocytogenes,blue cheese,listeria monocytogenes
+496,listeria monocytogenes,fresh apples,fresh apples,listeria monocytogenes,fresh apples,listeria monocytogenes,fresh apples,listeria monocytogenes
+497,listeria monocytogenes,sandwiches,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes
+498,packaging defect,wine,wine,packaging defect,wine,packaging defect,wine,packaging defect
+499,listeria monocytogenes,biscuits,biscuits,listeria monocytogenes,biscuits,listeria monocytogenes,biscuits,listeria monocytogenes
+500,milk and products thereof,instant coffee,instant coffee,milk and products thereof,instant coffee,milk and products thereof,instant coffee,milk and products thereof
+501,salmonella,sesame seeds,sesame seeds,salmonella,sesame seeds,salmonella,sesame seeds,salmonella
+502,listeria monocytogenes,cream cheese,cream cheese,listeria monocytogenes,cream cheese,listeria monocytogenes,cream cheese,listeria monocytogenes
+503,other not classified chemical hazards,milk,milk,other not classified chemical hazards,milk,other not classified chemical hazards,milk,other not classified chemical hazards
+504,cashew,ices and desserts,desserts,cashew,desserts,cashew,desserts,cashew
+505,metal fragment,bread,bread,metal fragment,bread,metal fragment,bread,metal fragment
+506,eggs and products thereof,sauce,sauce,eggs and products thereof,sauce,eggs and products thereof,sauce,eggs and products thereof
+507,pecan nut,chicken based products,chicken based products,pecan nut,chicken based products,pecan nut,chicken based products,pecan nut
+508,eggs and products thereof,frozen dumplings with pork,shrimps,eggs and products thereof,frozen dumplings with pork,eggs and products thereof,frozen dumplings with pork,eggs and products thereof
+509,salmonella,meat-salad,chicken based products,salmonella,chicken based products,salmonella,chicken based products,salmonella
+510,eggs and products thereof,salads,kale,eggs and products thereof,salads,eggs and products thereof,salads,eggs and products thereof
+511,cashew,basil pesto sauce,basil pesto sauce,nuts,basil pesto sauce,cashew,basil pesto sauce,cashew
+512,milk and products thereof,chocolate eggs,eggs,eggs and products thereof,eggs,milk and products thereof,eggs,milk and products thereof
+513,other,masala spice mix,masala spice mix,other,masala spice mix,other,masala spice mix,other
+514,inspection issues,ready to eat meat product,burrito (ready to eat),misdescription,burrito (ready to eat),inspection issues,ready to eat meat product,inspection issues
+515,sulphur dioxide and sulphites,pork sausage,sausage,sulphur dioxide and sulphites,pork sausage,sulphur dioxide and sulphites,pork sausage,sulphur dioxide and sulphites
+516,salmonella,mitragyna speciosa (kratom),mitragyna speciosa (kratom),salmonella,mitragyna speciosa (kratom),salmonella,mitragyna speciosa (kratom),salmonella
+517,listeria monocytogenes,precooked cooked beef meat products,thermal processed beef meat,listeria monocytogenes,precooked cooked beef meat products,listeria monocytogenes,thermal processed beef meat,listeria monocytogenes
+518,peanuts and products thereof,yogurt raisins,yogurt raisins,peanuts and products thereof,yogurt raisins,peanuts and products thereof,yogurt raisins,peanuts and products thereof
+519,incorrect labeling,pastry products,salmon,cereals containing gluten and products thereof,salmon,cereals containing gluten and products thereof,pastry products,cereals containing gluten and products thereof
+520,improper conditions,ready to eat - cook meals,ready to eat - cook meals,improper conditions,ready to eat - cook meals,improper conditions,ready to eat - cook meals,improper conditions
+521,salmonella,dietary supplement,dietary supplement,salmonella,dietary supplement,salmonella,dietary supplement,salmonella
+522,milk and products thereof,candies,candies,milk and products thereof,candies,milk and products thereof,candies,milk and products thereof
+523,listeria monocytogenes,ham,ham,listeria monocytogenes,ham,listeria monocytogenes,ham,listeria monocytogenes
+524,other,vitamins,Fishes not identified,other,Fishes not identified,other,Fishes not identified,other
+525,milk and products thereof,crabs,dried herb powder ashwagandha (withania somnifera),milk and products thereof,dried herb powder ashwagandha (withania somnifera),milk and products thereof,dried herb powder ashwagandha (withania somnifera),milk and products thereof
+526,salmonella,amaranth,amaranth,salmonella,amaranth,salmonella,amaranth,salmonella
+527,plastic fragment,frozen beef patties,cooked chicken,plastic fragment,frozen beef patties,plastic fragment,frozen beef patties,plastic fragment
+528,salmonella,eggs,eggs,salmonella,eggs,salmonella,eggs,salmonella
+529,listeria monocytogenes,soft ripened cheese,soft ripened cheese,listeria monocytogenes,soft ripened cheese,listeria monocytogenes,soft ripened cheese,listeria monocytogenes
+530,listeria monocytogenes,precooked cooked beef meat products,sandwiches,listeria monocytogenes,precooked cooked beef meat products,listeria monocytogenes,precooked cooked beef meat products,listeria monocytogenes
+531,salmonella,eggs,eggs,salmonella,eggs,salmonella,eggs,salmonella
+532,listeria monocytogenes,sandwiches,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes
+533,escherichia coli,pig meat - pork,pig meat - pork,escherichia coli,pig meat - pork,escherichia coli,pig meat - pork,escherichia coli
+534,rubber fragments,yoghurt,yoghurt,rubber fragments,yoghurt,rubber fragments,yoghurt,rubber fragments
+535,incorrect labeling,salad dressing,dressing,eggs and products thereof,salad dressing,eggs and products thereof,salad dressing,eggs and products thereof
+536,eggs and products thereof,salad dressing,salad dressing,eggs and products thereof,salad dressing,eggs and products thereof,salad dressing,eggs and products thereof
+537,nuts,ice cream,ice cream,nuts,ice cream,nuts,ice cream,nuts
+538,milk and products thereof,dried fruit mix,soup,milk and products thereof,soup,milk and products thereof,soup,milk and products thereof
+539,bulging packaging,coffee beans,coffee beans,packaging defect,coffee beans,bulging packaging,coffee beans,bulging packaging
+540,eggs and products thereof,salad dressing,dressing,eggs and products thereof,salad dressing,eggs and products thereof,salad dressing,eggs and products thereof
+541,escherichia coli,raw milk cheese reblochon,raw milk cheese reblochon,escherichia coli,raw milk cheese reblochon,escherichia coli,raw milk cheese reblochon,escherichia coli
+542,milk and products thereof,potato croquettes,potato croquettes,milk and products thereof,potato croquettes,milk and products thereof,potato croquettes,milk and products thereof
+543,peanuts and products thereof,cookies,cookies,peanuts and products thereof,cookies,peanuts and products thereof,cookies,peanuts and products thereof
+544,listeria monocytogenes,frozen broccoli,frozen broccoli,listeria monocytogenes,frozen broccoli,listeria monocytogenes,frozen broccoli,listeria monocytogenes
+545,salmonella,dietary supplement,mitragyna speciosa (kratom),salmonella,mitragyna speciosa (kratom),salmonella,other not classified meat products,salmonella
+546,metal fragment,protein bars,protein bars,metal fragment,protein bars,metal fragment,protein bars,metal fragment
+547,salmonella,cereal,breakfast cereals,salmonella,cereal,salmonella,cereal,salmonella
+548,misbranding,sausage,pork sausage,misbranding,sausage,misbranding,sausage,misbranding
+549,cyclospora,vegetable mix,salads,cyclospora,salads,cyclospora,vegetable mix,cyclospora
+550,glass fragment,soy sauce,soy sauce,glass fragment,soy sauce,glass fragment,soy sauce,glass fragment
+551,other,oats,millet porridge,cereals containing gluten and products thereof,rice flakes,cereals containing gluten and products thereof,rice flakes,cereals containing gluten and products thereof
+552,milk and products thereof,crackers,crackers,milk and products thereof,crackers,milk and products thereof,crackers,milk and products thereof
+553,bulging packaging,cake decoration,cakes,other,cake decoration,other,cake decoration,other
+554,mustard and products thereof,garlic pickle,olive oil,mustard and products thereof,olive oil,mustard and products thereof,garlic pickle,mustard and products thereof
+555,inspection issues,various meat products,dried beef meat,inspection issues,beef products,inspection issues,beef products,inspection issues
+556,incorrect labeling,salads,salads,incorrect labeling,salads,incorrect labeling,salads,incorrect labeling
+557,salmonella,pasta salad,pasta salad,salmonella,pasta salad,salmonella,pasta salad,salmonella
+558,salmonella,sandwiches,sandwiches,salmonella,sandwiches,salmonella,sandwiches,salmonella
+559,salmonella,chicken based products,chicken based products,salmonella,chicken based products,salmonella,chicken based products,salmonella
+560,soybeans and products thereof,sauce,blue cheese,soybeans and products thereof,blue cheese,soybeans and products thereof,blue cheese,soybeans and products thereof
+561,salmonella,crackers,crackers,salmonella,crackers,salmonella,crackers,salmonella
+562,metal fragment,sugar,sugar,metal fragment,sugar,metal fragment,sugar,metal fragment
+563,listeria monocytogenes,mixed vegetables,mixed vegetables,listeria monocytogenes,mixed vegetables,listeria monocytogenes,mixed vegetables,listeria monocytogenes
+564,glass fragment,candies,ice cream,glass fragment,ice cream,glass fragment,ice cream,glass fragment
+565,peanuts and products thereof,ice cream,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof
+566,salmonella,mitragyna speciosa (kratom),mitragyna speciosa (kratom),salmonella,mitragyna speciosa (kratom),salmonella,mitragyna speciosa (kratom),salmonella
+567,eggs and products thereof,meatloaf,meatloaf,milk and products thereof,meatloaf,milk and products thereof,meatloaf,milk and products thereof
+568,plastic fragment,mushrooms,mushrooms,plastic fragment,mushrooms,plastic fragment,mushrooms,plastic fragment
+569,escherichia coli,camembert,brie cheese,escherichia coli,brie cheese,escherichia coli,brie cheese,escherichia coli
+570,eggs and products thereof,candies,candies,eggs and products thereof,candies,eggs and products thereof,candies,eggs and products thereof
+571,salmonella,eggs,eggs,salmonella,eggs,salmonella,eggs,salmonella
+572,processing,bottled water,bottled water,poor or insufficient controls,bottled water,other,bottled water,other
+573,inspection issues,dumplings,dumplings,inspection issues,dumplings,inspection issues,dumplings,inspection issues
+574,listeria monocytogenes,soup,Precooked cooked pork meat products,listeria monocytogenes,Precooked cooked pork meat products,listeria monocytogenes,Precooked cooked pork meat products,listeria monocytogenes
+575,salmonella,oysters,oysters,salmonella,oysters,salmonella,oysters,salmonella
+576,metal fragment,jerky products,dried beef meat,metal fragment,jerky products,metal fragment,jerky products,metal fragment
+577,listeria monocytogenes,basil pesto sauce,basil pesto sauce,listeria monocytogenes,basil pesto sauce,listeria monocytogenes,basil pesto sauce,listeria monocytogenes
+578,milk and products thereof,desserts,desserts,milk and products thereof,desserts,milk and products thereof,desserts,milk and products thereof
+579,milk and products thereof,tortilla chips,tortilla chips,milk and products thereof,tortilla chips,milk and products thereof,tortilla chips,milk and products thereof
+580,escherichia coli,macadamia nuts,macadamia nuts,escherichia coli,macadamia nuts,escherichia coli,macadamia nuts,escherichia coli
+581,labelling/misdescription,lemonade (lemon soda),lemonade (lemon soda),incorrect labeling,lemonade (lemon soda),incorrect labeling,lemonade (lemon soda),incorrect labeling
+582,listeria monocytogenes,spinach leaves,spinach leaves,listeria monocytogenes,spinach leaves,listeria monocytogenes,spinach leaves,listeria monocytogenes
+583,plastic fragment,chocolate truffles,pudding,plastic fragment,chocolate truffles,plastic fragment,chocolate truffles,plastic fragment
+584,mustard and products thereof,ham,ham,mustard and products thereof,ham,mustard and products thereof,ham,mustard and products thereof
+585,milk and products thereof,wafers,coconuts,milk and products thereof,wafers,milk and products thereof,coconuts,milk and products thereof
+586,salmonella,potatoes,potato chips,listeria monocytogenes,potatoes,salmonella,potatoes,salmonella
+587,heavy metals,spices,curry,heavy metals,curry,heavy metals,curry,heavy metals
+588,salmonella,pistachio nuts,pistachio nuts,salmonella,pistachio nuts,salmonella,pistachio nuts,salmonella
+589,metal fragment,chilled chicken,thermal processed pork meat,plastic fragment,thermal processed pork meat,metal fragment,thermal processed pork meat,metal fragment
+590,milk and products thereof,meal replacement,meal replacement,milk and products thereof,meal replacement,milk and products thereof,meal replacement,milk and products thereof
+591,eggs and products thereof,burrito (ready to eat),burrito (ready to eat),eggs and products thereof,burrito (ready to eat),eggs and products thereof,burrito (ready to eat),eggs and products thereof
+592,salmonella,cheese,cheese,salmonella,cheese,salmonella,cheese,salmonella
+593,bad smell / off odor,other not classified meat products,other not classified meat products,bad smell / off odor,other not classified meat products,bad smell / off odor,other not classified meat products,bad smell / off odor
+594,listeria monocytogenes,chicken based products,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes
+595,salmonella,green pesto,green pesto,salmonella,green pesto,salmonella,green pesto,salmonella
+596,milk and products thereof,dark chocolates,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof
+597,milk and products thereof,protein powder,whey protein,milk and products thereof,protein powder,milk and products thereof,protein powder,milk and products thereof
+598,plastic fragment,frozen sausage rolls,minced beef,plastic fragment,minced beef,plastic fragment,other not classified meat products,plastic fragment
+599,other,orange peppers,corn,processing,canned corn,processing,corn,processing
+600,peanuts and products thereof,ground almonds,ground almonds,peanuts and products thereof,ground almonds,peanuts and products thereof,ground almonds,peanuts and products thereof
+601,e 425 - konjac unauthorised,jellies,jellies,e 425 - konjac unauthorised,jellies,e 425 - konjac unauthorised,jellies,e 425 - konjac unauthorised
+602,salmonella,turkey and turkey preparations,turkey and turkey preparations,salmonella,turkey and turkey preparations,salmonella,turkey and turkey preparations,salmonella
+603,spoilage,preserved red bean curd,brewer's yeast,spoilage,preserved red bean curd,spoilage,preserved red bean curd,spoilage
+604,listeria monocytogenes,sunflower seed,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes,sunflower seed,listeria monocytogenes
+605,glass fragment,bread,bread,glass fragment,bread,glass fragment,bread,glass fragment
+606,packaging defect,beer,beer,packaging defect,beer,packaging defect,beer,packaging defect
+607,foreign bodies,milk,milk,milk and products thereof,milk,milk and products thereof,milk,milk and products thereof
+608,inspection issues,Catfishes (freshwater),Catfishes (freshwater),inspection issues,Catfishes (freshwater),inspection issues,Catfishes (freshwater),inspection issues
+609,salmonella,chicken based products,chicken based products,salmonella,chicken based products,salmonella,chicken based products,salmonella
+610,salmonella,red chili,pizza,salmonella,pizza,salmonella,pizza,salmonella
+611,walnut,cookies,cookies,walnut,cookies,walnut,cookies,walnut
+612,inspection issues,Torpedo-shaped catfishes (generic),Catfishes (freshwater),inspection issues,Catfishes (freshwater),inspection issues,fish products,inspection issues
+613,escherichia coli,feta cheese,cheese,escherichia coli,feta cheese,escherichia coli,feta cheese,escherichia coli
+614,milk and products thereof,baklava,muffins,milk and products thereof,baklava,milk and products thereof,baklava,milk and products thereof
+615,peanuts and products thereof,protein bar,protein bar,peanuts and products thereof,protein bar,peanuts and products thereof,protein bar,peanuts and products thereof
+616,processing,smoked sausage,smoked sausage,processing,smoked sausage,processing,smoked sausage,processing
+617,peanuts and products thereof,brewer's yeast,brewer's yeast,peanuts and products thereof,brewer's yeast,peanuts and products thereof,brewer's yeast,peanuts and products thereof
+618,milk and products thereof,honeycomb,honeycomb,milk and products thereof,honeycomb,milk and products thereof,honeycomb,milk and products thereof
+619,glass fragment,sauces,dried chilli peppers,glass fragment,dried chilli peppers,glass fragment,dried chilli peppers,glass fragment
+620,cashew,pasta sauce,sauce,cashew,sauce,cashew,sauce,cashew
+621,pahs,coconut oil,coconut oil,pahs,coconut oil,pahs,coconut oil,pahs
+622,cereals containing gluten and products thereof,breakfast cereals,breakfast cereals,cereals containing gluten and products thereof,breakfast cereals,cereals containing gluten and products thereof,breakfast cereals,cereals containing gluten and products thereof
+623,chemical compound (high content),bottled mineral water,bottled mineral water,chemical compound (high content),bottled mineral water,chemical compound (high content),bottled mineral water,chemical compound (high content)
+624,metal fragment,various vegetable preparations,soup,metal fragment,various vegetable preparations,metal fragment,various vegetable preparations,metal fragment
+625,plastic fragment,frozen poultry meat,ham,plastic fragment,ham,plastic fragment,ham,plastic fragment
+626,milk and products thereof,chocolate chips,cakes,milk and products thereof,chocolate chips,milk and products thereof,chocolate chips,milk and products thereof
+627,inspection issues,frozen fish fillets,Catfishes (freshwater),inspection issues,frozen fish fillets,inspection issues,frozen fish fillets,inspection issues
+628,milk and products thereof,dark chocolates,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof
+629,peanuts and products thereof,brewer's yeast,brewer's yeast,peanuts and products thereof,brewer's yeast,peanuts and products thereof,brewer's yeast,peanuts and products thereof
+630,milk and products thereof,marshmalows,marshmalows,milk and products thereof,marshmalows,milk and products thereof,marshmalows,milk and products thereof
+631,metal fragment,chicken based products,chicken based products,metal fragment,chicken based products,metal fragment,chicken based products,metal fragment
+632,salmonella,bakery products,cream cheese,salmonella,cream cheese,salmonella,salmon,salmonella
+633,salmonella,eggs,eggs,salmonella,eggs,salmonella,eggs,salmonella
+634,milk and products thereof,nut mix,honey,milk and products thereof,nut mix,milk and products thereof,nut mix,milk and products thereof
+635,milk and products thereof,potato chips,potato chips,milk and products thereof,potato chips,milk and products thereof,potato chips,milk and products thereof
+636,incorrect labeling,pork preparation,Not classified pork meat,non compliance with HACCP,Not classified pork meat,incorrect labeling,Not classified pork meat,non compliance with HACCP
+637,salmonella,pork sausage,sausage,salmonella,sausage,salmonella,sausage,salmonella
+638,escherichia coli,raw beef meat,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+639,salmonella,eggs,eggs,salmonella,eggs,salmonella,eggs,salmonella
+640,milk and products thereof,dark chocolates,chocolate bars,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof
+641,plastic fragment,muffins,muffins,plastic fragment,muffins,plastic fragment,muffins,plastic fragment
+642,plastic fragment,bars,chocolate bars,plastic fragment,bars,plastic fragment,bars,plastic fragment
+643,salmonella,tea,tea,salmonella,tea,salmonella,tea,salmonella
+644,cereals containing gluten and products thereof,basil pesto sauce,oats,cereals containing gluten and products thereof,oats,cereals containing gluten and products thereof,oats,cereals containing gluten and products thereof
+645,incorrect labeling,smoked sausage,smoked sausage,inspection issues,smoked sausage,incorrect labeling,smoked sausage,incorrect labeling
+646,bone fragment,turkey,turkey,bone fragment,turkey,bone fragment,turkey,bone fragment
+647,metal fragment,Veggie Burger,Veggie Burger,metal fragment,Veggie Burger,metal fragment,Veggie Burger,metal fragment
+648,listeria monocytogenes,pea shoots,pea shoots,listeria monocytogenes,pea shoots,listeria monocytogenes,pea shoots,listeria monocytogenes
+649,metal fragment,halva,halva,metal fragment,halva,metal fragment,halva,metal fragment
+650,milk and products thereof,turkey and turkey preparations,chicken breast,milk and products thereof,turkey and turkey preparations,milk and products thereof,turkey and turkey preparations,milk and products thereof
+651,salmonella,eggs,eggs,salmonella,eggs,salmonella,eggs,salmonella
+652,salmonella,coconuts,coconuts,salmonella,coconuts,salmonella,coconuts,salmonella
+653,rubber fragments,broccoli,broccoli,rubber fragments,broccoli,rubber fragments,broccoli,rubber fragments
+654,escherichia coli,goat cheese,goat cheese,escherichia coli,goat cheese,escherichia coli,goat cheese,escherichia coli
+655,plastic fragment,bread,bread,plastic fragment,bread,plastic fragment,bread,plastic fragment
+656,cereals containing gluten and products thereof,biscuits,biscuits,eggs and products thereof,biscuits,cereals containing gluten and products thereof,biscuits,cereals containing gluten and products thereof
+657,nuts,chocolate products,chocolate,milk and products thereof,chocolate,milk and products thereof,chocolate,milk and products thereof
+658,milk and products thereof,potato chips,potato chips,milk and products thereof,potato chips,milk and products thereof,potato chips,milk and products thereof
+659,peanuts and products thereof,protein drink,protein drink,peanuts and products thereof,protein drink,peanuts and products thereof,protein drink,peanuts and products thereof
+660,peanuts and products thereof,ice cream,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof,ice cream,peanuts and products thereof
+661,almond,chocolates,almonds,almond,chocolates,almond,chocolates,almond
+662,crustaceans and products thereof,seasoning mix,seasoning,eggs and products thereof,seasoning,eggs and products thereof,seasoning,eggs and products thereof
+663,milk and products thereof,seasoning,rice,milk and products thereof,rice,milk and products thereof,ready to eat - cook meals,milk and products thereof
+664,eggs and products thereof,chicken,thermal processed pork meat,eggs and products thereof,thermal processed pork meat,eggs and products thereof,thermal processed pork meat,eggs and products thereof
+665,milk and products thereof,rice vermicelli,seasoning,milk and products thereof,seasoning,milk and products thereof,seasoning,milk and products thereof
+666,other not classified chemical hazards,fish and fish products,Fishes not identified,other not classified chemical hazards,fish and fish products,other not classified chemical hazards,fish and fish products,other not classified chemical hazards
+667,salmonella,eggs,eggs,eggs and products thereof,eggs,salmonella,eggs,salmonella
+668,incorrect use by dates,"meat, egg and dairy products",other not classified meat products,incorrect use by dates,other not classified meat products,incorrect use by dates,other not classified meat products,incorrect use by dates
+669,cashew,ice cream,ice cream,cashew,ice cream,cashew,ice cream,cashew
+670,sesame seeds and products thereof,chocolates,chocolates,sesame seeds and products thereof,chocolates,sesame seeds and products thereof,chocolates,sesame seeds and products thereof
+671,listeria monocytogenes,fresh vegetables,fresh vegetables,listeria monocytogenes,fresh vegetables,listeria monocytogenes,fresh vegetables,listeria monocytogenes
+672,vibrio spp,oysters,oysters,vibrio spp,oysters,vibrio spp,oysters,vibrio spp
+673,sulphur dioxide and sulphites,sultanas,sultanas,sulphur dioxide and sulphites,sultanas,sulphur dioxide and sulphites,sultanas,sulphur dioxide and sulphites
+674,paralytic shellfish poisoning (psp) toxins,clams,clams,paralytic shellfish poisoning (psp) toxins,clams,paralytic shellfish poisoning (psp) toxins,clams,paralytic shellfish poisoning (psp) toxins
+675,escherichia coli,goat cheese,goat cheese,escherichia coli,goat cheese,escherichia coli,goat cheese,escherichia coli
+676,plastic fragment,buns,bread and products therefor,plastic fragment,buns,plastic fragment,buns,plastic fragment
+677,eggs and products thereof,fish products,Fishes not identified,milk and products thereof,fish products,eggs and products thereof,fish products,eggs and products thereof
+678,salmonella,fennel seeds,fennel seeds,salmonella,fennel seeds,salmonella,fennel seeds,salmonella
+679,milk and products thereof,beef products,beef products,milk and products thereof,beef products,milk and products thereof,beef products,milk and products thereof
+680,eggs and products thereof,fish products,fish products,eggs and products thereof,fish products,eggs and products thereof,fish products,eggs and products thereof
+681,milk and products thereof,frozen beef products,other not classified meat products,milk and products thereof,frozen beef products,milk and products thereof,frozen beef products,milk and products thereof
+682,milk and products thereof,chocolate truffles,dark chocolates,milk and products thereof,chocolate truffles,milk and products thereof,chocolate truffles,milk and products thereof
+683,listeria monocytogenes,fish products,Fishes not identified,listeria monocytogenes,fish products,listeria monocytogenes,fish products,listeria monocytogenes
+684,heavy metals,bottled water,bottled water,heavy metals,bottled water,heavy metals,bottled water,heavy metals
+685,processing,chicken,chicken based products,processing,chicken based products,processing,chicken preparations,processing
+686,plastic fragment,drink powder,other not classified meat products,plastic fragment,drink powder,plastic fragment,drink powder,plastic fragment
+687,milk and products thereof,curry,curry,milk and products thereof,curry,milk and products thereof,curry,milk and products thereof
+688,moulds,brownies,brownies,moulds,brownies,moulds,brownies,moulds
+689,salmonella,herbal tea,herbal tea,salmonella,herbal tea,salmonella,herbal tea,salmonella
+690,listeria monocytogenes,pâté,pâté,listeria monocytogenes,pâté,listeria monocytogenes,pâté,listeria monocytogenes
+691,listeria monocytogenes,frozen ready to eat products,ready to eat - cook meals,listeria monocytogenes,ready to eat - cook meals,listeria monocytogenes,ready to eat - cook meals,listeria monocytogenes
+692,escherichia coli,beef products,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+693,listeria monocytogenes,sausage,sausage,listeria monocytogenes,sausage,listeria monocytogenes,sausage,listeria monocytogenes
+694,escherichia coli,raw beef meat,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+695,listeria monocytogenes,sandwiches,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes
+696,plastic fragment,ice cream,ice cream,plastic fragment,ice cream,plastic fragment,ice cream,plastic fragment
+697,clostridium botulinum,feta cheese,olives,clostridium botulinum,feta cheese,clostridium botulinum,feta cheese,clostridium botulinum
+698,escherichia coli,raw beef meat,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+699,escherichia coli,raw beef meat,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+700,undeclared constituent,pork sausage,pork sausage,incorrect labeling,pork sausage,incorrect labeling,pork sausage,incorrect labeling
+701,plastic fragment,chicken based products,chicken based products,plastic fragment,chicken based products,plastic fragment,chicken based products,plastic fragment
+702,escherichia coli,raw beef meat,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+703,undeclared constituent,chicken pie,chicken based products,milk and products thereof,chicken pie,milk and products thereof,chicken pie,milk and products thereof
+704,salmonella,ready to eat - cook meals,ready to eat - cook meals,salmonella,ready to eat - cook meals,salmonella,ready to eat - cook meals,salmonella
+705,peanuts and products thereof,pesto,green pesto,peanuts and products thereof,pesto,peanuts and products thereof,pesto,peanuts and products thereof
+706,cronobacter spp,infant formula,infant formula,cronobacter spp,infant formula,cronobacter spp,infant formula,cronobacter spp
+707,metal fragment,frozen beef patties,frozen beef patties,metal fragment,frozen beef patties,metal fragment,frozen beef patties,metal fragment
+708,escherichia coli,raw beef meat,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+709,salmonella,pistachio nuts,chicken based products,salmonella,chicken based products,salmonella,chicken based products,salmonella
+710,altered organoleptic characteristics,spread,spread,taste disturbance,spread,altered organoleptic characteristics,spread,altered organoleptic characteristics
+711,misbranding,beef products,beef,incorrect labeling,beef products,incorrect labeling,beef products,incorrect labeling
+712,listeria monocytogenes,salads,tofu,listeria monocytogenes,tofu,listeria monocytogenes,tofu,listeria monocytogenes
+713,metal fragment,poultry,frozen poultry products,metal fragment,frozen poultry products,metal fragment,frozen poultry products,metal fragment
+714,escherichia coli,raw beef meat,raw beef meat,escherichia coli,raw beef meat,escherichia coli,raw beef meat,escherichia coli
+715,listeria monocytogenes,thermal processed pork meat,thermal processed pork meat,listeria monocytogenes,thermal processed pork meat,listeria monocytogenes,thermal processed pork meat,listeria monocytogenes
+716,inspection issues,Catfishes (freshwater),Catfishes (freshwater),inspection issues,Catfishes (freshwater),inspection issues,Catfishes (freshwater),inspection issues
+717,fish and products thereof,soup,soup,cereals containing gluten and products thereof,soup,cereals containing gluten and products thereof,soup,cereals containing gluten and products thereof
+718,cereals containing gluten and products thereof,chicken preparations,other not classified meat products,cereals containing gluten and products thereof,other not classified meat products,cereals containing gluten and products thereof,other not classified meat products,cereals containing gluten and products thereof
+719,cereals containing gluten and products thereof,cakes,cakes,cereals containing gluten and products thereof,cakes,cereals containing gluten and products thereof,cakes,cereals containing gluten and products thereof
+720,salmonella,ground beef,ground beef,salmonella,ground beef,salmonella,ground beef,salmonella
+721,listeria monocytogenes,sausage,garlic sausage,listeria monocytogenes,sausage,listeria monocytogenes,sausage,listeria monocytogenes
+722,escherichia coli,pecorino cheese,pistachio nuts,escherichia coli,pecorino cheese,escherichia coli,pecorino cheese,escherichia coli
+723,pecan nut,granola,granola,pecan nut,granola,pecan nut,granola,pecan nut
+724,listeria monocytogenes,eggs,eggs,listeria monocytogenes,eggs,listeria monocytogenes,eggs,listeria monocytogenes
+725,milk and products thereof,chocolates,dark chocolates,milk and products thereof,chocolates,milk and products thereof,chocolates,milk and products thereof
+726,listeria monocytogenes,sandwiches,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes,sandwiches,listeria monocytogenes
+727,listeria monocytogenes,eggs,pasta salad,listeria monocytogenes,eggs,listeria monocytogenes,eggs,listeria monocytogenes
+728,listeria monocytogenes,eggs,ready to eat - cook meals,listeria monocytogenes,eggs,listeria monocytogenes,eggs,listeria monocytogenes
+729,listeria monocytogenes,potato salad,potato salad,listeria monocytogenes,potato salad,listeria monocytogenes,potato salad,listeria monocytogenes
+730,peanuts and products thereof,brownies,desserts,peanuts and products thereof,brownies,peanuts and products thereof,brownies,peanuts and products thereof
+731,almond,milk chocolates,raspberries,milk and products thereof,milk chocolates,almond,milk chocolates,almond
+732,plastic fragment,margarine,margarine,plastic fragment,margarine,plastic fragment,margarine,plastic fragment
+733,chemical compound (unauthorised),horses,horses,chemical compound (unauthorised),horses,chemical compound (unauthorised),horses,chemical compound (unauthorised)
+734,packaging defect,chilli sauce,chilli sauce,bulging packaging,chilli sauce,bulging packaging,chilli sauce,bulging packaging
+735,peanuts and products thereof,wafers,wafers,peanuts and products thereof,wafers,peanuts and products thereof,wafers,peanuts and products thereof
+736,microbiological contamination,garlic sausage,garlic sausage,microbiological contamination,garlic sausage,microbiological contamination,garlic sausage,microbiological contamination
+737,other not classified chemical hazards,milk,milk,other not classified chemical hazards,milk,other not classified chemical hazards,milk,other not classified chemical hazards
+738,soybeans and products thereof,pizza,sandwiches,soybeans and products thereof,pizza,soybeans and products thereof,pizza,soybeans and products thereof
+739,mustard and products thereof,soup,soup,mustard and products thereof,soup,mustard and products thereof,soup,mustard and products thereof
+740,other,potatoes,chicken based products,incorrect labeling,chicken based products,fish and products thereof,chicken based products,fish and products thereof
+741,milk and products thereof,dried beef meat,other not classified meat products,milk and products thereof,dried beef meat,milk and products thereof,various ready-to-eat meat products,milk and products thereof
+742,peanuts and products thereof,pesto,basil pesto sauce,peanuts and products thereof,pesto,peanuts and products thereof,pesto,peanuts and products thereof
+743,listeria monocytogenes,smoothie,smoothie,listeria monocytogenes,smoothie,listeria monocytogenes,smoothie,listeria monocytogenes
+744,other not classified,lentils,lentils,stones,lentils,other not classified,lentils,other not classified
+745,eggs and products thereof,fish products,Fishes not identified,eggs and products thereof,fish products,eggs and products thereof,Fishes not identified,eggs and products thereof
+746,spoilage,sardines,sardines,packaging defect,sardines,spoilage,sardines,pathogenic bacteria
+747,peanuts and products thereof,green pesto,green pesto,peanuts and products thereof,green pesto,peanuts and products thereof,green pesto,peanuts and products thereof
+748,hazelnut,dark chocolates,dark chocolates,hazelnut,dark chocolates,hazelnut,dark chocolates,hazelnut
+749,salmonella,bean sprouts,bean sprouts,salmonella,bean sprouts,salmonella,bean sprouts,salmonella
+750,milk and products thereof,ramen noodles,noodles,milk and products thereof,noodles,milk and products thereof,ramen noodles,milk and products thereof
+751,toxin,tuna,tuna,toxin,tuna,toxin,tuna,toxin
+752,peanuts and products thereof,prepared salads,prepared salads,cereals containing gluten and products thereof,prepared salads,peanuts and products thereof,prepared salads,peanuts and products thereof
+753,cereals containing gluten and products thereof,salmon,salmon,cereals containing gluten and products thereof,salmon,cereals containing gluten and products thereof,salmon,cereals containing gluten and products thereof
+754,milk and products thereof,ice sticks,ice cream,milk and products thereof,ice cream,milk and products thereof,ice cream,milk and products thereof
+755,milk and products thereof,spring rolls,spring rolls,milk and products thereof,spring rolls,milk and products thereof,spring rolls,milk and products thereof
+756,soybeans and products thereof,croissants,croissants,soybeans and products thereof,croissants,soybeans and products thereof,croissants,soybeans and products thereof
+757,peanuts and products thereof,bread,bread,peanuts and products thereof,bread,peanuts and products thereof,bread,peanuts and products thereof
+758,peanuts and products thereof,dip-sauce,basil pesto sauce,peanuts and products thereof,dip-sauce,peanuts and products thereof,dip-sauce,peanuts and products thereof
+759,stones,ready to eat - cook meals,ready to eat - cook meals,stones,ready to eat - cook meals,stones,ready to eat - cook meals,stones
+760,peanuts and products thereof,mixed nuts,mixed nuts,peanuts and products thereof,mixed nuts,peanuts and products thereof,mixed nuts,peanuts and products thereof
+761,escherichia coli,pepperoni,pepperoni,escherichia coli,pepperoni,escherichia coli,pepperoni,escherichia coli
+762,listeria monocytogenes,fresh mushrooms,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes
+763,salmonella,chicken based products,chicken,salmonella,chicken based products,salmonella,chicken based products,salmonella
+764,packaging defect,canned corn,canned corn,packaging defect,canned corn,packaging defect,canned corn,packaging defect
+765,milk and products thereof,oats,oats,milk and products thereof,oats,milk and products thereof,oats,milk and products thereof
+766,metal fragment,ice cream,ice cream,metal fragment,ice cream,metal fragment,ice cream,metal fragment
+767,escherichia coli,ravioli,ravioli,escherichia coli,ravioli,escherichia coli,ravioli,escherichia coli
+768,sesame seeds and products thereof,tea bags,blue cheese,sesame seeds and products thereof,blue cheese,sesame seeds and products thereof,blue cheese,sesame seeds and products thereof
+769,unauthorised operator,meat and meat products (other than poultry),meat preparations,processing,meat and meat products (other than poultry),processing,meat and meat products (other than poultry),unauthorised operator
+770,milk and products thereof,gravy granules,gravy mix,milk and products thereof,gravy granules,milk and products thereof,gravy granules,milk and products thereof
+771,milk and products thereof,frozen pie,mushrooms,milk and products thereof,mushrooms,milk and products thereof,frozen pie,milk and products thereof
+772,allergens,crabs,salmon,crustaceans and products thereof,salmon,allergens,salmon,allergens
+773,escherichia coli,ground beef meat,ground beef,escherichia coli,ground beef meat,escherichia coli,ground beef meat,escherichia coli
+774,escherichia coli,dried cranberries,dried cranberries,escherichia coli,dried cranberries,escherichia coli,dried cranberries,escherichia coli
+775,milk and products thereof,pop corn,ice cream,milk and products thereof,ice cream,milk and products thereof,ice cream,milk and products thereof
+776,listeria monocytogenes,salmon,salmon,listeria monocytogenes,salmon,listeria monocytogenes,salmon,listeria monocytogenes
+777,mustard and products thereof,curry sauces,curry,mustard and products thereof,curry sauces,mustard and products thereof,curry sauces,mustard and products thereof
+778,listeria monocytogenes,cheddar cheese,cheddar cheese,listeria monocytogenes,cheddar cheese,listeria monocytogenes,cheddar cheese,listeria monocytogenes
+779,almond,nut mix,walnuts,almond,nut mix,almond,nut mix,almond
+780,eggs and products thereof,assorted bread roll selection,pastry products,eggs and products thereof,pastry products,eggs and products thereof,pastry products,eggs and products thereof
+781,inspection issues,various meat products,frozen beef patties,inspection issues,frozen beef patties,inspection issues,various meat products,inspection issues
+782,salmonella,onions,onions,salmonella,onions,salmonella,onions,salmonella
+783,foreign bodies,kale,kale,plastic fragment,kale,foreign bodies,kale,foreign bodies
+784,listeria monocytogenes,smoked sausage,smoked sausage,listeria monocytogenes,smoked sausage,listeria monocytogenes,smoked sausage,listeria monocytogenes
+785,listeria monocytogenes,limes,limes,listeria monocytogenes,limes,listeria monocytogenes,limes,listeria monocytogenes
+786,sulphur dioxide,sultanas,green raisins,sulphur dioxide and sulphites,sultanas,sulphur dioxide and sulphites,sultanas,sulphur dioxide and sulphites
+787,other,jellies,jellies,other not classified,jellies,other not classified,jellies,other not classified
+788,misbranding,soup,soup,milk and products thereof,soup,milk and products thereof,soup,milk and products thereof
+789,milk and products thereof,cereal drink,cereal drink,milk and products thereof,cereal drink,milk and products thereof,cereal drink,milk and products thereof
+790,soybeans and products thereof,cakes,cakes,soybeans and products thereof,cakes,soybeans and products thereof,cakes,soybeans and products thereof
+791,soybeans and products thereof,smoked sausage,smoked sausage,soybeans and products thereof,smoked sausage,soybeans and products thereof,smoked sausage,soybeans and products thereof
+792,peanuts and products thereof,milk chocolate covered raisins,milk chocolate covered raisins,peanuts and products thereof,milk chocolate covered raisins,peanuts and products thereof,milk chocolate covered raisins,peanuts and products thereof
+793,soybeans and products thereof,food supplement,food supplement,soybeans and products thereof,food supplement,soybeans and products thereof,food supplement,soybeans and products thereof
+794,crustaceans and products thereof,dumplings,dumplings,crustaceans and products thereof,dumplings,crustaceans and products thereof,dumplings,crustaceans and products thereof
+795,listeria monocytogenes,chilled chicken,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes,chicken based products,listeria monocytogenes
+796,cereals containing gluten and products thereof,cooked ham,ham,cereals containing gluten and products thereof,cooked ham,cereals containing gluten and products thereof,cooked ham,cereals containing gluten and products thereof
+797,glass fragment,pop corn,corn,glass fragment,corn,glass fragment,corn,glass fragment
+798,glass fragment,pop corn,corn,glass fragment,corn,glass fragment,pop corn,glass fragment
+799,listeria monocytogenes,salmon,salmon,listeria monocytogenes,salmon,listeria monocytogenes,salmon,listeria monocytogenes
+800,cereals containing gluten and products thereof,chicken based products,chicken based products,cereals containing gluten and products thereof,chicken based products,cereals containing gluten and products thereof,chicken based products,cereals containing gluten and products thereof
+801,spoilage,soup,soup,spoilage,soup,spoilage,soup,spoilage
+802,plastic fragment,ground beef,ground beef,plastic fragment,ground beef,plastic fragment,ground beef,plastic fragment
+803,mustard and products thereof,thermal processed pork meat,thermal processed pork meat,mustard and products thereof,thermal processed pork meat,mustard and products thereof,thermal processed pork meat,mustard and products thereof
+804,undeclared additive,sweeteners,sweeteners,undeclared additive,sweeteners,undeclared additive,sweeteners,undeclared additive
+805,salmonella,cantaloupe (fresh),fruit salad with cantaloupe,salmonella,cantaloupe (fresh),salmonella,cantaloupe (fresh),salmonella
+806,eggs and products thereof,noodle,noodle,eggs and products thereof,noodle,eggs and products thereof,noodle,eggs and products thereof
+807,other,jellies,jellies,other not classified,jellies,other not classified,jellies,other not classified
+808,metal fragment,cakes,cakes,metal fragment,cakes,metal fragment,cakes,metal fragment
+809,salmonella,mussels,mussels,salmonella,mussels,salmonella,mussels,salmonella
+810,moulds,white mould cheese,cod,moulds,white mould cheese,moulds,white mould cheese,moulds
+811,other,chicken products - frozen,chicken based products,cereals containing gluten and products thereof,chicken based products,other,chicken based products,other
+812,listeria monocytogenes,goat cheese,goat cheese,listeria monocytogenes,goat cheese,listeria monocytogenes,goat cheese,listeria monocytogenes
+813,cereals containing gluten and products thereof,cereals,cereals,cereals containing gluten and products thereof,cereals,cereals containing gluten and products thereof,cereals,cereals containing gluten and products thereof
+814,fish and products thereof,chilli paste,chilli paste,fish and products thereof,chilli paste,fish and products thereof,chilli paste,fish and products thereof
+815,escherichia coli,cheese,cheese,escherichia coli,cheese,escherichia coli,cheese,escherichia coli
+816,alcohol content,beer,beer,other not classified,beer,alcohol content,beer,alcohol content
+817,plastic fragment,baby food,cereal,plastic fragment,baby food,plastic fragment,baby food,plastic fragment
+818,high content of vitamins,chocolate bars,bread and products therefor,high content of vitamins,chocolate bars,high content of vitamins,chocolate bars,high content of vitamins
+819,moulds,cottage pie,chicken pie,moulds,chicken pie,moulds,chicken pie,moulds
+820,sulphates/sulphites,dried apples,dried apples,sulphur dioxide and sulphites,dried apples,sulphur dioxide and sulphites,dried apples,sulphur dioxide and sulphites
+821,almond,brie cheese,brie cheese,almond,brie cheese,almond,brie cheese,almond
+822,unauthorised substance ethylene oxide,seasoning,rice cakes,unauthorised substance ethylene oxide,rice cakes,unauthorised substance ethylene oxide,rice cakes,unauthorised substance ethylene oxide
+823,unauthorised substance ethylene oxide,tahini,tahini,unauthorised substance ethylene oxide,tahini,unauthorised substance ethylene oxide,tahini,unauthorised substance ethylene oxide
+824,listeria monocytogenes,soya and products therefor,herring,listeria monocytogenes,soya and products therefor,listeria monocytogenes,soya and products therefor,listeria monocytogenes
+825,milk and products thereof,bakery products,pistachio nuts,milk and products thereof,bakery products,milk and products thereof,bakery products,milk and products thereof
+826,sulphur dioxide,dates,dates,sulphur dioxide,dates,sulphur dioxide,dates,sulphur dioxide
+827,heavy metals,mango,mango,heavy metals,mango,heavy metals,mango,heavy metals
+828,inspection issues,various meat products,thermal processed pork meat,inspection issues,various meat products,inspection issues,various meat products,inspection issues
+829,peanuts and products thereof,spreads,spreads,peanuts and products thereof,spreads,peanuts and products thereof,spreads,peanuts and products thereof
+830,milk and products thereof,milk,chocolate and chocolate products,milk and products thereof,chocolate products,milk and products thereof,chocolate products,milk and products thereof
+831,eggs and products thereof,protein bar,soup,eggs and products thereof,soup,eggs and products thereof,soup,eggs and products thereof
+832,rubber fragments,pork sausage,pork sausage,rubber fragments,pork sausage,rubber fragments,pork sausage,rubber fragments
+833,unauthorised substance ethylene oxide,bakery products,sesame seeds,unauthorised substance ethylene oxide,bakery products,unauthorised substance ethylene oxide,bakery products,unauthorised substance ethylene oxide
+834,salmonella,seafood,frozen seafood,salmonella,seafood,salmonella,seafood,salmonella
+835,soybeans and products thereof,cakes,cakes,soybeans and products thereof,cakes,soybeans and products thereof,cakes,soybeans and products thereof
+836,eggs and products thereof,seafood cocktail,Fishes not identified,eggs and products thereof,Fishes not identified,eggs and products thereof,Fishes not identified,eggs and products thereof
+837,eggs and products thereof,pancakes,pancakes,eggs and products thereof,pancakes,eggs and products thereof,pancakes,eggs and products thereof
+838,glass fragment,garlic pickle,baby food,glass fragment,garlic pickle,glass fragment,garlic pickle,glass fragment
+839,unauthorised substance ethylene oxide,sardines,salmon,unauthorised substance ethylene oxide,salmon,unauthorised substance ethylene oxide,salmon,unauthorised substance ethylene oxide
+840,fish and products thereof,prepared salads,prepared salads,cereals containing gluten and products thereof,prepared salads,fish and products thereof,prepared salads,fish and products thereof
+841,other,milk chocolates,ready to eat - cook meals,taste disturbance,ready to eat - cook meals,other,ready to eat - cook meals,other
+842,escherichia coli,ground beef,ground beef,escherichia coli,ground beef,escherichia coli,ground beef,escherichia coli
+843,pistachio nut,basil pesto sauce,pistachio nuts,pistachio nut,basil pesto sauce,pistachio nut,basil pesto sauce,pistachio nut
+844,packaging defect,olives,olives,packaging defect,olives,packaging defect,olives,packaging defect
+845,incorrect labeling,mayonnaise,protein balls,peanuts and products thereof,protein balls,peanuts and products thereof,protein balls,peanuts and products thereof
+846,fish and products thereof,cauliflower,cauliflower,fish and products thereof,cauliflower,fish and products thereof,cauliflower,fish and products thereof
+847,incorrect labeling,multi vitamin food supplement,multi vitamin food supplement,other,multi vitamin food supplement,other,multi vitamin food supplement,other
+848,almond,muesli,muesli,almond,muesli,almond,muesli,almond
+849,unauthorised substance ethylene oxide,herbal tea,tea,unauthorised substance ethylene oxide,herbal tea,unauthorised substance ethylene oxide,herbal tea,unauthorised substance ethylene oxide
+850,milk and products thereof,ready to eat - cook meals,other not classified meat products,milk and products thereof,other not classified meat products,milk and products thereof,other not classified meat products,milk and products thereof
+851,milk and products thereof,biscuits,biscuits,milk and products thereof,biscuits,milk and products thereof,biscuits,milk and products thereof
+852,salmonella,chicken,chicken,salmonella,chicken,salmonella,chicken,salmonella
+853,chemical compound (unauthorised),bean paste,fish products,other not classified chemical hazards,fish products,chemical compound (unauthorised),fish products,chemical compound (unauthorised)
+854,peanuts and products thereof,yogurt raisins,yogurt raisins,peanuts and products thereof,yogurt raisins,peanuts and products thereof,yogurt raisins,peanuts and products thereof
+855,milk and products thereof,chocolate bars,chocolate bars,milk and products thereof,chocolate bars,milk and products thereof,chocolate bars,milk and products thereof
+856,milk and products thereof,cookies,cookies,milk and products thereof,cookies,milk and products thereof,cookies,milk and products thereof
+857,amygdalin,dried apricots,apricot kernels,high content of cyanide,dried apricots,high content of cyanide,dried apricots,high content of cyanide
+858,inspection issues,chocolate products,prepared dish,other,prepared dish,other,beef products,other
+859,sulphur dioxide and sulphites,sultanas,sultanas,sulphur dioxide and sulphites,sultanas,sulphur dioxide and sulphites,sultanas,sulphur dioxide and sulphites
+860,salmonella,mashed chickpeas (hummus),mashed chickpeas (hummus),salmonella,mashed chickpeas (hummus),salmonella,mashed chickpeas (hummus),salmonella
+861,other,cakes,cookies,hazelnut,cakes,hazelnut,cakes,hazelnut
+862,clostridium botulinum,trouts,trouts,clostridium botulinum,trouts,clostridium botulinum,trouts,clostridium botulinum
+863,foreign bodies,chorizo sausage,chorizo sausage,plastic fragment,chorizo sausage,plastic fragment,chorizo sausage,plastic fragment
+864,allergens,dietary supplement,dietary supplement,milk and products thereof,dietary supplement,milk and products thereof,dietary supplement,milk and products thereof
+865,salmonella,turkey and turkey preparations,turkey and turkey preparations,salmonella,turkey and turkey preparations,salmonella,turkey and turkey preparations,salmonella
+866,enteroviruses,dates,dates,enteroviruses,dates,enteroviruses,dates,enteroviruses
+867,fish and products thereof,frozen pizza,frozen pizza,fish and products thereof,frozen pizza,fish and products thereof,frozen pizza,fish and products thereof
+868,almond,unsalted organic crunchy peanut butter,almond products,cashew,almond products,cashew,almond products,cashew
+869,cashew,unsalted organic crunchy peanut butter,unsalted organic crunchy peanut butter,cashew,unsalted organic crunchy peanut butter,cashew,unsalted organic crunchy peanut butter,cashew
+870,moulds,bread,bread,moulds,bread,moulds,bread,moulds
+871,salmonella,frozen burgers,duck,salmonella,duck,salmonella,duck,salmonella
+872,incorrect use by dates,smoothie,almond products,incorrect use by dates,smoothie,incorrect use by dates,smoothie,incorrect use by dates
+873,milk and products thereof,potato chips,potato chips,milk and products thereof,potato chips,milk and products thereof,potato chips,milk and products thereof
+874,hazelnut,chocolate,milk chocolates,milk and products thereof,milk chocolates,hazelnut,milk chocolates,hazelnut
+875,almond,unsalted organic crunchy peanut butter,almond products,cashew,unsalted organic crunchy peanut butter,cashew,unsalted organic crunchy peanut butter,cashew
+876,sesame seeds and products thereof,grissini breadsticks,grissini breadsticks,sesame seeds and products thereof,grissini breadsticks,sesame seeds and products thereof,grissini breadsticks,sesame seeds and products thereof
+877,milk and products thereof,frozen pie,dried mushrooms,milk and products thereof,frozen pie,milk and products thereof,frozen pie,milk and products thereof
+878,cereals containing gluten and products thereof,snack crackers,snack crackers,cereals,snack crackers,cereals containing gluten and products thereof,snack crackers,cereals containing gluten and products thereof
+879,eggs and products thereof,chicken preparations,ready to eat - cook meals,eggs and products thereof,ready to eat - cook meals,eggs and products thereof,ready to eat - cook meals,eggs and products thereof
+880,milk and products thereof,pop corn,corn,milk and products thereof,corn,milk and products thereof,corn,milk and products thereof
+881,milk and products thereof,rice snack,balsamic,milk and products thereof,rice snack,milk and products thereof,rice snack,milk and products thereof
+882,listeria monocytogenes,fresh mushrooms,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes
+883,salmonella,coriander,coriander,salmonella,coriander,salmonella,coriander,salmonella
+884,cashew,hemp tea,cashew,almond,hemp tea,cashew,hemp tea,cashew
+885,salmonella,pet feed,pet feed,salmonella,pet feed,salmonella,pet feed,salmonella
+886,sulphur dioxide and sulphites,dried shitake mushrooms (lentinula edodes),mushrooms,sulphur dioxide and sulphites,dried shitake mushrooms (lentinula edodes),sulphur dioxide and sulphites,dried shitake mushrooms (lentinula edodes),sulphur dioxide and sulphites
+887,salmonella,shrimps,shrimps,salmonella,shrimps,salmonella,shrimps,salmonella
+888,cereals containing gluten and products thereof,snacks (various),onions,cereals containing gluten and products thereof,onions,cereals containing gluten and products thereof,other not classified meat products,cereals containing gluten and products thereof
+889,cereals containing gluten and products thereof,ice cream,ice cream,cereals containing gluten and products thereof,ice cream,cereals containing gluten and products thereof,ice cream,cereals containing gluten and products thereof
+890,crustaceans and products thereof,ready to eat - cook meals,crustaceans and products thereof,crustaceans and products thereof,crustaceans and products thereof,crustaceans and products thereof,crustaceans and products thereof,crustaceans and products thereof
+891,sesame seeds and products thereof,mashed chickpeas (hummus),mashed chickpeas (hummus),sesame seeds and products thereof,mashed chickpeas (hummus),sesame seeds and products thereof,mashed chickpeas (hummus),sesame seeds and products thereof
+892,toxin,cheddar cheese,cheddar cheese,toxin,cheddar cheese,toxin,cheddar cheese,toxin
+893,cereals containing gluten and products thereof,ravioli,ravioli,cereals containing gluten and products thereof,ravioli,cereals containing gluten and products thereof,ravioli,cereals containing gluten and products thereof
+894,other,jellies,jellies,other not classified,jellies,other not classified,jellies,other not classified
+895,listeria monocytogenes,cheese,cheese,listeria monocytogenes,cheese,listeria monocytogenes,cheese,listeria monocytogenes
+896,listeria monocytogenes,courgettes,fruits and vegetables,listeria monocytogenes,courgettes,listeria monocytogenes,courgettes,listeria monocytogenes
+897,listeria monocytogenes,seasoning,seasoning,listeria monocytogenes,seasoning,listeria monocytogenes,seasoning,listeria monocytogenes
+898,Aflatoxin,pet feed,pet feed,Aflatoxin,pet feed,Aflatoxin,pet feed,Aflatoxin
+899,milk and products thereof,flavoured potato chips,potato chips,milk and products thereof,potato chips,milk and products thereof,potato chips,milk and products thereof
+900,crustaceans and products thereof,cod fillets,cod fillets,sulphur dioxide and sulphites,cod fillets,crustaceans and products thereof,cod fillets,crustaceans and products thereof
+901,staphylococcus,tallegio (cheese),cheese (taleggio capriolo),staphylococcus,cheese (taleggio capriolo),staphylococcus,cheese (taleggio capriolo),staphylococcus
+902,heavy metals,rice cereal for children,baby food,heavy metals,rice cereal for children,heavy metals,rice cereal for children,heavy metals
+903,peanuts and products thereof,cookies,cookies,peanuts and products thereof,cookies,peanuts and products thereof,cookies,peanuts and products thereof
+904,listeria monocytogenes,broccoli,broccoli,listeria monocytogenes,broccoli,listeria monocytogenes,broccoli,listeria monocytogenes
+905,listeria monocytogenes,buns,buns,listeria monocytogenes,buns,listeria monocytogenes,buns,listeria monocytogenes
+906,unauthorised substance ethylene oxide,food supplement,"dietetic foods, food supplements, fortified foods",unauthorised substance ethylene oxide,food supplement,unauthorised substance ethylene oxide,food supplement,unauthorised substance ethylene oxide
+907,unauthorised substance ethylene oxide,"dietetic foods, food supplements, fortified foods",chicken based products,unauthorised substance ethylene oxide,"dietetic foods, food supplements, fortified foods",unauthorised substance ethylene oxide,"dietetic foods, food supplements, fortified foods",unauthorised substance ethylene oxide
+908,walnut,cakes,cakes,walnut,cakes,walnut,cakes,walnut
+909,other,dried shrimp noodles,dried shrimp noodles,sulphur dioxide,dried shrimp noodles,sulphur dioxide,dried shrimp noodles,sulphur dioxide
+910,plastic fragment,salt,salt,plastic fragment,salt,plastic fragment,salt,plastic fragment
+911,listeria monocytogenes,prepared salads,prepared salads,listeria monocytogenes,prepared salads,listeria monocytogenes,prepared salads,listeria monocytogenes
+912,milk and products thereof,cookies,chicken,milk and products thereof,chicken,milk and products thereof,chicken,milk and products thereof
+913,listeria monocytogenes,cooked chicken,cooked chicken,listeria monocytogenes,cooked chicken,listeria monocytogenes,cooked chicken,listeria monocytogenes
+914,metal fragment,various bakery products,ready to eat - cook meals,metal fragment,ready to eat - cook meals,metal fragment,ready to eat - cook meals,metal fragment
+915,too high content of tetrahydrocannabinol (THC),cbd products,cbd products,other,cbd products,too high content of tetrahydrocannabinol (THC),cbd products,too high content of tetrahydrocannabinol (THC)
+916,patulin,apple juice,apple juice,patulin,apple juice,patulin,apple juice,patulin
+917,patulin,apple juice,apple juice,patulin,apple juice,patulin,apple juice,patulin
+918,plastic fragment,chicken products - frozen,chicken,plastic fragment,chicken products - frozen,plastic fragment,chicken products - frozen,plastic fragment
+919,listeria monocytogenes,salmon,salmon,listeria monocytogenes,salmon,listeria monocytogenes,salmon,listeria monocytogenes
+920,clostridium botulinum,olives,olives,clostridium botulinum,olives,clostridium botulinum,olives,clostridium botulinum
+921,plastic fragment,ice cream,ice cream,plastic fragment,ice cream,plastic fragment,ice cream,plastic fragment
+922,unauthorised substance ethylene oxide,pickled grape leaves,seafood,unauthorised substance ethylene oxide,seafood,unauthorised substance ethylene oxide,seafood,unauthorised substance ethylene oxide
+923,listeria monocytogenes,bean sprouts,bean sprouts,listeria monocytogenes,bean sprouts,listeria monocytogenes,bean sprouts,listeria monocytogenes
+924,salmonella,seafood products,seafood products,salmonella,seafood products,salmonella,seafood products,salmonella
+925,unauthorised substance ethylene oxide,curry,curry,unauthorised substance ethylene oxide,curry,unauthorised substance ethylene oxide,curry,unauthorised substance ethylene oxide
+926,salmonella,onions,onions,salmonella,onions,salmonella,onions,salmonella
+927,metal fragment,blueberries,blueberries,metal fragment,blueberries,metal fragment,blueberries,metal fragment
+928,pseudomonas spp.,probiotic food supplement,probiotic food supplement,pseudomonas spp.,probiotic food supplement,pseudomonas spp.,probiotic food supplement,pseudomonas spp.
+929,sesame seeds and products thereof,tahini,sesame,sesame seeds and products thereof,sesame,sesame seeds and products thereof,bread,sesame seeds and products thereof
+930,sulphur dioxide and sulphites,dried apricots,dried apricots,sulphur dioxide and sulphites,dried apricots,sulphur dioxide and sulphites,dried apricots,sulphur dioxide and sulphites
+931,unauthorised substance ethylene oxide,instant noodles,instant noodles,unauthorised substance ethylene oxide,instant noodles,unauthorised substance ethylene oxide,instant noodles,unauthorised substance ethylene oxide
+932,sesame seeds and products thereof,feta cheese,feta cheese,soybeans and products thereof,feta cheese,sesame seeds and products thereof,feta cheese,sesame seeds and products thereof
+933,milk and products thereof,chocolate bars,chocolate bars,milk and products thereof,chocolate bars,milk and products thereof,chocolate bars,milk and products thereof
+934,milk and products thereof,protein powder,food supplement,milk and products thereof,protein powder,milk and products thereof,protein powder,milk and products thereof
+935,sulphur dioxide,dates,dates,sulphur dioxide,dates,sulphur dioxide,dates,sulphur dioxide
+936,metal fragment,butter,cheese,metal fragment,butter,metal fragment,butter,metal fragment
+937,sulphur dioxide and sulphites,"pickled figs, cherries, pears and walnuts",walnuts,sulphur dioxide and sulphites,"pickled figs, cherries, pears and walnuts",sulphur dioxide and sulphites,"pickled figs, cherries, pears and walnuts",sulphur dioxide and sulphites
+938,milk and products thereof,ready to eat - cook meals,ready to eat - cook meals,milk and products thereof,ready to eat - cook meals,milk and products thereof,ready to eat - cook meals,milk and products thereof
+939,listeria monocytogenes,turbot flatfish (psetta maxima),turbot flatfish (psetta maxima),listeria monocytogenes,turbot flatfish (psetta maxima),listeria monocytogenes,turbot flatfish (psetta maxima),listeria monocytogenes
+940,toxin,tuna,tuna,toxin,tuna,toxin,tuna,toxin
+941,eggs and products thereof,chocolates,dark chocolates,eggs and products thereof,dark chocolates,eggs and products thereof,dark chocolates,eggs and products thereof
+942,almond,corn,corn,almond,corn,almond,corn,almond
+943,insects,rice,rice,insects,rice,insects,rice,insects
+944,bad smell / off odor,confectionery,cashew,bad smell / off odor,cashew,bad smell / off odor,cashew,bad smell / off odor
+945,soybeans and products thereof,chocolate chips,chocolate chips,soybeans and products thereof,chocolate chips,soybeans and products thereof,chocolate chips,soybeans and products thereof
+946,inspection issues,fresh pork,Catfishes (freshwater),inspection issues,Catfishes (freshwater),inspection issues,Catfishes (freshwater),inspection issues
+947,salmonella,pig meat - pork,sauce,salmonella,pig meat - pork,salmonella,pig meat - pork,salmonella
+948,misbranding,ready to eat meat product,dried beef meat,misbranding,ready to eat meat product,misbranding,ready to eat meat product,misbranding
+949,listeria monocytogenes,salads,cabbage,listeria monocytogenes,salads,listeria monocytogenes,salads,listeria monocytogenes
+950,milk and products thereof,dark chocolates,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof
+951,plastic fragment,chicken based products,chicken based products,plastic fragment,chicken based products,plastic fragment,chicken based products,plastic fragment
+952,other,vegetable ready to eat meals,fresh vegetables,processing,vegetable mix,other,vegetable mix,other
+953,cereals containing gluten and products thereof,tortilla,tortilla,cereals containing gluten and products thereof,tortilla,cereals containing gluten and products thereof,tortilla,cereals containing gluten and products thereof
+954,eggs and products thereof,yoghurt,yoghurt,eggs and products thereof,yoghurt,eggs and products thereof,yoghurt,eggs and products thereof
+955,listeria monocytogenes,fruits and vegetables,fruits and vegetables,listeria monocytogenes,fruits and vegetables,listeria monocytogenes,fruits and vegetables,listeria monocytogenes
+956,listeria monocytogenes,fresh mushrooms,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes
+957,listeria monocytogenes,fresh mushrooms,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes,fresh mushrooms,listeria monocytogenes
+958,sulphates/sulphites,dried plums,olives,sulphates/sulphites,dried plums,sulphates/sulphites,dried plums,sulphates/sulphites
+959,listeria monocytogenes,halloumi cheese,halloumi cheese,listeria monocytogenes,halloumi cheese,listeria monocytogenes,halloumi cheese,listeria monocytogenes
+960,norovirus,oysters,oysters,norovirus,oysters,norovirus,oysters,norovirus
+961,other not classified,jellies,jellies,other not classified,jellies,other not classified,jellies,other not classified
+962,milk and products thereof,coconut milk,coconut milk,milk and products thereof,coconut milk,milk and products thereof,coconut milk,milk and products thereof
+963,other not classified chemical hazards,cookies,cookies,other not classified chemical hazards,cookies,other not classified chemical hazards,cookies,other not classified chemical hazards
+964,norovirus,oysters,oysters,norovirus,oysters,norovirus,oysters,norovirus
+965,salmonella,poppy,poppy,salmonella,poppy,salmonella,poppy,salmonella
+966,salmonella,confectionery,confectionery,salmonella,confectionery,salmonella,confectionery,salmonella
+967,peanuts and products thereof,bars,bars,peanuts and products thereof,bars,peanuts and products thereof,bars,peanuts and products thereof
+968,salmonella,blue poppy seeds,poppy,salmonella,blue poppy seeds,salmonella,blue poppy seeds,salmonella
+969,milk and products thereof,dumplings,dumplings,milk and products thereof,dumplings,milk and products thereof,dumplings,milk and products thereof
+970,cereals containing gluten and products thereof,pasta sauce,oats,cereals containing gluten and products thereof,oats,cereals containing gluten and products thereof,oats,cereals containing gluten and products thereof
+971,virus,shrimps,shrimps,virus,shrimps,virus,shrimps,virus
+972,metal fragment,pork preparation,thermal processed pork meat,metal fragment,thermal processed pork meat,metal fragment,thermal processed pork meat,metal fragment
+973,spoilage,hot dog sausages,hot dog sausages,inspection issues,hot dog sausages,spoilage,hot dog sausages,spoilage
+974,cashew,baby spinach,dip-sauce,cashew,dip-sauce,cashew,dip-sauce,cashew
+975,salmonella,snacks (various),snacks (various),salmonella,snacks (various),salmonella,snacks (various),salmonella
+976,salmonella,snacks (various),other not classified meat products,salmonella,snacks (various),salmonella,other not classified meat products,salmonella
+977,salmonella,snacks (various),peanuts,salmonella,peanuts,salmonella,peanuts,salmonella
+978,almond,ice cream,ice cream,almond,ice cream,almond,ice cream,almond
+979,peanuts and products thereof,desserts,peanuts,peanuts and products thereof,peanuts,peanuts and products thereof,peanuts,peanuts and products thereof
+980,salmonella,confectionery,peanuts,salmonella,confectionery,salmonella,peanuts,salmonella
+981,cereals containing gluten and products thereof,prepared salads,prepared salads,cereals containing gluten and products thereof,prepared salads,cereals containing gluten and products thereof,prepared salads,cereals containing gluten and products thereof
+982,norovirus,prawns,prawns,norovirus,prawns,norovirus,prawns,norovirus
+983,salmonella,infant formula,infant formula,salmonella,infant formula,salmonella,infant formula,salmonella
+984,norovirus,ice cream,raspberries,norovirus,raspberries,norovirus,raspberries,norovirus
+985,milk and products thereof,biscuits,wraps,milk and products thereof,wraps,milk and products thereof,wraps,milk and products thereof
+986,soybeans and products thereof,tomato sauce,tomato sauce,soybeans and products thereof,tomato sauce,soybeans and products thereof,tomato sauce,soybeans and products thereof
+987,inspection issues,porcine lard,Not classified pork meat,inspection issues,Not classified pork meat,inspection issues,Not classified pork meat,inspection issues
+988,unauthorised substance sildenafil,honey,honey,other,honey,other,honey,unauthorised substance sildenafil
+989,peanuts and products thereof,spices,spices,peanuts and products thereof,spices,peanuts and products thereof,spices,peanuts and products thereof
+990,cereals containing gluten and products thereof,wheat,wheat,cereals containing gluten and products thereof,wheat,cereals containing gluten and products thereof,wheat,cereals containing gluten and products thereof
+991,milk and products thereof,chocolate products,chocolate products,milk and products thereof,chocolate products,milk and products thereof,chocolate products,milk and products thereof
+992,allergens,chicken based products,chicken based products,bone fragment,chicken based products,bone fragment,chicken based products,bone fragment
+993,salmonella,amaranth,amaranth,salmonella,amaranth,salmonella,amaranth,salmonella
+994,listeria monocytogenes,fish and fish products,fish and fish products,listeria monocytogenes,fish and fish products,listeria monocytogenes,fish and fish products,listeria monocytogenes
+995,alkaloids,tortilla chips,tortilla chips,alkaloids,tortilla chips,alkaloids,tortilla chips,alkaloids
+996,milk and products thereof,dark chocolates,chocolate bars,milk and products thereof,dark chocolates,milk and products thereof,dark chocolates,milk and products thereof

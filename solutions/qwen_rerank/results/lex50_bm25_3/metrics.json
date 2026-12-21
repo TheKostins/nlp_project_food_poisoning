@@ -1,0 +1,49 @@
+{
+  "split": "valid",
+  "n": 559,
+  "excluded": 6,
+  "retrieval": {
+    "product": {
+      "k": 50,
+      "known": 510,
+      "hits": 463,
+      "recall": 0.8282647584973166,
+      "recall_known": 0.907843137254902
+    },
+    "hazard": {
+      "k": 10,
+      "known": 559,
+      "hits": 527,
+      "recall": 0.9427549194991055,
+      "recall_known": 0.9427549194991055
+    }
+  },
+  "top1": {
+    "st2": 0.3983354625854399,
+    "hazard_f1": 0.5071858150209497,
+    "product_f1_conditional": 0.28948511014993006,
+    "hazard_correct": 443,
+    "product_f1_all": 0.26359646701740985
+  },
+  "reranked": {
+    "st2": 0.4827680591889756,
+    "hazard_f1": 0.5988300049561515,
+    "product_f1_conditional": 0.3667061134217997,
+    "hazard_correct": 481,
+    "product_f1_all": 0.3405876193369586
+  },
+  "product_only": {
+    "st2": 0.4361381362946365,
+    "hazard_f1": 0.5071858150209497,
+    "product_f1_conditional": 0.3650904575683232,
+    "hazard_correct": 443,
+    "product_f1_all": 0.3405876193369586
+  },
+  "hazard_only": {
+    "st2": 0.4442299210126708,
+    "hazard_f1": 0.5988300049561515,
+    "product_f1_conditional": 0.28962983706919015,
+    "hazard_correct": 481,
+    "product_f1_all": 0.26359646701740985
+  }
+}

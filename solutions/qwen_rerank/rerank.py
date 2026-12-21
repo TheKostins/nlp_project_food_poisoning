@@ -20,6 +20,11 @@ Return ONLY a JSON array, one object per input id, in input order. Example forma
 No explanations. Input records:
 """
 
+EXAMPLE_INSTRUCTION = """Each record includes similar labeled training examples. Use them to infer
+annotation conventions. Classify only the input record, using its own candidate
+arrays. Examples may have different products and hazards. Do not output examples.
+"""
+
 
 def compact(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
@@ -86,7 +91,7 @@ def load_predictions(run, jobs):
 
 
 def payload(config, batch):
-    prompt = INSTRUCTION + compact(batch)
+    prompt = config.get("instruction", INSTRUCTION) + compact(batch)
     body = {"model": config["model"], "temperature": 0, "stream": False,
             "max_tokens": config.get("max_tokens") or 128 + 48 * len(batch), **config["extra"]}
     if config["api"] == "chat":
@@ -160,7 +165,8 @@ def process(run, config, batch, timeout, depth=0):
         trace["response"] = response
         save(log, trace)
         choice = response["choices"][0]
-        text = choice["message"]["content"] if config["api"] == "chat" else choice["text"]
+        # A truncated reasoning-only response may omit content. Retry missing IDs below.
+        text = choice["message"].get("content") if config["api"] == "chat" else choice["text"]
         good = parse(text or "", batch)
     except TooLarge as exc:
         trace["error"] = str(exc)
@@ -206,6 +212,8 @@ def infer(args):
     run = args.run
     jobs = load_jobs(run)
     config = settings(args)
+    if "examples" in jobs[0]:
+        config["instruction"] = EXAMPLE_INSTRUCTION + INSTRUCTION
     # Windows byte-range locks would also block reading plan.json.
     with (run / ".inference.lock").open("a+b") as lock:
         if os.name == "nt":
